@@ -1,6 +1,6 @@
 {
-  "versionCode": 147,
-  "versionName": "2.12.10",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.10.apk",
-  "notes": "2.12.10 商店调整：\n· 移除影视仓（上游地址频繁失效，不再提供一键安装）\n· 商店保留：搜剧AI、看剧AI、超级直播 3.6.0、阿里TV 1.3.7、Railux、应用管家\n· 远程目录已同步，旧版本 App 打开商店也会立即看不到影视仓"
+  "versionCode": 148,
+  "versionName": "2.12.11",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.11.apk",
+  "notes": "2.12.11 修复版本显示矛盾：\n· Halo TV 已发布 4.0，版本清单从 3.6 更新为 4.0（完整版/Guard/Lite 全部）\n· 仓库镜像 launcher-halo-*.apk 同步换成 4.0（经实测 versionCode 315/160）\n· 「该装哪个」区分三种状态：已是最新 / 比清单新 / 可升级，不再出现「已装 4.0，已是最新」但列表写 3.6 的矛盾\n· 升级时会按清单版本动态拼官网地址（HaloTV-4.0-standard.apk），装的是真最新版"
 }
