@@ -51,18 +51,6 @@
                      "category":  "直播"
                  },
                  {
-                     "id":  "ysc",
-                     "name":  "影视仓",
-                     "pkg":  "com.huawei.himovceie",
-                     "desc":  "影视点播聚合，配合直播源/自定义接口使用，64 位版",
-                     "tvApkUrl":  "https://raw.githubusercontent.com/youhunwl/TVAPP/main/影视/影视仓/影视仓-TV6.2.10-64位.apk",
-                     "officialPage":  "https://github.com/youhunwl/TVAPP/tree/main/%E5%BD%B1%E8%A7%86/%E5%BD%B1%E8%A7%86%E4%BB%93",
-                     "version":  "6.2.10",
-                     "versionCode":  196,
-                     "iconText":  "影",
-                     "category":  "影视"
-                 },
-                 {
                      "id":  "railux",
                      "name":  "Railux",
                      "pkg":  "com.railux.tv",
