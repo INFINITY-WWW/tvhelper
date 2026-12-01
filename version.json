@@ -1,6 +1,6 @@
 {
-  "versionCode": 146,
-  "versionName": "2.12.9",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.9.apk",
-  "notes": "2.12.9 修复商店安装失败：\n· 影视仓下载地址失效（上游已删 6.2.9）→ 更新为 6.2.10 64位版\n· 超级直播 3.5.3 → 3.6.0（390）、阿里TV 1.3.0 → 1.3.7（37），旧链接均已 404\n· 商店下载改为多源自动重试：jsDelivr → ghproxy → gh-proxy → 原始地址，每个源重试 2 次\n· 下载字节数与 Content-Length 不一致时丢弃重下，不采纳残缺包\n· 未连接电视时点安装改为提示「先在首页连接」，不再抛 NullPointerException\n· 远程目录 catalog.json 已同步更新（旧版 App 也能立即生效）"
+  "versionCode": 147,
+  "versionName": "2.12.10",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.10.apk",
+  "notes": "2.12.10 商店调整：\n· 移除影视仓（上游地址频繁失效，不再提供一键安装）\n· 商店保留：搜剧AI、看剧AI、超级直播 3.6.0、阿里TV 1.3.7、Railux、应用管家\n· 远程目录已同步，旧版本 App 打开商店也会立即看不到影视仓"
 }
