@@ -1,6 +1,6 @@
 {
-  "versionCode": 148,
-  "versionName": "2.12.11",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.11.apk",
-  "notes": "2.12.11 修复版本显示矛盾：\n· Halo TV 已发布 4.0，版本清单从 3.6 更新为 4.0（完整版/Guard/Lite 全部）\n· 仓库镜像 launcher-halo-*.apk 同步换成 4.0（经实测 versionCode 315/160）\n· 「该装哪个」区分三种状态：已是最新 / 比清单新 / 可升级，不再出现「已装 4.0，已是最新」但列表写 3.6 的矛盾\n· 升级时会按清单版本动态拼官网地址（HaloTV-4.0-standard.apk），装的是真最新版"
+  "versionCode": 149,
+  "versionName": "2.12.12",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.12.apk",
+  "notes": "2.12.12 修复「安装被电视校验拦截」：\n· 识别 INSTALL_FAILED_VERIFICATION_FAILURE（小米电视等固件的安装校验）\n· 自动依次尝试四种方式：关校验后会话安装 → 传统 pm install → 以小米安装器身份安装 → 以系统安装器身份安装\n· 装完把校验开关恢复原值，不永久改电视设置\n· 日志会写明每一步在做什么，失败时能看出卡在哪"
 }
