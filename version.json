@@ -1,6 +1,6 @@
 {
-  "versionCode": 150,
-  "versionName": "2.12.13",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.13.apk",
-  "notes": "2.12.13 修复商店下载被域名解析拦截：\n· 超级直播 3.6.0、阿里TV 1.3.7 改为托管在本仓库 store/ 目录\n· 下载优先走 jsDelivr 镜像（国内可解析、实测 5.88MB 完整下载）\n· 不再直接依赖 github.com 域名（手机 DNS 解析不了时以前会整条失败）\n· 远程目录已同步，旧版 App 刷新商店即生效"
+  "versionCode": 151,
+  "versionName": "2.12.14",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.14.apk",
+  "notes": "2.12.14 加强下载容错（针对手机 DNS 解析不了 GitHub 的网络）：\n· 镜像从 3 个扩到 6 个：jsDelivr 三线路（cdn/gcore/fastly）+ ghfast + ghproxy + gh-proxy\n· GitHub releases 链接也走 ghfast 等加速器，不再直连 github.com\n· 全部失败时明确提示「手机网络解析不了下载域名，可换网络或把 DNS 设成 223.5.5.5」\n· 商店的超级直播/阿里TV 已托管在仓库 store/ 目录，首选 jsDelivr 线路"
 }
