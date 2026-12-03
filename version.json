@@ -1,6 +1,6 @@
 {
-  "versionCode": 151,
-  "versionName": "2.12.14",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.14.apk",
-  "notes": "2.12.14 加强下载容错（针对手机 DNS 解析不了 GitHub 的网络）：\n· 镜像从 3 个扩到 6 个：jsDelivr 三线路（cdn/gcore/fastly）+ ghfast + ghproxy + gh-proxy\n· GitHub releases 链接也走 ghfast 等加速器，不再直连 github.com\n· 全部失败时明确提示「手机网络解析不了下载域名，可换网络或把 DNS 设成 223.5.5.5」\n· 商店的超级直播/阿里TV 已托管在仓库 store/ 目录，首选 jsDelivr 线路"
+  "versionCode": 152,
+  "versionName": "2.12.15",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.15.apk",
+  "notes": "2.12.15 版本号改为由官网实时提供（根治「清单永远慢半拍」）：\n· 新增官网版本探测：直接抓 halo-tv.pages.dev 首页的版本号\n· 最新版 = max(官网, 清单)，清单只做兜底，不再出现「已装 4.1 比清单 4.0 还新」\n· 官网版本缓存 6 小时，不反复请求\n· 仓库镜像与 versions.json 同步到 Halo 4.1（standard/guard 317、lite 162，均已验校）\n· 升级时会自动用官网地址 HaloTV-4.1-*.apk 下载真最新版"
 }
