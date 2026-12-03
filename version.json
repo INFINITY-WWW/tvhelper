@@ -1,6 +1,6 @@
 {
-  "versionCode": 153,
-  "versionName": "2.12.16",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.16.apk",
-  "notes": "2.12.16 两个桌面都改成「官网为准」：\n· Halo：抓官网首页版本号（当前 4.1）\n· Aerial：官网文件不带版本号，改为下载官方 APK 读内部 versionName（当前 2.23，约 3MB，6 小时一次）\n· 最新版 = max(官网探测, versions.json)，清单不再决定对错\n· Aerial 下载顺序改为官网优先（官网 2.23 > 旧镜像 2.17）\n· 仓库镜像同步：Halo 4.1、Aerial 2.23，均已用 aapt2 校验"
+  "versionCode": 156,
+  "versionName": "2.12.19",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.19.apk",
+  "notes": "2.12.19 修复版本显示不一致（真凶）：\n· 关键 bug：列表副标题的刷新函数一开头读不到电视安装列表就直接 return，导致版本号永远停在清单旧值\n· 现在没连电视也会先刷新版本号，安装状态留空即可\n· 列表与「该装哪个」统一使用同一来源：官网探测 > 清单 > 内置\n· Aerial Lite 独立探测（官网 1.45，与完整版 2.23 不同，之前被错写成 2.23）\n· 官网探测未完成时按 2.5/5/10/15 秒自动重试刷新\n实测：Aerial 2.23 / Guard 2.23 / Lite 1.45 / Halo 4.1 全部与官网一致"
 }
