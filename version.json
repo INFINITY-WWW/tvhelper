@@ -1,6 +1,6 @@
 {
-  "versionCode": 157,
-  "versionName": "2.12.20",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.20.apk",
-  "notes": "2.12.20 下载不再一卡十分钟：\n· 单源限时 45 秒、连续 12 秒没数据立即换源、全程最多 3 分钟\n· 读超时从 60 秒收紧到 25 秒（网络卡住时快速切换）\n· 6 个源按 jsDelivr(cdn/gcore/fastly) → ghfast → ghproxy → gh-proxy → 原始地址 依次尝试\n· 全部失败会明确说「所有下载源都失败」，不再让人干等\n说明：旧版（2.12.13 及以前）根本不会尝试 jsDelivr，所以会卡在 ghproxy/github.com，请升级到本版"
+  "versionCode": 158,
+  "versionName": "2.12.21",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.21.apk",
+  "notes": "2.12.21 恢复 jsDelivr 并优化下载顺序：\n· 关键修复：仓库体积曾超过 jsDelivr 的 50MB 上限，导致该源对全仓库文件都 403；已清理到 39.6MB，jsDelivr 恢复可用\n· 下载顺序改为 ghfast（国内加速，最快）→ jsDelivr 三线路 → ghproxy → gh-proxy → 原始地址\n· 超时参数按实测调整：单源 2 分钟、连续 15 秒无数据换源、全程 5 分钟\n· 实测 jsDelivr 下载 5.88MB 商店包 HTTP 200 完整成功"
 }
