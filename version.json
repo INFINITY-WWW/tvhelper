@@ -1,6 +1,6 @@
 {
-  "versionCode": 149,
-  "versionName": "2.12.12",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.12.apk",
-  "notes": "2.12.12 修复「安装被电视校验拦截」：\n· 识别 INSTALL_FAILED_VERIFICATION_FAILURE（小米电视等固件的安装校验）\n· 自动依次尝试四种方式：关校验后会话安装 → 传统 pm install → 以小米安装器身份安装 → 以系统安装器身份安装\n· 装完把校验开关恢复原值，不永久改电视设置\n· 日志会写明每一步在做什么，失败时能看出卡在哪"
+  "versionCode": 150,
+  "versionName": "2.12.13",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.13.apk",
+  "notes": "2.12.13 修复商店下载被域名解析拦截：\n· 超级直播 3.6.0、阿里TV 1.3.7 改为托管在本仓库 store/ 目录\n· 下载优先走 jsDelivr 镜像（国内可解析、实测 5.88MB 完整下载）\n· 不再直接依赖 github.com 域名（手机 DNS 解析不了时以前会整条失败）\n· 远程目录已同步，旧版 App 刷新商店即生效"
 }
