@@ -1,6 +1,6 @@
 {
-  "versionCode": 152,
-  "versionName": "2.12.15",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.15.apk",
-  "notes": "2.12.15 版本号改为由官网实时提供（根治「清单永远慢半拍」）：\n· 新增官网版本探测：直接抓 halo-tv.pages.dev 首页的版本号\n· 最新版 = max(官网, 清单)，清单只做兜底，不再出现「已装 4.1 比清单 4.0 还新」\n· 官网版本缓存 6 小时，不反复请求\n· 仓库镜像与 versions.json 同步到 Halo 4.1（standard/guard 317、lite 162，均已验校）\n· 升级时会自动用官网地址 HaloTV-4.1-*.apk 下载真最新版"
+  "versionCode": 153,
+  "versionName": "2.12.16",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.16.apk",
+  "notes": "2.12.16 两个桌面都改成「官网为准」：\n· Halo：抓官网首页版本号（当前 4.1）\n· Aerial：官网文件不带版本号，改为下载官方 APK 读内部 versionName（当前 2.23，约 3MB，6 小时一次）\n· 最新版 = max(官网探测, versions.json)，清单不再决定对错\n· Aerial 下载顺序改为官网优先（官网 2.23 > 旧镜像 2.17）\n· 仓库镜像同步：Halo 4.1、Aerial 2.23，均已用 aapt2 校验"
 }
