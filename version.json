@@ -1,6 +1,6 @@
 {
-  "versionCode": 156,
-  "versionName": "2.12.19",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.19.apk",
-  "notes": "2.12.19 修复版本显示不一致（真凶）：\n· 关键 bug：列表副标题的刷新函数一开头读不到电视安装列表就直接 return，导致版本号永远停在清单旧值\n· 现在没连电视也会先刷新版本号，安装状态留空即可\n· 列表与「该装哪个」统一使用同一来源：官网探测 > 清单 > 内置\n· Aerial Lite 独立探测（官网 1.45，与完整版 2.23 不同，之前被错写成 2.23）\n· 官网探测未完成时按 2.5/5/10/15 秒自动重试刷新\n实测：Aerial 2.23 / Guard 2.23 / Lite 1.45 / Halo 4.1 全部与官网一致"
+  "versionCode": 157,
+  "versionName": "2.12.20",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.20.apk",
+  "notes": "2.12.20 下载不再一卡十分钟：\n· 单源限时 45 秒、连续 12 秒没数据立即换源、全程最多 3 分钟\n· 读超时从 60 秒收紧到 25 秒（网络卡住时快速切换）\n· 6 个源按 jsDelivr(cdn/gcore/fastly) → ghfast → ghproxy → gh-proxy → 原始地址 依次尝试\n· 全部失败会明确说「所有下载源都失败」，不再让人干等\n说明：旧版（2.12.13 及以前）根本不会尝试 jsDelivr，所以会卡在 ghproxy/github.com，请升级到本版"
 }
