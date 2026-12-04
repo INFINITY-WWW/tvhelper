@@ -1,6 +1,6 @@
 {
-  "versionCode": 158,
-  "versionName": "2.12.21",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.21.apk",
-  "notes": "2.12.21 恢复 jsDelivr 并优化下载顺序：\n· 关键修复：仓库体积曾超过 jsDelivr 的 50MB 上限，导致该源对全仓库文件都 403；已清理到 39.6MB，jsDelivr 恢复可用\n· 下载顺序改为 ghfast（国内加速，最快）→ jsDelivr 三线路 → ghproxy → gh-proxy → 原始地址\n· 超时参数按实测调整：单源 2 分钟、连续 15 秒无数据换源、全程 5 分钟\n· 实测 jsDelivr 下载 5.88MB 商店包 HTTP 200 完整成功"
+  "versionCode": 159,
+  "versionName": "2.12.22",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.22.apk",
+  "notes": "2.12.22 增加「停用原厂桌面」黑屏保护：\n· 停用前先检查当前默认桌面是否已是 Halo/Aerial 等第三方桌面，不是就拒绝执行并给出提示\n· 停用后立刻复核 HOME 指向，若掉到 FallbackHome 会立即自动恢复原厂桌面并提示原因\n· 避免「禁用原生桌面后开机黑屏」这类事故再次发生"
 }
