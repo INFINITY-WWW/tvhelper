@@ -1,6 +1,6 @@
 {
-  "versionCode": 162,
-  "versionName": "2.12.25",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.25.apk",
-  "notes": "2.12.25 识别「角色已设置但首选桌面被固件锁」的情况：\n· 桌面诊断显示 HOME 角色已归属 Halo，但首选桌面仍是小米桌面时，不再误判为失败\n· 这种状态下停用原厂桌面会放行（不再被保护逻辑挡住），并保留停用后的自动回滚\n· 原因：小米固件锁定首选桌面，角色改动要等原厂桌面不再抢占才生效；停用是最直接的办法"
+  "versionCode": 163,
+  "versionName": "2.12.26",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.26.apk",
+  "notes": "2.12.26 修复「停用原厂桌面被误判回滚」：\n· 之前用 resolve-activity 判断，停用后会误报 FallbackHome，导致明明能用却被自动回滚\n· 现在改为「按 HOME 后看实际前台」：前台是第三方桌面就判定成功，不再误回滚\n· 实测小米电视：停用原生桌面 + HOME 角色归 Aerial 后，重启直接进入 Aerial，无黑屏、无 2 秒原生桌面闪烁\n· 保留真正失败时的自动回滚（恢复原厂桌面）"
 }
