@@ -1,6 +1,6 @@
 {
-  "versionCode": 161,
-  "versionName": "2.12.24",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.24.apk",
-  "notes": "2.12.24 解决「按 HOME 先回原生桌面再跳回来」：\n· 新增「桌面诊断」按钮：一次列出 当前用户 / 候选桌面 / 默认桌面 / HOME 角色持有者 / 已禁用包\n· 设置默认桌面改为带 --user 的双接口调用（多用户/儿童模式的电视上不带 --user 会静默失败）\n· 诊断结果会直接写明：默认桌面是否等于第三方桌面，不等就给出下一步该去哪手动设\n原因说明：按 HOME 先看到原生桌面再被抢回，是因为系统默认主屏仍是小米桌面，第三方桌面的守护在 2 秒内抢回前台；只有把默认主屏改成第三方桌面（并可选停用原生桌面）才能彻底消除"
+  "versionCode": 162,
+  "versionName": "2.12.25",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.25.apk",
+  "notes": "2.12.25 识别「角色已设置但首选桌面被固件锁」的情况：\n· 桌面诊断显示 HOME 角色已归属 Halo，但首选桌面仍是小米桌面时，不再误判为失败\n· 这种状态下停用原厂桌面会放行（不再被保护逻辑挡住），并保留停用后的自动回滚\n· 原因：小米固件锁定首选桌面，角色改动要等原厂桌面不再抢占才生效；停用是最直接的办法"
 }
