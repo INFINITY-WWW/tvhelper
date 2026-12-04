@@ -1,6 +1,6 @@
 {
-  "versionCode": 159,
-  "versionName": "2.12.22",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.22.apk",
-  "notes": "2.12.22 增加「停用原厂桌面」黑屏保护：\n· 停用前先检查当前默认桌面是否已是 Halo/Aerial 等第三方桌面，不是就拒绝执行并给出提示\n· 停用后立刻复核 HOME 指向，若掉到 FallbackHome 会立即自动恢复原厂桌面并提示原因\n· 避免「禁用原生桌面后开机黑屏」这类事故再次发生"
+  "versionCode": 160,
+  "versionName": "2.12.23",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.23.apk",
+  "notes": "2.12.23 让「设置默认桌面」真正生效：\n· setHome 改为双通道：先 cmd role add-role-holder android.app.role.HOME，再 cmd package set-home-activity\n· 部署完成后立即核对默认桌面是否真的切成 Halo/Aerial，没切成会明确提示去电视设置里手动选\n· 桌面救援页新增「设为默认桌面」按钮，一键设置并回显结果\n· 停用原厂桌面的黑屏保护保留：默认桌面不是第三方就拒绝执行\n说明：小米电视开机先闪原生桌面，是因为固件开机广播强制拉起 PatchWall；只有「设默认桌面 + 停用原生桌面」两步都完成，才能开机直接进 Halo/Aerial"
 }
