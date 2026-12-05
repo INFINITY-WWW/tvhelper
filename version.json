@@ -1,6 +1,6 @@
 {
-  "versionCode": 163,
-  "versionName": "2.12.26",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.26.apk",
-  "notes": "2.12.26 修复「停用原厂桌面被误判回滚」：\n· 之前用 resolve-activity 判断，停用后会误报 FallbackHome，导致明明能用却被自动回滚\n· 现在改为「按 HOME 后看实际前台」：前台是第三方桌面就判定成功，不再误回滚\n· 实测小米电视：停用原生桌面 + HOME 角色归 Aerial 后，重启直接进入 Aerial，无黑屏、无 2 秒原生桌面闪烁\n· 保留真正失败时的自动回滚（恢复原厂桌面）"
+  "versionCode": 164,
+  "versionName": "2.12.27",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.27.apk",
+  "notes": "2.12.27 连接失败会自己判因：\n· EHOSTUNREACH / No route to host → 判断为「IP 变了或电视没连 Wi-Fi」，并自动扫描局域网找电视新 IP\n· ECONNREFUSED → 提示「IP 通但 5555 没开，去电视打开 ADB 调试」\n· 超时 → 提示检查是否同 Wi-Fi（2.4G/5G/访客网络隔离）\n· 授权相关 → 提示看电视屏幕点「允许」\n不再只给一句原始异常信息"
 }
