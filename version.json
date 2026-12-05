@@ -1,6 +1,6 @@
 {
-  "versionCode": 164,
-  "versionName": "2.12.27",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.27.apk",
-  "notes": "2.12.27 连接失败会自己判因：\n· EHOSTUNREACH / No route to host → 判断为「IP 变了或电视没连 Wi-Fi」，并自动扫描局域网找电视新 IP\n· ECONNREFUSED → 提示「IP 通但 5555 没开，去电视打开 ADB 调试」\n· 超时 → 提示检查是否同 Wi-Fi（2.4G/5G/访客网络隔离）\n· 授权相关 → 提示看电视屏幕点「允许」\n不再只给一句原始异常信息"
+  "versionCode": 165,
+  "versionName": "2.12.28",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.28.apk",
+  "notes": "2.12.28 部署桌面的下载更耐折腾：\n· 每个下载地址重试 2 次（之前只试一次，网络抖一下就整单失败）\n· 单源连续 15 秒无数据 / 超过 2 分钟自动换源\n· 下载顺序改为「自有镜像优先」：ghfast/jsDelivr 走起，官网 pages.dev 放后面兜底\n· 失败信息会写明具体原因（HTTP 状态码/超时/中断），不再只报「没有可用下载地址」\n· 全部失败时提示可用「本地 APK 推送」兜底\n· 同步 Aerial 2.24（180）到清单与仓库镜像"
 }
