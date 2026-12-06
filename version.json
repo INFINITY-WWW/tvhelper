@@ -1,6 +1,6 @@
 {
-  "versionCode": 166,
-  "versionName": "2.12.29",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.29.apk",
-  "notes": "2.12.29 本地 APK 扫描改成递归，抖音等深层目录也能扫到：\n· 之前只扫 /sdcard 根目录和 Download 两层，子目录里的包扫不到\n· 现在递归扫描 Download/DCIM/Pictures/Movies/Documents 以及 抖音/Douyin/tencent/WeiXin/Quark 等常见目录，最多 4 层\n· 媒体库查询从只有 Downloads 扩展到 Downloads + Files 两套集合，覆盖更广\n· 自动跳过 Android/data、Android/obb、隐藏目录（系统不允许访问）\n实测：/sdcard/抖音/下载/收到的文件/xxx.apk 能被扫到"
+  "versionCode": 167,
+  "versionName": "2.12.30",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.12.30.apk",
+  "notes": "2.12.30 应用商店新增红果TV：\n· 红果TV 0.16.33（versionCode 54），第三方电视客户端，非官方\n· 安装包已托管到仓库 store/hongguotv-0.16.33.apk，SHA256 与官方 SHA256SUMS 一致\n· 下载走 ghfast / jsDelivr 双通道\n· 说明：需登录红果账号；上游接口变动时可能失效，可在应用详情里跳官网\n· 同时改进本地 APK 扫描：递归扫描抖音等深层目录（2.12.29 的内容）"
 }
