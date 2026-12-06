@@ -73,6 +73,18 @@
                      "versionCode":  0,
                      "iconText":  "管",
                      "category":  "工具"
+                 },
+                 {
+                     "id":  "hongguotv",
+                     "name":  "红果TV",
+                     "pkg":  "com.hongguotv.nativeapp",
+                     "desc":  "免费短剧大屏看，第三方电视客户端（非官方，需登录红果账号）",
+                     "tvApkUrl":  "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/store/hongguotv-0.16.33.apk",
+                     "officialPage":  "https://github.com/N3urda/hongguoTV/releases",
+                     "version":  "0.16.33",
+                     "versionCode":  54,
+                     "iconText":  "红",
+                     "category":  "影视"
                  }
              ]
 }
