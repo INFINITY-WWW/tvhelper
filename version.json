@@ -1,6 +1,6 @@
 {
-  "versionCode": 175,
-  "versionName": "2.13.7",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.7.apk",
-  "notes": "2.13.7 针对「手机 DNS 挂了导致下载全失败」：\n· GitHub 发布包加速镜像从 3 个扩到 8 个：ghfast、llkk、moeyy、ghproxy.cc、gh-proxy.net、gitmirror、ghproxy、gh-proxy\n· 全部失败时不再只说一句错误，而是给出四步可操作处理：改 DNS 为 223.5.5.5/114.114.114.114、飞行模式重连、关掉 VPN/拦截类 App、用电脑下载后本地推送\n说明：这次日志里 ghfast/ghproxy/gh-proxy/github 全部「无法解析域名」，是手机 DNS 本身失效，不是下载源挂了；同网络下电视自己解析这些域名是正常的"
+  "versionCode": 176,
+  "versionName": "2.13.8",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.8.apk",
+  "notes": "2.13.8 商店新增两款影视应用：\n· HGTV 1.4.1.4（com.hgtv.star）短剧聚合，可不登录直接看；3.82MB，已托管在仓库 store/，jsDelivr 可下\n· CatTV 1.3.8（com.cattv.mobile）影视聚合，需自己导入视频源接口；42.8MB，放到自有 release 镜像走 ghfast\n· 两款都使用原生图标（从安装包自适应图标合成）\n商店现有 11 个应用：搜剧AI、看剧AI、超级直播、阿里TV、Railux、应用管家、红果TV、柴柴Emby、AfuseKt TV版、HGTV、CatTV"
 }
