@@ -1,6 +1,6 @@
 {
-  "versionCode": 171,
-  "versionName": "2.13.3",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.3.apk",
-  "notes": "2.13.3 修「切页面后按钮状态被重置」：\n· 部署/切换桌面也纳入后台任务登记：开始后按钮固定显示「进行中…」并禁用，离开页面再回来仍是进行中，不会又变回「切换 / 安装」\n· 同一版本重复点击会被拦下，不会起两个任务\n· 部署开始和结束各发一条通知，离开 App 也能看到结果\n· 部署页顶部新增「上次操作结果」，回来看得到最近几条部署/切换结果\n说明：日志里 Halo 4.2.1 提示「该源只有 4.1」，是因为官方镜像还没同步 4.2.1，已自动换源重试"
+  "versionCode": 172,
+  "versionName": "2.13.4",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.4.apk",
+  "notes": "2.13.4 修连接反复断开与日志刷屏：\n· 自启状态检查从「每个应用查一次」改成「一条命令批量取回」，少掉了上百次 shell 往返（这是电视 adbd 被拖断的主因）\n· 批量查询不可用时自动退回逐个查询，不会没结果\n· 握手/重连日志做去重节流：同样的话 8~15 秒内只说一次，不再刷几十行\n· 另外 Halo 镜像已同步到 4.2.1（standard/guard/lite），之前切换失败是因为镜像只有 4.1"
 }
