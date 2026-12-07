@@ -36,7 +36,8 @@
                      "version":  "3.6.0",
                      "versionCode":  390,
                      "iconText":  "超",
-                     "category":  "直播"
+                     "category":  "直播",
+                     "sha256":  "7c1308f059044d14bb8cebbc1c44c1d224337fa01236753146023ef2bef5c9bd"
                  },
                  {
                      "id":  "aliiptv",
@@ -48,7 +49,8 @@
                      "version":  "1.3.7",
                      "versionCode":  37,
                      "iconText":  "阿",
-                     "category":  "直播"
+                     "category":  "直播",
+                     "sha256":  "422119dd520d7402a5ad18f7e9cb1a8c772613c24334398aaede110b0d02014c"
                  },
                  {
                      "id":  "railux",
@@ -84,7 +86,8 @@
                      "version":  "0.16.33",
                      "versionCode":  54,
                      "iconText":  "红",
-                     "category":  "影视"
+                     "category":  "影视",
+                     "sha256":  "f7136fc86f12cf8b8933a6ef72df562afd9f9a61bd762a1443b7e976b98e7d21"
                  },
                  {
                      "id":  "chaichai-emby",
@@ -120,7 +123,8 @@
                      "version":  "1.4.1.4",
                      "versionCode":  109,
                      "iconText":  "H",
-                     "category":  "影视"
+                     "category":  "影视",
+                     "sha256":  "4894f16b1c525c56a83f8b5fdf98ca5214e763a72bf6bddfe9bbb470c8cf36b7"
                  },
                  {
                      "id":  "cattv",
@@ -132,7 +136,8 @@
                      "version":  "1.3.8",
                      "versionCode":  51,
                      "iconText":  "C",
-                     "category":  "影视"
+                     "category":  "影视",
+                     "sha256":  "46db1e2c663d4369c6b77c206afa307d2fac4a289fcc1eb3ffa0c049ab2c139e"
                  }
              ]
 }
