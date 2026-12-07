@@ -85,6 +85,30 @@
                      "versionCode":  54,
                      "iconText":  "红",
                      "category":  "影视"
+                 },
+                 {
+                     "id":  "chaichai-emby",
+                     "name":  "柴柴Emby",
+                     "pkg":  "com.dh.myembyapp",
+                     "desc":  "第三方 Emby 电视客户端，支持弹幕与进度同步（需有自己的 Emby 服务器）",
+                     "tvApkUrl":  "https://github.com/dh374374/ChaiChaiEmbyTV/releases/download/v0.3.2-alpha5/ChaiChaiEmbyTV-0.3.2-alpha5-arm64-v8a.apk",
+                     "officialPage":  "https://github.com/dh374374/ChaiChaiEmbyTV/releases",
+                     "version":  "0.3.2-alpha5",
+                     "versionCode":  32,
+                     "iconText":  "柴",
+                     "category":  "播放"
+                 },
+                 {
+                     "id":  "afusektv",
+                     "name":  "AfuseKt TV版",
+                     "pkg":  "com.attempt.afusektv",
+                     "desc":  "网盘 / Emby / WebDAV 影视播放器，TV 端只负责播放（建库请用手机端 AfuseKt）",
+                     "tvApkUrl":  "https://github.com/AttemptD/AfuseKtV-release/releases/download/AfuseKtV-4.0.0/AfusektV-armeabi-v7aRelease_4.0.0.apk",
+                     "officialPage":  "https://github.com/AttemptD/AfuseKtV-release/releases",
+                     "version":  "4.0.0",
+                     "versionCode":  10764,
+                     "iconText":  "A",
+                     "category":  "播放"
                  }
              ]
 }
