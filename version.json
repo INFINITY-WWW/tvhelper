@@ -1,6 +1,6 @@
 {
-  "versionCode": 178,
-  "versionName": "2.13.10",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.10.apk",
-  "notes": "2.13.10 分块推送更抗抖动：\n· 分块从 2MB 缩到 1MB，Wi-Fi 一断只重传 1MB，不再整包重来\n· 每块推完都用 wc -c 核对电视上的实际大小，不一致就重传（最多 4 次）\n· 全部块合并后再核对一次总大小，对不上直接放弃并提示重试，不会拿残缺包装到电视上\n· 日志会写「第 x/y 块重试（原因）」，能看出是网络抖动还是别的问题"
+  "versionCode": 179,
+  "versionName": "2.13.11",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.11.apk",
+  "notes": "2.13.11 下载前先并发探测，不再逐个干等：\n· 拿到候选地址后，最多 8 个源同时用 4 秒超时探测一遍，能连上的排到最前\n· 实测收益：之前 CatTV 挨个试 7 个加速器、每个 2 次、每次约 18 秒，白白耗了 4 分钟；现在 5 秒内就能定位到「GitHub 原地址其实最快」\n· 日志会写「源探测：可用 x/y 个，优先用 xxx」，一眼看出当时哪个源能通\n· 更新下载（检查更新那个）也走同一套探测逻辑\n· 分块推送 1MB 逐块校验继续保留，这次 CatTV 第 40 块重传一次就过了"
 }
