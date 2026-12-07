@@ -1,6 +1,6 @@
 {
-  "versionCode": 177,
-  "versionName": "2.13.9",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.9.apk",
-  "notes": "2.13.9 下载失败时会自己诊断网络：\n· 新增网络自检：逐个查 ghfast / github / jsDelivr / raw 解析到 IPv4 还是 IPv6、有没有解析失败\n· 发现「只有 IPv6」或「解析失败」时，直接提示关 IPv6 或换 223.5.5.5 的 DNS\n· 针对这次的实际情况：日志里 llkk 加速连到了一个 Facebook 的 IPv6 地址（2a03:2880:...），说明手机 DNS 被劫持 + IPv6 不通；电视上两个应用已用电脑直推装好"
+  "versionCode": 178,
+  "versionName": "2.13.10",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.10.apk",
+  "notes": "2.13.10 分块推送更抗抖动：\n· 分块从 2MB 缩到 1MB，Wi-Fi 一断只重传 1MB，不再整包重来\n· 每块推完都用 wc -c 核对电视上的实际大小，不一致就重传（最多 4 次）\n· 全部块合并后再核对一次总大小，对不上直接放弃并提示重试，不会拿残缺包装到电视上\n· 日志会写「第 x/y 块重试（原因）」，能看出是网络抖动还是别的问题"
 }
