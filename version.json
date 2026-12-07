@@ -1,6 +1,6 @@
 {
-  "versionCode": 170,
-  "versionName": "2.13.2",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.2.apk",
-  "notes": "2.13.2 补上当贝投影的 ADB 指引：\n· 新增「当贝投影」机型档案（DB2021B/HY2S 这类型号也能匹配到）\n· 机型匹配改为「型号 + 品牌 + 厂商」一起判断，型号名里不带品牌的机器也能认出来\n· 连接成功后日志会直接给出该机型的 ADB 开启路径；开不了时也会提示备用办法（当贝助手 → ADB 测试 / 应用管家 → 临时开启 ADB 无线调试）"
+  "versionCode": 171,
+  "versionName": "2.13.3",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.3.apk",
+  "notes": "2.13.3 修「切页面后按钮状态被重置」：\n· 部署/切换桌面也纳入后台任务登记：开始后按钮固定显示「进行中…」并禁用，离开页面再回来仍是进行中，不会又变回「切换 / 安装」\n· 同一版本重复点击会被拦下，不会起两个任务\n· 部署开始和结束各发一条通知，离开 App 也能看到结果\n· 部署页顶部新增「上次操作结果」，回来看得到最近几条部署/切换结果\n说明：日志里 Halo 4.2.1 提示「该源只有 4.1」，是因为官方镜像还没同步 4.2.1，已自动换源重试"
 }
