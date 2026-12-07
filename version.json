@@ -1,6 +1,6 @@
 {
-  "versionCode": 169,
-  "versionName": "2.13.1",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.1.apk",
-  "notes": "2.13.1 三处改进：\n· 红果TV 使用原生图标；以后商店应用若没自带图标，会在下载安装包后自动从 APK 里抽图标缓存，不再显示占位色块\n· 应用管理文案全部改成自己的说法：可以清掉 / 清掉会少点功能 / 已收起 / 出厂自带 / 自己装的；统计行、按钮、说明都重写\n· 卸载支持后台进行 + 通知栏提醒：开始和结束各发一条通知，离开页面也能看到结果；重新进入页面会显示「上次操作结果」和每行的进行中/已移除/已停用状态"
+  "versionCode": 170,
+  "versionName": "2.13.2",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.2.apk",
+  "notes": "2.13.2 补上当贝投影的 ADB 指引：\n· 新增「当贝投影」机型档案（DB2021B/HY2S 这类型号也能匹配到）\n· 机型匹配改为「型号 + 品牌 + 厂商」一起判断，型号名里不带品牌的机器也能认出来\n· 连接成功后日志会直接给出该机型的 ADB 开启路径；开不了时也会提示备用办法（当贝助手 → ADB 测试 / 应用管家 → 临时开启 ADB 无线调试）"
 }
