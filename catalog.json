@@ -109,6 +109,30 @@
                      "versionCode":  10764,
                      "iconText":  "A",
                      "category":  "播放"
+                 },
+                 {
+                     "id":  "hgtv",
+                     "name":  "HGTV",
+                     "pkg":  "com.hgtv.star",
+                     "desc":  "短剧聚合播放器，走红果短剧内容（非官方客户端，可不登录直接看）",
+                     "tvApkUrl":  "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/store/hgtv-1.4.1.4.apk",
+                     "officialPage":  "https://github.com/pan8664716/HGTV/releases",
+                     "version":  "1.4.1.4",
+                     "versionCode":  109,
+                     "iconText":  "H",
+                     "category":  "影视"
+                 },
+                 {
+                     "id":  "cattv",
+                     "name":  "CatTV",
+                     "pkg":  "com.cattv.mobile",
+                     "desc":  "影视聚合播放器，需要自己导入视频源接口；TV 端遥控器已适配",
+                     "tvApkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/cattv-1.3.8-arm64.apk",
+                     "officialPage":  "https://github.com/cx342662/CatTV/releases",
+                     "version":  "1.3.8",
+                     "versionCode":  51,
+                     "iconText":  "C",
+                     "category":  "影视"
                  }
              ]
 }
