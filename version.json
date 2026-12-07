@@ -1,6 +1,6 @@
 {
-  "versionCode": 174,
-  "versionName": "2.13.6",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.6.apk",
-  "notes": "2.13.6 修「下载更新卡住」+ 仓库瘦身：\n· 更新下载改成多源顺序重试（ghfast → jsDelivr 三线路 → ghproxy → 原始），每源限时，连续 15 秒无数据自动换源，全程最多 2 分钟\n· 下载有了明确的结束标志：失败会写「更新下载失败：原因（点这里重试）」，不再永远停在「正在连接下载源」\n· 进度轮询加了 6 分钟上限，异常时也会收尾，不会无限转圈\n· 桌面安装包镜像移到 GitHub Release 存放，仓库从 43.5MB 降到 22.1MB，jsDelivr 余量更足；App 下载地址已同步切换（ghfast 自动加速）"
+  "versionCode": 175,
+  "versionName": "2.13.7",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.7.apk",
+  "notes": "2.13.7 针对「手机 DNS 挂了导致下载全失败」：\n· GitHub 发布包加速镜像从 3 个扩到 8 个：ghfast、llkk、moeyy、ghproxy.cc、gh-proxy.net、gitmirror、ghproxy、gh-proxy\n· 全部失败时不再只说一句错误，而是给出四步可操作处理：改 DNS 为 223.5.5.5/114.114.114.114、飞行模式重连、关掉 VPN/拦截类 App、用电脑下载后本地推送\n说明：这次日志里 ghfast/ghproxy/gh-proxy/github 全部「无法解析域名」，是手机 DNS 本身失效，不是下载源挂了；同网络下电视自己解析这些域名是正常的"
 }
