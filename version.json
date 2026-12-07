@@ -1,6 +1,6 @@
 {
-  "versionCode": 173,
-  "versionName": "2.13.5",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.5.apk",
-  "notes": "2.13.5 应用商店新增两款播放器：\n· 柴柴Emby 0.3.2-alpha5（com.dh.myembyapp），第三方 Emby 电视客户端，带弹幕；用 arm64 包，已校验包名与版本\n· AfuseKt TV版 4.0.0（com.attempt.afusektv），网盘/Emby/WebDAV 播放器；TV 端只播放，建库要用手机端 AfuseKt\n· 两款都带原生图标（从安装包里提取）\n· 这两个包体积大（45MB / 98MB），直接走 GitHub 原链 + ghfast 加速，不占自有仓库空间（仓库仍 43MB，低于 jsDelivr 上限）\n说明：AfuseKt TV 端首次打开只能登录、不能自己加资源库，需要先用手机版 AfuseKt 建库再同步"
+  "versionCode": 174,
+  "versionName": "2.13.6",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.13.6.apk",
+  "notes": "2.13.6 修「下载更新卡住」+ 仓库瘦身：\n· 更新下载改成多源顺序重试（ghfast → jsDelivr 三线路 → ghproxy → 原始），每源限时，连续 15 秒无数据自动换源，全程最多 2 分钟\n· 下载有了明确的结束标志：失败会写「更新下载失败：原因（点这里重试）」，不再永远停在「正在连接下载源」\n· 进度轮询加了 6 分钟上限，异常时也会收尾，不会无限转圈\n· 桌面安装包镜像移到 GitHub Release 存放，仓库从 43.5MB 降到 22.1MB，jsDelivr 余量更足；App 下载地址已同步切换（ghfast 自动加速）"
 }
