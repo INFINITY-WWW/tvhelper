@@ -1,6 +1,6 @@
 {
-  "versionCode": 186,
-  "versionName": "2.14.5",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.5.apk",
-  "notes": "2.14.5 修「装到手机」按钮不跟随状态：\n· 之前列表每 2.5 秒刷新一次，把手机应用也按电视的已装状态重置成「安装」，所以点了没反应\n· 现在手机应用单独走一套状态：装到手机 → 下载中 32%（实时百分比）→ 已装到手机\n· 下载期间按钮禁用并显示进度，避免重复点击\n· 首次装会引导去打开「安装未知应用」权限（安卓 8 以上必须），开完回来再点一次即可\n· 装完回到商店，按钮自动变成「已装到手机」"
+  "versionCode": 187,
+  "versionName": "2.14.6",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.6.apk",
+  "notes": "2.14.6 商店里的 CatTV 换成 TV 版：\n· 之前挂的是手机版（com.cattv.mobile，42.8MB，手机上用的）\n· 现在换成 TV 版：CatTV TV v84（com.cattv.tv，1.3.4-TV-v84，versionCode 146，34.8MB），遥控器焦点、选集、字幕设置都是按电视适配的\n· 顺带核对过官方发布的 sha256，一致\n· 图标换成 TV 版自己的图标\n· 已经帮你把 TV 版装到电视上了；手机那版 com.cattv.mobile 还留着，不用的话可以在「应用管理」里卸掉"
 }
