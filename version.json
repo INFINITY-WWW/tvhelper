@@ -1,6 +1,6 @@
 {
-  "versionCode": 185,
-  "versionName": "2.14.4",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.4.apk",
-  "notes": "2.14.4 手机手柄换成全中文的 PhoneKB：\n· 新应用：PhoneKB 手机手柄（com.phonekb，0.42.0），界面全中文，把手机变成蓝牙键盘/触控板/媒体遥控/游戏手柄，电视端不用装任何东西\n· 已移除原来那个英文界面的 Bluke\n· 装到手机的流程不变：点「装到手机」→ 下载（带 sha256 校验）→ 系统安装器\n实测：模拟器上界面确认为中文（使用说明、平板模式、键盘布局等），只有系统弹的蓝牙权限框是英文，那是安卓系统自己的提示"
+  "versionCode": 186,
+  "versionName": "2.14.5",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.5.apk",
+  "notes": "2.14.5 修「装到手机」按钮不跟随状态：\n· 之前列表每 2.5 秒刷新一次，把手机应用也按电视的已装状态重置成「安装」，所以点了没反应\n· 现在手机应用单独走一套状态：装到手机 → 下载中 32%（实时百分比）→ 已装到手机\n· 下载期间按钮禁用并显示进度，避免重复点击\n· 首次装会引导去打开「安装未知应用」权限（安卓 8 以上必须），开完回来再点一次即可\n· 装完回到商店，按钮自动变成「已装到手机」"
 }
