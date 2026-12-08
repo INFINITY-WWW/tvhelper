@@ -138,6 +138,19 @@
                      "iconText":  "C",
                      "category":  "影视",
                      "sha256":  "46db1e2c663d4369c6b77c206afa307d2fac4a289fcc1eb3ffa0c049ab2c139e"
+                 },
+                 {
+                     "id":  "childhood-arcade",
+                     "name":  "童年游戏厅",
+                     "pkg":  "org.childhood.arcade",
+                     "desc":  "把街机、红白机经典游戏搬到电视上，遥控器/手柄操作；游戏本体在厅内下载",
+                     "tvApkUrl":  "https://github.com/TT-csk/childhood-arcade/releases/download/v2.2.0/childhood-arcade-2.2.0-arm64.apk",
+                     "officialPage":  "https://github.com/TT-csk/childhood-arcade/releases",
+                     "version":  "2.2.0",
+                     "versionCode":  230,
+                     "iconText":  "游",
+                     "category":  "游戏",
+                     "sha256":  "937faeb7ca608b8c7a62ecce0879ae5ce4f954d5bef5ee437628964503506117"
                  }
              ]
 }
