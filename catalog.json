@@ -153,18 +153,18 @@
                      "sha256":  "937faeb7ca608b8c7a62ecce0879ae5ce4f954d5bef5ee437628964503506117"
                  },
                  {
-                     "id":  "bluke",
-                     "name":  "Bluke 蓝牙手柄",
-                     "pkg":  "dev.arnv.bluke",
-                     "desc":  "把手机变成蓝牙手柄/键盘/触控板，直接连电视当控制器用（装到手机，不是装到电视）",
-                     "tvApkUrl":  "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/store/bluke-1.1.0.apk",
-                     "officialPage":  "https://github.com/arnav-kr/Bluke/releases",
-                     "version":  "1.1.0",
-                     "versionCode":  10,
+                     "id":  "phonekb",
+                     "name":  "PhoneKB 手机手柄",
+                     "pkg":  "com.phonekb",
+                     "desc":  "全中文，把手机变成蓝牙键盘 / 触控板 / 媒体遥控 / 游戏手柄，连电视直接用，电视端不用装任何东西",
+                     "tvApkUrl":  "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/store/phonekb-0.42.0.apk",
+                     "officialPage":  "https://github.com/linxun314/phonekb/releases",
+                     "version":  "0.42.0",
+                     "versionCode":  83,
                      "iconText":  "柄",
                      "category":  "工具",
                      "target":  "phone",
-                     "sha256":  "8c34f683315c7ccacdc5f3cf78bf6e8d7b8546bfb83f7275d112dd8ae58b5487"
+                     "sha256":  "eda507ba62f5f5da2743f13c211de23bb25b76d8ebb6af8c0815030c9ab97160"
                  }
              ]
 }
