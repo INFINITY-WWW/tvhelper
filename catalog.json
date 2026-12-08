@@ -127,19 +127,6 @@
                      "sha256":  "4894f16b1c525c56a83f8b5fdf98ca5214e763a72bf6bddfe9bbb470c8cf36b7"
                  },
                  {
-                     "id":  "cattv",
-                     "name":  "CatTV",
-                     "pkg":  "com.cattv.mobile",
-                     "desc":  "影视聚合播放器，需要自己导入视频源接口；TV 端遥控器已适配",
-                     "tvApkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/cattv-1.3.8-arm64.apk",
-                     "officialPage":  "https://github.com/cx342662/CatTV/releases",
-                     "version":  "1.3.8",
-                     "versionCode":  51,
-                     "iconText":  "C",
-                     "category":  "影视",
-                     "sha256":  "46db1e2c663d4369c6b77c206afa307d2fac4a289fcc1eb3ffa0c049ab2c139e"
-                 },
-                 {
                      "id":  "childhood-arcade",
                      "name":  "童年游戏厅",
                      "pkg":  "org.childhood.arcade",
@@ -165,6 +152,19 @@
                      "category":  "工具",
                      "target":  "phone",
                      "sha256":  "eda507ba62f5f5da2743f13c211de23bb25b76d8ebb6af8c0815030c9ab97160"
+                 },
+                 {
+                     "id":  "cattv",
+                     "name":  "CatTV TV版",
+                     "pkg":  "com.cattv.tv",
+                     "desc":  "影视聚合播放器 TV 版，遥控器焦点已适配；需要自己导入视频源接口",
+                     "tvApkUrl":  "https://github.com/cx342662/CatTV/releases/download/tv-arm32-v84/CatTV-TV-ARM32-v84.apk",
+                     "officialPage":  "https://github.com/cx342662/CatTV/releases",
+                     "version":  "1.3.4-TV-v84",
+                     "versionCode":  146,
+                     "iconText":  "C",
+                     "category":  "影视",
+                     "sha256":  "90c6f7bfadbb50c0bb5615ecd48e9c1a811c83169bc3913302e0ed9ce8828595"
                  }
              ]
 }
