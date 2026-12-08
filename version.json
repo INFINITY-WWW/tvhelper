@@ -1,6 +1,6 @@
 {
-  "versionCode": 181,
-  "versionName": "2.14.0",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.0.apk",
-  "notes": "2.14.0 应用商店下载改成断点续传，不再「一断从头来」：\n· 下载中途断了，已下的字节保留，换源从断点继续，整体最多给 10 分钟\n· 首字节 35 秒宽限、之后连续 20 秒无数据才换源（之前从连接算 15 秒，把慢热加速器误杀了）\n· 目录里给已托管的应用加了 sha256 校验，下载完自动核对，包坏了会丢弃重下，不会装残包\n· 源探测继续保留：并发探一遍，能连上的排前面\n目标：不依赖电脑推送，别人手机上点安装也能成"
+  "versionCode": 182,
+  "versionName": "2.14.1",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.1.apk",
+  "notes": "2.14.1 商店新增「童年游戏厅」并加游戏分类：\n· 童年游戏厅 2.2.0（org.childhood.arcade），105MB，街机/红白机经典游戏合集，遥控器和手柄都能玩\n· 目录里带 sha256 校验，下载完自动核对，包不完整会丢弃重下\n· 下载走断点续传：105MB 大包中途断了可以接着下，不用从头再来\n· 商店分类新增「游戏」，现在共 12 个应用"
 }
