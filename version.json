@@ -1,6 +1,6 @@
 {
-  "versionCode": 184,
-  "versionName": "2.14.3",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.3.apk",
-  "notes": "2.14.3 取消「必须先连电视」的限制：\n· 首页所有入口未连接也能点开，页面正常显示\n· 页面顶部会有一条提示：「还没连接电视，浏览没问题；点安装/卸载/读取电视信息前需要先连上」，带「回首页连接」按钮\n· 应用商店这类纯浏览页面，未连接时也能直接看列表、看详情\n· 页面加载加了异常保护，未连接时不会闪退，出错会在日志里写明\n· 快捷入口（adb 深链）连不上时等待从 36 秒缩短到 12 秒，然后就打开页面"
+  "versionCode": 185,
+  "versionName": "2.14.4",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.4.apk",
+  "notes": "2.14.4 手机手柄换成全中文的 PhoneKB：\n· 新应用：PhoneKB 手机手柄（com.phonekb，0.42.0），界面全中文，把手机变成蓝牙键盘/触控板/媒体遥控/游戏手柄，电视端不用装任何东西\n· 已移除原来那个英文界面的 Bluke\n· 装到手机的流程不变：点「装到手机」→ 下载（带 sha256 校验）→ 系统安装器\n实测：模拟器上界面确认为中文（使用说明、平板模式、键盘布局等），只有系统弹的蓝牙权限框是英文，那是安卓系统自己的提示"
 }
