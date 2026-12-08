@@ -1,6 +1,6 @@
 {
-  "versionCode": 182,
-  "versionName": "2.14.1",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.1.apk",
-  "notes": "2.14.1 商店新增「童年游戏厅」并加游戏分类：\n· 童年游戏厅 2.2.0（org.childhood.arcade），105MB，街机/红白机经典游戏合集，遥控器和手柄都能玩\n· 目录里带 sha256 校验，下载完自动核对，包不完整会丢弃重下\n· 下载走断点续传：105MB 大包中途断了可以接着下，不用从头再来\n· 商店分类新增「游戏」，现在共 12 个应用"
+  "versionCode": 183,
+  "versionName": "2.14.2",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.2.apk",
+  "notes": "2.14.2 商店新增「装到手机」类型应用：\n· 新应用：Bluke 蓝牙手柄（dev.arnv.bluke，1.1.0），把手机变成蓝牙 HID 手柄/键盘/触控板，直接连电视用，电视端不需要装任何配套软件\n· 商店支持按应用指定安装目标：标「装到手机」的下载后唤起系统安装器装到本机，不会推到电视\n· 装到手机时会校验 sha256，并用断点续传下载\n说明：手机与电视蓝牙配对后，把 Bluke 切到 Gamepad 模式即可当手柄；首次安装系统会问「允许安装未知应用」，给助手授权一次即可"
 }
