@@ -171,14 +171,14 @@
                      "id":  "railux",
                      "name":  "Railux",
                      "pkg":  "com.railux.tv",
-                     "desc":  "AI 智能媒体播放器，自动刮削海报墙，支持 4K / HDR；已解锁会员状态",
-                     "tvApkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/railux-tv-1.3.1-membership.apk",
+                     "desc":  "AI 智能媒体播放器，自动刮削海报墙，支持 4K / HDR；已解锁会员，进度只存本地不上传",
+                     "tvApkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/railux-tv-1.3.1-localsync.apk",
                      "officialPage":  "https://railux.top/",
                      "version":  "1.3.1",
                      "versionCode":  12,
                      "iconText":  "R",
                      "category":  "播放",
-                     "sha256":  "7fc605311c209a82ff5d16513325e8449bcb96002aac96fa1382a06ada625541"
+                     "sha256":  "2bcf88da242b28e9774b141730af268f59ad9850518d53af6c2e10190b46d0dc"
                  }
              ]
 }
