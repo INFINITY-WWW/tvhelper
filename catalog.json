@@ -165,6 +165,19 @@
                      "iconText":  "C",
                      "category":  "影视",
                      "sha256":  "90c6f7bfadbb50c0bb5615ecd48e9c1a811c83169bc3913302e0ed9ce8828595"
+                 },
+                 {
+                     "id":  "pikpak",
+                     "name":  "PikPak TV版",
+                     "pkg":  "com.pikcloud.pikpak",
+                     "desc":  "磁力/BT 离线下载云盘，10TB 空间，原画在线播放；TV 版适配遥控器",
+                     "tvApkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/pikpak-tv-2.6.3.apk",
+                     "officialPage":  "https://mypikpak.com/tv",
+                     "version":  "2.6.3",
+                     "versionCode":  10293,
+                     "iconText":  "P",
+                     "category":  "网盘",
+                     "sha256":  "e93024cf8377d0b59a11aff643492505d00f259e165cd55f669f7a3a07e8e7ff"
                  }
              ]
 }
