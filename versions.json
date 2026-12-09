@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-08T13:54:53Z",
+    "updatedAt":  "2026-12-09T16:10:42Z",
     "note":  "桌面与应用的最新版本清单。App 用它判断「可升级」，避免把最新版写死在代码里。修改后立即生效（App 有 6 小时缓存）。",
     "launchers":  {
                       "aerial":  {
@@ -25,6 +25,7 @@
                  "com.hgtv.star":  "1.4.1.4",
                  "org.childhood.arcade":  "2.2.0",
                  "com.phonekb":  "0.42.0",
-                 "com.cattv.tv":  "1.3.4-TV-v84"
+                 "com.cattv.tv":  "1.3.4-TV-v84",
+                 "com.pikcloud.pikpak":  "2.6.3"
              }
 }
