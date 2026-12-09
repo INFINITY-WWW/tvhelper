@@ -1,6 +1,6 @@
 {
-  "versionCode": 188,
-  "versionName": "2.14.7",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.7.apk",
-  "notes": "2.14.7 商店新增 PikPak TV 版：\n· PikPak TV 2.6.3（com.pikcloud.pikpak，versionCode 10293），官方 TV 包，82.3MB\n· 磁力/BT/HTTP 离线下载云盘，10TB 空间，原画在线播放，遥控器已适配\n· 安装包已镜像到自有 release（走 ghfast 加速，比官方 CDN 快），带 sha256 校验\n· 商店共 14 个应用，网盘分类下现在有 PikPak"
+  "versionCode": 189,
+  "versionName": "2.14.8",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.8.apk",
+  "notes": "2.14.8 Railux 更新到最新版并解锁会员：\n· 商店原来挂的是 1.2，官网最新是 1.3.1，已更新\n· 会员门禁在 dd/w0 状态模型里：把 membership 标记恒为 true、拒绝原因清空，进度同步这类会员功能不再被界面拦住\n· 安装包已镜像到自有 release，带 sha256 校验\n说明：Railux 的某些会员能力（跨设备进度同步）由它服务器判定，服务器若仍返回 membership_required，数据就不会真正同步；本地只能解除界面限制"
 }
