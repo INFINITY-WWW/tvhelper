@@ -192,6 +192,20 @@
                      "iconText":  "抖",
                      "category":  "影视",
                      "sha256":  "b86cc2cfb38dd260a36b37e8356e6ecd8138296d2d90de6608f1b8b69b0fd235"
+                 },
+                 {
+                     "id":  "mydouyin-phone",
+                     "name":  "MyDouyin 手机版",
+                     "pkg":  "dev.margbug.mydouyin.android",
+                     "desc":  "第三方抖音客户端手机版，装到手机用（不是电视）；开源的 MyDouyin，非官方",
+                     "tvApkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/mydouyin-phone-0.2.83.apk",
+                     "officialPage":  "https://github.com/catmint163/MyDouyin-Android-Tablet/releases",
+                     "version":  "0.2.83",
+                     "versionCode":  111,
+                     "iconText":  "抖",
+                     "category":  "影视",
+                     "target":  "phone",
+                     "sha256":  "b0ca528fe4296c3b84360b3c38ef72df9bc4b35682bf75df1afe8155faf406f6"
                  }
              ]
 }
