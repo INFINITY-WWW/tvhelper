@@ -1,211 +1,895 @@
 {
-    "v":  6,
-    "note":  "应用商店目录。tvApkUrl 填官方直链（.apk），留空则按钮变为「打开官网」；pkg 用于判断已安装/升级；versionCode 为官网最新版本号。",
-    "apps":  [
-                 {
-                     "id":  "sojuai-tv",
-                     "name":  "搜剧AI",
-                     "pkg":  "com.baipiaozhe.tv",
-                     "desc":  "AI 影视搜索，聚合全网影视资源，TV 大屏版",
-                     "tvApkUrl":  "https://eliteres.fanruan.com/office/2026/10/06/7b21c193-bab5-4a3d-b56d-97a42b07d02a.apk",
-                     "officialPage":  "https://soju7.com/download",
-                     "version":  "0.2.13",
-                     "versionCode":  24,
-                     "iconText":  "搜",
-                     "category":  "影视"
-                 },
-                 {
-                     "id":  "kanjuai-tv",
-                     "name":  "看剧AI",
-                     "pkg":  "com.kanjuai.tv",
-                     "desc":  "AI 影视搜索，聚合全网影视资源，TV 大屏版",
-                     "tvApkUrl":  "https://eliteres.fanruan.com/office/2026/10/06/86a5883d-eeae-4d2f-bc52-0fd6831e04b2.apk?response-content-disposition=attachment;filename*=UTF-8%27%271791297133627_KanjuAITV-0.2.13-vc24.apk",
-                     "officialPage":  "https://kanju.ai/",
-                     "version":  "0.2.13",
-                     "versionCode":  24,
-                     "iconText":  "看",
-                     "category":  "影视"
-                 },
-                 {
-                     "id":  "cjzb",
-                     "name":  "超级直播",
-                     "pkg":  "com.hd.zhibo",
-                     "desc":  "电视直播盒子，央视/卫视/体育/地方频道，支持回看与自定义源",
-                     "tvApkUrl":  "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/store/cjzb-3.6.0.apk",
-                     "officialPage":  "https://github.com/mycjzb/com.hd.zhibo/releases",
-                     "version":  "3.6.0",
-                     "versionCode":  390,
-                     "iconText":  "超",
-                     "category":  "直播",
-                     "sha256":  "7c1308f059044d14bb8cebbc1c44c1d224337fa01236753146023ef2bef5c9bd"
-                 },
-                 {
-                     "id":  "aliiptv",
-                     "name":  "阿里TV",
-                     "pkg":  "com.tencent.wemeet.tv",
-                     "desc":  "超级直播的小米电视适配版，安装后不会被小米拦截",
-                     "tvApkUrl":  "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/store/aliiptv-arm64-v1.3.7.apk",
-                     "officialPage":  "https://github.com/mycjzb/com.hd.zhibo/releases",
-                     "version":  "1.3.7",
-                     "versionCode":  37,
-                     "iconText":  "阿",
-                     "category":  "直播",
-                     "sha256":  "422119dd520d7402a5ad18f7e9cb1a8c772613c24334398aaede110b0d02014c"
-                 },
-                 {
-                     "id":  "appmgr-tv",
-                     "name":  "应用管家",
-                     "pkg":  "",
-                     "desc":  "电视应用与文件管理，支持应用提取、卸载、局域网传输",
-                     "tvApkUrl":  "",
-                     "officialPage":  "https://share.feijipan.com/s/ZHVcIJIu",
-                     "version":  "",
-                     "versionCode":  0,
-                     "iconText":  "管",
-                     "category":  "工具"
-                 },
-                 {
-                     "id":  "hongguotv",
-                     "name":  "红果TV",
-                     "pkg":  "com.hongguotv.nativeapp",
-                     "desc":  "免费短剧大屏看，第三方电视客户端（非官方，需登录红果账号）",
-                     "tvApkUrl":  "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/store/hongguotv-0.16.33.apk",
-                     "officialPage":  "https://github.com/N3urda/hongguoTV/releases",
-                     "version":  "0.16.33",
-                     "versionCode":  54,
-                     "iconText":  "红",
-                     "category":  "影视",
-                     "sha256":  "f7136fc86f12cf8b8933a6ef72df562afd9f9a61bd762a1443b7e976b98e7d21"
-                 },
-                 {
-                     "id":  "chaichai-emby",
-                     "name":  "柴柴Emby",
-                     "pkg":  "com.dh.myembyapp",
-                     "desc":  "第三方 Emby 电视客户端，支持弹幕与进度同步（需有自己的 Emby 服务器）",
-                     "tvApkUrl":  "https://github.com/dh374374/ChaiChaiEmbyTV/releases/download/v0.3.2-alpha5/ChaiChaiEmbyTV-0.3.2-alpha5-arm64-v8a.apk",
-                     "officialPage":  "https://github.com/dh374374/ChaiChaiEmbyTV/releases",
-                     "version":  "0.3.2-alpha5",
-                     "versionCode":  32,
-                     "iconText":  "柴",
-                     "category":  "播放"
-                 },
-                 {
-                     "id":  "afusektv",
-                     "name":  "AfuseKt TV版",
-                     "pkg":  "com.attempt.afusektv",
-                     "desc":  "网盘 / Emby / WebDAV 影视播放器，TV 端只负责播放（建库请用手机端 AfuseKt）",
-                     "tvApkUrl":  "https://github.com/AttemptD/AfuseKtV-release/releases/download/AfuseKtV-4.0.0/AfusektV-armeabi-v7aRelease_4.0.0.apk",
-                     "officialPage":  "https://github.com/AttemptD/AfuseKtV-release/releases",
-                     "version":  "4.0.0",
-                     "versionCode":  10764,
-                     "iconText":  "A",
-                     "category":  "播放"
-                 },
-                 {
-                     "id":  "hgtv",
-                     "name":  "HGTV",
-                     "pkg":  "com.hgtv.star",
-                     "desc":  "短剧聚合播放器，走红果短剧内容（非官方客户端，可不登录直接看）",
-                     "tvApkUrl":  "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/store/hgtv-1.4.1.4.apk",
-                     "officialPage":  "https://github.com/pan8664716/HGTV/releases",
-                     "version":  "1.4.1.4",
-                     "versionCode":  109,
-                     "iconText":  "H",
-                     "category":  "影视",
-                     "sha256":  "4894f16b1c525c56a83f8b5fdf98ca5214e763a72bf6bddfe9bbb470c8cf36b7"
-                 },
-                 {
-                     "id":  "childhood-arcade",
-                     "name":  "童年游戏厅",
-                     "pkg":  "org.childhood.arcade",
-                     "desc":  "把街机、红白机经典游戏搬到电视上，遥控器/手柄操作；游戏本体在厅内下载",
-                     "tvApkUrl":  "https://github.com/TT-csk/childhood-arcade/releases/download/v2.2.0/childhood-arcade-2.2.0-arm64.apk",
-                     "officialPage":  "https://github.com/TT-csk/childhood-arcade/releases",
-                     "version":  "2.2.0",
-                     "versionCode":  230,
-                     "iconText":  "游",
-                     "category":  "游戏",
-                     "sha256":  "937faeb7ca608b8c7a62ecce0879ae5ce4f954d5bef5ee437628964503506117"
-                 },
-                 {
-                     "id":  "phonekb",
-                     "name":  "PhoneKB 手机手柄",
-                     "pkg":  "com.phonekb",
-                     "desc":  "全中文，把手机变成蓝牙键盘 / 触控板 / 媒体遥控 / 游戏手柄，连电视直接用，电视端不用装任何东西",
-                     "tvApkUrl":  "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/store/phonekb-0.42.0.apk",
-                     "officialPage":  "https://github.com/linxun314/phonekb/releases",
-                     "version":  "0.42.0",
-                     "versionCode":  83,
-                     "iconText":  "柄",
-                     "category":  "工具",
-                     "target":  "phone",
-                     "sha256":  "eda507ba62f5f5da2743f13c211de23bb25b76d8ebb6af8c0815030c9ab97160"
-                 },
-                 {
-                     "id":  "cattv",
-                     "name":  "CatTV TV版",
-                     "pkg":  "com.cattv.tv",
-                     "desc":  "影视聚合播放器 TV 版，遥控器焦点已适配；需要自己导入视频源接口",
-                     "tvApkUrl":  "https://github.com/cx342662/CatTV/releases/download/tv-arm32-v84/CatTV-TV-ARM32-v84.apk",
-                     "officialPage":  "https://github.com/cx342662/CatTV/releases",
-                     "version":  "1.3.4-TV-v84",
-                     "versionCode":  146,
-                     "iconText":  "C",
-                     "category":  "影视",
-                     "sha256":  "90c6f7bfadbb50c0bb5615ecd48e9c1a811c83169bc3913302e0ed9ce8828595"
-                 },
-                 {
-                     "id":  "pikpak",
-                     "name":  "PikPak TV版",
-                     "pkg":  "com.pikcloud.pikpak",
-                     "desc":  "磁力/BT 离线下载云盘，10TB 空间，原画在线播放；TV 版适配遥控器",
-                     "tvApkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/pikpak-tv-2.6.3.apk",
-                     "officialPage":  "https://mypikpak.com/tv",
-                     "version":  "2.6.3",
-                     "versionCode":  10293,
-                     "iconText":  "P",
-                     "category":  "网盘",
-                     "sha256":  "e93024cf8377d0b59a11aff643492505d00f259e165cd55f669f7a3a07e8e7ff"
-                 },
-                 {
-                     "id":  "railux",
-                     "name":  "Railux",
-                     "pkg":  "com.railux.tv",
-                     "desc":  "AI 智能媒体播放器，自动刮削海报墙，支持 4K / HDR；已解锁会员，进度只存本地不上传",
-                     "tvApkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/railux-tv-1.3.1-localsync.apk",
-                     "officialPage":  "https://railux.top/",
-                     "version":  "1.3.1",
-                     "versionCode":  12,
-                     "iconText":  "R",
-                     "category":  "播放",
-                     "sha256":  "2bcf88da242b28e9774b141730af268f59ad9850518d53af6c2e10190b46d0dc"
-                 },
-                 {
-                     "id":  "mydouyin",
-                     "name":  "MyDouyin 平板版",
-                     "pkg":  "dev.margbug.mydouyin.android.tabletpreview",
-                     "desc":  "第三方抖音平板客户端，遥控器/触屏都能刷；开源项目 MyDouyin（非官方）",
-                     "tvApkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/mydouyin-tablet-0.2.83.apk",
-                     "officialPage":  "https://github.com/catmint163/MyDouyin-Android-Tablet",
-                     "version":  "0.2.83",
-                     "versionCode":  111,
-                     "iconText":  "抖",
-                     "category":  "影视",
-                     "sha256":  "b86cc2cfb38dd260a36b37e8356e6ecd8138296d2d90de6608f1b8b69b0fd235"
-                 },
-                 {
-                     "id":  "mydouyin-phone",
-                     "name":  "MyDouyin 手机版",
-                     "pkg":  "dev.margbug.mydouyin.android",
-                     "desc":  "第三方抖音客户端手机版，装到手机用（不是电视）；开源的 MyDouyin，非官方",
-                     "tvApkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/mydouyin-phone-0.2.83.apk",
-                     "officialPage":  "https://github.com/catmint163/MyDouyin-Android-Tablet/releases",
-                     "version":  "0.2.83",
-                     "versionCode":  111,
-                     "iconText":  "抖",
-                     "category":  "影视",
-                     "target":  "phone",
-                     "sha256":  "b0ca528fe4296c3b84360b3c38ef72df9bc4b35682bf75df1afe8155faf406f6"
-                 }
-             ]
+    "v":  1,
+    "updated":  "2026-12-11",
+    "note":  "应用知识库：n 名称 / t 分类 / d 说明 / r 风险（0 放心清，1 建议留，2 别动）",
+    "pkgs":  {
+                 "com.miui.systemAdSolution":  {
+                                                   "n":  "小米广告服务",
+                                                   "t":  "广告推送",
+                                                   "d":  "小米的开屏与桌面广告由它投放，清掉后弹窗明显减少",
+                                                   "r":  0
+                                               },
+                 "com.miui.tv.analytics":  {
+                                               "n":  "使用行为上报",
+                                               "t":  "统计上报",
+                                               "d":  "把你看过什么、点什么上报回去，纯后台，删了没影响",
+                                               "r":  0
+                                           },
+                 "com.xiaomi.mitv.appstore":  {
+                                                  "n":  "小米电视应用商店",
+                                                  "t":  "应用商店",
+                                                  "d":  "装应用用的官方通道，删掉后第三方装包只能走 U 盘或推送",
+                                                  "r":  1
+                                              },
+                 "com.mitv.tvhome":  {
+                                         "n":  "小米 PatchWall 桌面",
+                                         "t":  "桌面",
+                                         "d":  "原厂桌面，里面带货和推荐位较多；换第三方桌面后它会自己抢回来",
+                                         "r":  2
+                                     },
+                 "com.xiaomi.mitv.settings":  {
+                                                  "n":  "小米电视设置",
+                                                  "t":  "系统组件",
+                                                  "d":  "系统设置本体，删除会丢设置入口",
+                                                  "r":  2
+                                              },
+                 "com.duokan.videodaily":  {
+                                               "n":  "视频画报",
+                                               "t":  "广告推送",
+                                               "d":  "待机时播短视频广告，清掉后待机画面干净很多",
+                                               "r":  0
+                                           },
+                 "com.mitv.alarmcenter":  {
+                                              "n":  "定时提醒",
+                                              "t":  "厂商功能",
+                                              "d":  "定时关机与提醒，很多人不用，但删了就没有关机计划",
+                                              "r":  1
+                                          },
+                 "com.mitv.care":  {
+                                       "n":  "远程客服",
+                                       "t":  "厂商功能",
+                                       "d":  "售后远程协助入口，平时用不到",
+                                       "r":  0
+                                   },
+                 "com.mitv.gallery":  {
+                                          "n":  "米家相册",
+                                          "t":  "厂商功能",
+                                          "d":  "看图片视频，可用第三方替代",
+                                          "r":  1
+                                      },
+                 "com.mitv.shoplugin":  {
+                                            "n":  "购物插件",
+                                            "t":  "广告推送",
+                                            "d":  "电视购物入口，删掉桌面少一个坑",
+                                            "r":  0
+                                        },
+                 "com.xiaomi.mibox.gamecenter":  {
+                                                     "n":  "小米游戏中心",
+                                                     "t":  "应用商店",
+                                                     "d":  "推游戏用的，不玩游戏可以清掉",
+                                                     "r":  0
+                                                 },
+                 "com.xiaomi.mibox.lockscreen":  {
+                                                     "n":  "待机海报",
+                                                     "t":  "广告推送",
+                                                     "d":  "待机时推广告海报，清掉后待机不再弹画面",
+                                                     "r":  0
+                                                 },
+                 "com.xiaomi.mimusic2":  {
+                                             "n":  "小米音乐",
+                                             "t":  "影音播放",
+                                             "d":  "自带音乐播放器，用不上可删",
+                                             "r":  1
+                                         },
+                 "com.xiaomi.mitv.calendar":  {
+                                                  "n":  "日历",
+                                                  "t":  "厂商功能",
+                                                  "d":  "看日期用，删了不影响其他功能",
+                                                  "r":  1
+                                              },
+                 "com.xiaomi.mitv.handbook":  {
+                                                  "n":  "玩机手册",
+                                                  "t":  "厂商功能",
+                                                  "d":  "电子说明书，纯占位置",
+                                                  "r":  0
+                                              },
+                 "com.xiaomi.mitv.payment":  {
+                                                 "n":  "小米支付",
+                                                 "t":  "支付",
+                                                 "d":  "电视端付款通道，不用电视购物可删",
+                                                 "r":  0
+                                             },
+                 "com.xiaomi.mitv.pay":  {
+                                             "n":  "支付后台服务",
+                                             "t":  "支付",
+                                             "d":  "同上，配套后台",
+                                             "r":  0
+                                         },
+                 "com.mipay.wallet.tv":  {
+                                             "n":  "小米钱包",
+                                             "t":  "支付",
+                                             "d":  "电视钱包，不用可删",
+                                             "r":  0
+                                         },
+                 "com.xiaomi.mitv.shop":  {
+                                              "n":  "小米商城",
+                                              "t":  "广告推送",
+                                              "d":  "卖货入口，删",
+                                              "r":  0
+                                          },
+                 "com.xiaomi.smarthome.tv":  {
+                                                 "n":  "米家",
+                                                 "t":  "智能家居",
+                                                 "d":  "控制家里智能设备，不用米家可以清掉",
+                                                 "r":  1
+                                             },
+                 "com.xiaomi.smarthome.tv.service":  {
+                                                         "n":  "米家后台服务",
+                                                         "t":  "智能家居",
+                                                         "d":  "配合米家使用，不用米家就一起清",
+                                                         "r":  1
+                                                     },
+                 "com.xiaomi.tv.gallery":  {
+                                               "n":  "电视相册",
+                                               "t":  "厂商功能",
+                                               "d":  "看照片视频，可替代",
+                                               "r":  1
+                                           },
+                 "com.xiaomi.mitv.videoplayer":  {
+                                                     "n":  "小米视频播放器",
+                                                     "t":  "影音播放",
+                                                     "d":  "本地视频播放，装了别家播放器可删",
+                                                     "r":  1
+                                                 },
+                 "com.xiaomi.mitv.mediaexplorer":  {
+                                                       "n":  "媒体浏览器",
+                                                       "t":  "工具",
+                                                       "d":  "浏览本地影音文件，可被文件管理器替代",
+                                                       "r":  0
+                                                   },
+                 "com.mitv.tvhome.mitv":  {
+                                              "n":  "桌面广告组件",
+                                              "t":  "广告推送",
+                                              "d":  "PatchWall 的广告位组件，换桌面后清理",
+                                              "r":  0
+                                          },
+                 "com.xiaomi.gamecenter.sdk.service.mibox":  {
+                                                                 "n":  "游戏服务框架",
+                                                                 "t":  "系统组件",
+                                                                 "d":  "游戏中心的支撑服务，不玩游戏可清",
+                                                                 "r":  1
+                                                             },
+                 "com.android.tv.settings":  {
+                                                 "n":  "安卓电视设置",
+                                                 "t":  "系统组件",
+                                                 "d":  "系统设置本体，不能删",
+                                                 "r":  2
+                                             },
+                 "com.android.systemui":  {
+                                              "n":  "系统界面",
+                                              "t":  "系统组件",
+                                              "d":  "状态栏、音量条、电源菜单都归它，删了黑屏",
+                                              "r":  2
+                                          },
+                 "com.android.settings":  {
+                                              "n":  "设置",
+                                              "t":  "系统组件",
+                                              "d":  "系统设置，不能删",
+                                              "r":  2
+                                          },
+                 "com.android.shell":  {
+                                           "n":  "Shell",
+                                           "t":  "系统组件",
+                                           "d":  "adb 与系统调试的基础，不能删",
+                                           "r":  2
+                                       },
+                 "com.android.packageinstaller":  {
+                                                      "n":  "系统安装器",
+                                                      "t":  "系统组件",
+                                                      "d":  "装 APK 用的，删了装不了任何应用",
+                                                      "r":  2
+                                                  },
+                 "com.google.android.packageinstaller":  {
+                                                             "n":  "Google 安装器",
+                                                             "t":  "系统组件",
+                                                             "d":  "同上，部分机型用它",
+                                                             "r":  2
+                                                         },
+                 "com.android.permissioncontroller":  {
+                                                          "n":  "权限管理",
+                                                          "t":  "系统组件",
+                                                          "d":  "应用权限都由它把控",
+                                                          "r":  2
+                                                      },
+                 "com.google.android.permissioncontroller":  {
+                                                                 "n":  "Google 权限管理",
+                                                                 "t":  "系统组件",
+                                                                 "d":  "同上",
+                                                                 "r":  2
+                                                             },
+                 "com.android.providers.settings":  {
+                                                        "n":  "设置存储",
+                                                        "t":  "系统组件",
+                                                        "d":  "系统设置的数据库",
+                                                        "r":  2
+                                                    },
+                 "com.android.providers.downloads":  {
+                                                         "n":  "下载管理",
+                                                         "t":  "系统组件",
+                                                         "d":  "系统下载服务，删了部分应用无法下载",
+                                                         "r":  1
+                                                     },
+                 "com.android.providers.media":  {
+                                                     "n":  "媒体存储",
+                                                     "t":  "系统组件",
+                                                     "d":  "图库与媒体索引依赖它",
+                                                     "r":  2
+                                                 },
+                 "com.android.externalstorage":  {
+                                                     "n":  "外置存储",
+                                                     "t":  "系统组件",
+                                                     "d":  "U 盘与移动硬盘挂载靠它",
+                                                     "r":  2
+                                                 },
+                 "com.android.documentsui":  {
+                                                 "n":  "文件选择器",
+                                                 "t":  "系统组件",
+                                                 "d":  "选文件时的系统弹窗",
+                                                 "r":  1
+                                             },
+                 "com.android.webview":  {
+                                             "n":  "系统 WebView",
+                                             "t":  "系统组件",
+                                             "d":  "很多应用的网页内核，删了会大面积闪退",
+                                             "r":  2
+                                         },
+                 "com.google.android.webview":  {
+                                                    "n":  "Google WebView",
+                                                    "t":  "系统组件",
+                                                    "d":  "同上",
+                                                    "r":  2
+                                                },
+                 "com.android.bluetooth":  {
+                                               "n":  "蓝牙",
+                                               "t":  "系统组件",
+                                               "d":  "蓝牙协议栈",
+                                               "r":  2
+                                           },
+                 "com.android.nfc":  {
+                                         "n":  "NFC",
+                                         "t":  "系统组件",
+                                         "d":  "电视上一般不用，但删了部分遥控配对异常",
+                                         "r":  1
+                                     },
+                 "com.android.printspooler":  {
+                                                  "n":  "打印服务",
+                                                  "t":  "系统组件",
+                                                  "d":  "电视上不打文件，可清",
+                                                  "r":  0
+                                              },
+                 "com.android.bookmarkprovider":  {
+                                                      "n":  "浏览器书签",
+                                                      "t":  "系统组件",
+                                                      "d":  "浏览器书签存储，用不到",
+                                                      "r":  0
+                                                  },
+                 "com.android.wallpaperbackup":  {
+                                                     "n":  "壁纸备份",
+                                                     "t":  "系统组件",
+                                                     "d":  "备份壁纸用，删了没影响",
+                                                     "r":  0
+                                                 },
+                 "com.android.calllogbackup":  {
+                                                   "n":  "通话记录备份",
+                                                   "t":  "系统组件",
+                                                   "d":  "电视没通话，可清",
+                                                   "r":  0
+                                               },
+                 "com.android.carrierconfig":  {
+                                                   "n":  "运营商配置",
+                                                   "t":  "系统组件",
+                                                   "d":  "部分网络功能依赖",
+                                                   "r":  1
+                                               },
+                 "com.android.carrierdefaultapp":  {
+                                                       "n":  "运营商默认应用",
+                                                       "t":  "系统组件",
+                                                       "d":  "国内电视用不到",
+                                                       "r":  0
+                                                   },
+                 "com.android.certinstaller":  {
+                                                   "n":  "证书安装",
+                                                   "t":  "系统组件",
+                                                   "d":  "安装证书用，一般不动",
+                                                   "r":  1
+                                               },
+                 "com.android.cts.ctsshim":  {
+                                                 "n":  "兼容性测试壳",
+                                                 "t":  "系统组件",
+                                                 "d":  "测试残留，可清",
+                                                 "r":  0
+                                             },
+                 "com.android.cts.priv.ctsshim":  {
+                                                      "n":  "兼容性测试壳",
+                                                      "t":  "系统组件",
+                                                      "d":  "同上",
+                                                      "r":  0
+                                                  },
+                 "com.android.defcontainer":  {
+                                                  "n":  "容器服务",
+                                                  "t":  "系统组件",
+                                                  "d":  "安装优化用",
+                                                  "r":  1
+                                              },
+                 "com.android.dreams.basic":  {
+                                                  "n":  "基础屏保",
+                                                  "t":  "系统组件",
+                                                  "d":  "系统屏保，用第三方屏保可清",
+                                                  "r":  1
+                                              },
+                 "com.android.dreams.phototable":  {
+                                                       "n":  "照片屏保",
+                                                       "t":  "系统组件",
+                                                       "d":  "照片轮播屏保",
+                                                       "r":  1
+                                                   },
+                 "com.android.egg":  {
+                                         "n":  "彩蛋",
+                                         "t":  "系统组件",
+                                         "d":  "开发者彩蛋，纯占位",
+                                         "r":  0
+                                     },
+                 "com.android.emergency":  {
+                                               "n":  "紧急信息",
+                                               "t":  "系统组件",
+                                               "d":  "紧急呼叫信息页",
+                                               "r":  1
+                                           },
+                 "com.android.facelock":  {
+                                              "n":  "人脸解锁",
+                                              "t":  "系统组件",
+                                              "d":  "电视人脸识别机型才有",
+                                              "r":  1
+                                          },
+                 "com.android.gallery3d":  {
+                                               "n":  "图库",
+                                               "t":  "厂商功能",
+                                               "d":  "看照片用",
+                                               "r":  1
+                                           },
+                 "com.android.inputdevices":  {
+                                                  "n":  "输入设备管理",
+                                                  "t":  "系统组件",
+                                                  "d":  "键鼠遥控器的输入路由",
+                                                  "r":  1
+                                              },
+                 "com.android.inputmethod.latin":  {
+                                                       "n":  "AOSP 键盘",
+                                                       "t":  "输入法",
+                                                       "d":  "备用输入法，删了可能无输入法可用",
+                                                       "r":  2
+                                                   },
+                 "com.android.keychain":  {
+                                              "n":  "密钥链",
+                                              "t":  "系统组件",
+                                              "d":  "证书与密钥管理",
+                                              "r":  2
+                                          },
+                 "com.android.localtransport":  {
+                                                    "n":  "本地传输",
+                                                    "t":  "系统组件",
+                                                    "d":  "设备迁移用，删了没影响",
+                                                    "r":  0
+                                                },
+                 "com.android.managedprovisioning":  {
+                                                         "n":  "企业配置",
+                                                         "t":  "系统组件",
+                                                         "d":  "企业管控用，家庭电视可清",
+                                                         "r":  0
+                                                     },
+                 "com.android.mtp":  {
+                                         "n":  "MTP 传输",
+                                         "t":  "系统组件",
+                                         "d":  "USB 连电脑用",
+                                         "r":  1
+                                     },
+                 "com.android.phone":  {
+                                           "n":  "电话",
+                                           "t":  "系统组件",
+                                           "d":  "电视无通话功能",
+                                           "r":  0
+                                       },
+                 "com.android.providers.calendar":  {
+                                                        "n":  "日历存储",
+                                                        "t":  "系统组件",
+                                                        "d":  "日历数据",
+                                                        "r":  1
+                                                    },
+                 "com.android.providers.contacts":  {
+                                                        "n":  "联系人存储",
+                                                        "t":  "系统组件",
+                                                        "d":  "电视不用联系人",
+                                                        "r":  0
+                                                    },
+                 "com.android.providers.telephony":  {
+                                                         "n":  "短信存储",
+                                                         "t":  "系统组件",
+                                                         "d":  "电视无短信",
+                                                         "r":  0
+                                                     },
+                 "com.android.providers.userdictionary":  {
+                                                              "n":  "用户词典",
+                                                              "t":  "系统组件",
+                                                              "d":  "输入法词库，删了打字联想变弱",
+                                                              "r":  0
+                                                          },
+                 "com.android.smspush":  {
+                                             "n":  "短信推送",
+                                             "t":  "系统组件",
+                                             "d":  "电视无短信",
+                                             "r":  0
+                                         },
+                 "com.android.storagemanager":  {
+                                                    "n":  "存储管理",
+                                                    "t":  "系统组件",
+                                                    "d":  "空间清理页面",
+                                                    "r":  1
+                                                },
+                 "com.android.traceur":  {
+                                             "n":  "系统跟踪",
+                                             "t":  "系统组件",
+                                             "d":  "调试工具，日常可清",
+                                             "r":  0
+                                         },
+                 "com.android.vpndialogs":  {
+                                                "n":  "VPN 对话框",
+                                                "t":  "系统组件",
+                                                "d":  "连 VPN 时的确认弹窗",
+                                                "r":  1
+                                            },
+                 "com.android.wallpaper.livepicker":  {
+                                                          "n":  "动态壁纸选择",
+                                                          "t":  "系统组件",
+                                                          "d":  "电视用不到",
+                                                          "r":  0
+                                                      },
+                 "com.android.wallpapercropper":  {
+                                                      "n":  "壁纸裁剪",
+                                                      "t":  "系统组件",
+                                                      "d":  "同上",
+                                                      "r":  0
+                                                  },
+                 "com.android.musicfx":  {
+                                             "n":  "音效控制",
+                                             "t":  "系统组件",
+                                             "d":  "部分播放器依赖",
+                                             "r":  1
+                                         },
+                 "com.android.bips":  {
+                                          "n":  "内置打印",
+                                          "t":  "系统组件",
+                                          "d":  "打印服务，可清",
+                                          "r":  0
+                                      },
+                 "com.android.backupconfirm":  {
+                                                   "n":  "备份确认",
+                                                   "t":  "系统组件",
+                                                   "d":  "恢复出厂时用",
+                                                   "r":  0
+                                               },
+                 "com.android.sharedstoragebackup":  {
+                                                         "n":  "共享存储备份",
+                                                         "t":  "系统组件",
+                                                         "d":  "备份用",
+                                                         "r":  0
+                                                     },
+                 "com.android.server.telecom":  {
+                                                    "n":  "通话服务",
+                                                    "t":  "系统组件",
+                                                    "d":  "电视无通话",
+                                                    "r":  0
+                                                },
+                 "com.android.wallpaper":  {
+                                               "n":  "壁纸",
+                                               "t":  "系统组件",
+                                               "d":  "桌面壁纸",
+                                               "r":  1
+                                           },
+                 "com.tcl.tv":  {
+                                    "n":  "TCL 电视主程序",
+                                    "t":  "桌面",
+                                    "d":  "TCL 机型桌面与系统入口，删了会很麻烦",
+                                    "r":  2
+                                },
+                 "com.tcl.settings":  {
+                                          "n":  "TCL 设置",
+                                          "t":  "系统组件",
+                                          "d":  "TCL 系统设置",
+                                          "r":  2
+                                      },
+                 "com.tcl.initsetup":  {
+                                           "n":  "TCL 初始引导",
+                                           "t":  "系统组件",
+                                           "d":  "首次开机引导",
+                                           "r":  1
+                                       },
+                 "com.tcl.tvlauncher":  {
+                                            "n":  "TCL 桌面",
+                                            "t":  "桌面",
+                                            "d":  "TCL 原厂桌面",
+                                            "r":  2
+                                        },
+                 "com.tcl.gamecenter":  {
+                                            "n":  "TCL 游戏中心",
+                                            "t":  "应用商店",
+                                            "d":  "推游戏用",
+                                            "r":  0
+                                        },
+                 "com.tcl.appstore":  {
+                                          "n":  "TCL 应用商店",
+                                          "t":  "应用商店",
+                                          "d":  "装应用通道",
+                                          "r":  1
+                                      },
+                 "com.tcl.videoplayer":  {
+                                             "n":  "TCL 播放器",
+                                             "t":  "影音播放",
+                                             "d":  "自带播放器",
+                                             "r":  1
+                                         },
+                 "com.tcl.browser":  {
+                                         "n":  "TCL 浏览器",
+                                         "t":  "工具",
+                                         "d":  "电视浏览器，用不上可清",
+                                         "r":  0
+                                     },
+                 "com.tcl.weixin":  {
+                                        "n":  "TCL 微信助手",
+                                        "t":  "工具",
+                                        "d":  "投屏助手，不用可清",
+                                        "r":  0
+                                    },
+                 "com.tcl.tvweishi":  {
+                                          "n":  "TCL 卫士",
+                                          "t":  "工具",
+                                          "d":  "清理加速类，删了不影响播放",
+                                          "r":  1
+                                      },
+                 "com.hisense.tv":  {
+                                        "n":  "海信电视主程序",
+                                        "t":  "桌面",
+                                        "d":  "海信机型核心",
+                                        "r":  2
+                                    },
+                 "com.hisense.settings":  {
+                                              "n":  "海信设置",
+                                              "t":  "系统组件",
+                                              "d":  "海信系统设置",
+                                              "r":  2
+                                          },
+                 "com.hisense.tvlauncher":  {
+                                                "n":  "海信桌面",
+                                                "t":  "桌面",
+                                                "d":  "海信原厂桌面",
+                                                "r":  2
+                                            },
+                 "com.hisense.appstore":  {
+                                              "n":  "海信应用商店",
+                                              "t":  "应用商店",
+                                              "d":  "装应用通道",
+                                              "r":  1
+                                          },
+                 "com.hisense.gamecenter":  {
+                                                "n":  "海信游戏中心",
+                                                "t":  "应用商店",
+                                                "d":  "推游戏用",
+                                                "r":  0
+                                            },
+                 "com.hisense.videoplayer":  {
+                                                 "n":  "海信播放器",
+                                                 "t":  "影音播放",
+                                                 "d":  "自带播放器",
+                                                 "r":  1
+                                             },
+                 "com.hisense.weixin":  {
+                                            "n":  "海信微信助手",
+                                            "t":  "工具",
+                                            "d":  "投屏助手",
+                                            "r":  0
+                                        },
+                 "com.hisense.tvcenter":  {
+                                              "n":  "海信视频中心",
+                                              "t":  "影音播放",
+                                              "d":  "自带影视入口",
+                                              "r":  1
+                                          },
+                 "com.hisense.airplay":  {
+                                             "n":  "海信投屏",
+                                             "t":  "工具",
+                                             "d":  "投屏服务",
+                                             "r":  1
+                                         },
+                 "com.skyworth.tv":  {
+                                         "n":  "创维电视主程序",
+                                         "t":  "桌面",
+                                         "d":  "创维机型核心",
+                                         "r":  2
+                                     },
+                 "com.skyworth.settings":  {
+                                               "n":  "创维设置",
+                                               "t":  "系统组件",
+                                               "d":  "创维系统设置",
+                                               "r":  2
+                                           },
+                 "com.skyworth.tvlauncher":  {
+                                                 "n":  "创维桌面",
+                                                 "t":  "桌面",
+                                                 "d":  "创维原厂桌面",
+                                                 "r":  2
+                                             },
+                 "com.skyworth.appstore":  {
+                                               "n":  "创维应用商店",
+                                               "t":  "应用商店",
+                                               "d":  "装应用通道",
+                                               "r":  1
+                                           },
+                 "com.skyworth.gamecenter":  {
+                                                 "n":  "创维游戏中心",
+                                                 "t":  "应用商店",
+                                                 "d":  "推游戏用",
+                                                 "r":  0
+                                             },
+                 "com.skyworth.videoplayer":  {
+                                                  "n":  "创维播放器",
+                                                  "t":  "影音播放",
+                                                  "d":  "自带播放器",
+                                                  "r":  1
+                                              },
+                 "com.skyworth.cast":  {
+                                           "n":  "创维投屏",
+                                           "t":  "工具",
+                                           "d":  "投屏服务",
+                                           "r":  1
+                                       },
+                 "com.dangbei.tvlauncher":  {
+                                                "n":  "当贝桌面",
+                                                "t":  "桌面",
+                                                "d":  "第三方桌面，很多人拿它替换原厂",
+                                                "r":  1
+                                            },
+                 "com.dangbei.market":  {
+                                            "n":  "当贝市场",
+                                            "t":  "应用商店",
+                                            "d":  "常用第三方应用市场",
+                                            "r":  1
+                                        },
+                 "com.dangbei.palaemon":  {
+                                              "n":  "当贝助手",
+                                              "t":  "工具",
+                                              "d":  "清理与遥控工具",
+                                              "r":  1
+                                          },
+                 "com.dangbei.gamehall":  {
+                                              "n":  "当贝游戏厅",
+                                              "t":  "应用商店",
+                                              "d":  "游戏下载入口",
+                                              "r":  0
+                                          },
+                 "com.huawei.tvlauncher":  {
+                                               "n":  "华为电视桌面",
+                                               "t":  "桌面",
+                                               "d":  "华为机型桌面",
+                                               "r":  2
+                                           },
+                 "com.huawei.settings":  {
+                                             "n":  "华为电视设置",
+                                             "t":  "系统组件",
+                                             "d":  "华为系统设置",
+                                             "r":  2
+                                         },
+                 "com.huawei.appmarket":  {
+                                              "n":  "华为应用市场",
+                                              "t":  "应用商店",
+                                              "d":  "装应用通道",
+                                              "r":  1
+                                          },
+                 "com.huawei.hitv":  {
+                                         "n":  "华为视频",
+                                         "t":  "影音播放",
+                                         "d":  "自带影视入口",
+                                         "r":  1
+                                     },
+                 "com.huawei.smarthome":  {
+                                              "n":  "华为智慧生活",
+                                              "t":  "智能家居",
+                                              "d":  "控制智能设备",
+                                              "r":  1
+                                          },
+                 "com.cmcc.tvlauncher":  {
+                                             "n":  "移动电视桌面",
+                                             "t":  "桌面",
+                                             "d":  "运营商定制桌面",
+                                             "r":  2
+                                         },
+                 "com.cmcc.appstore":  {
+                                           "n":  "移动应用商店",
+                                           "t":  "应用商店",
+                                           "d":  "运营商应用通道",
+                                           "r":  1
+                                       },
+                 "com.chinamobile.tv":  {
+                                            "n":  "移动电视业务",
+                                            "t":  "厂商功能",
+                                            "d":  "运营商业务入口",
+                                            "r":  1
+                                        },
+                 "com.unicom.tv":  {
+                                       "n":  "联通电视业务",
+                                       "t":  "厂商功能",
+                                       "d":  "运营商业务入口",
+                                       "r":  1
+                                   },
+                 "com.telecom.tv":  {
+                                        "n":  "电信电视业务",
+                                        "t":  "厂商功能",
+                                        "d":  "运营商业务入口",
+                                        "r":  1
+                                    },
+                 "com.sohu.inputmethod.sogou.tv":  {
+                                                       "n":  "搜狗电视输入法",
+                                                       "t":  "输入法",
+                                                       "d":  "电视上默认输入法，删了打字会没着落",
+                                                       "r":  2
+                                                   },
+                 "com.baidu.input.tv":  {
+                                            "n":  "百度电视输入法",
+                                            "t":  "输入法",
+                                            "d":  "备用输入法",
+                                            "r":  2
+                                        },
+                 "com.iflytek.inputmethod.tv":  {
+                                                    "n":  "讯飞电视输入法",
+                                                    "t":  "输入法",
+                                                    "d":  "语音输入法",
+                                                    "r":  2
+                                                },
+                 "com.google.android.tvlauncher":  {
+                                                       "n":  "Google TV 桌面",
+                                                       "t":  "桌面",
+                                                       "d":  "海外机型的原厂桌面",
+                                                       "r":  2
+                                                   },
+                 "com.google.android.apps.tv.launcherx":  {
+                                                              "n":  "Google TV 新版桌面",
+                                                              "t":  "桌面",
+                                                              "d":  "海外机型新版桌面",
+                                                              "r":  2
+                                                          },
+                 "com.google.android.tungsten.setupwraith":  {
+                                                                 "n":  "Google TV 初始设置",
+                                                                 "t":  "系统组件",
+                                                                 "d":  "首次开机引导",
+                                                                 "r":  1
+                                                             },
+                 "com.android.vending":  {
+                                             "n":  "Google Play 商店",
+                                             "t":  "应用商店",
+                                             "d":  "海外机型装应用通道",
+                                             "r":  1
+                                         },
+                 "com.google.android.gms":  {
+                                                "n":  "Google 服务框架",
+                                                "t":  "系统组件",
+                                                "d":  "海外应用依赖，删了会大面积异常",
+                                                "r":  2
+                                            },
+                 "com.google.android.youtube.tv":  {
+                                                       "n":  "YouTube TV",
+                                                       "t":  "影音播放",
+                                                       "d":  "海外视频应用",
+                                                       "r":  1
+                                                   },
+                 "com.netflix.ninja":  {
+                                           "n":  "Netflix",
+                                           "t":  "影音播放",
+                                           "d":  "海外流媒体",
+                                           "r":  1
+                                       },
+                 "com.amazon.amazonvideo.livingroom":  {
+                                                           "n":  "Prime Video",
+                                                           "t":  "影音播放",
+                                                           "d":  "亚马逊视频",
+                                                           "r":  1
+                                                       },
+                 "com.disney.disneyplus":  {
+                                               "n":  "Disney+",
+                                               "t":  "影音播放",
+                                               "d":  "迪士尼流媒体",
+                                               "r":  1
+                                           },
+                 "com.spotify.tv.android":  {
+                                                "n":  "Spotify TV",
+                                                "t":  "影音播放",
+                                                "d":  "音乐流媒体",
+                                                "r":  1
+                                            },
+                 "com.mitv.alarm":  {
+                                        "n":  "小米定时开关机",
+                                        "t":  "厂商功能",
+                                        "d":  "定时开关机服务",
+                                        "r":  1
+                                    },
+                 "com.mitv.music":  {
+                                        "n":  "小米音乐电视版",
+                                        "t":  "影音播放",
+                                        "d":  "音乐播放",
+                                        "r":  1
+                                    },
+                 "com.mitv.video":  {
+                                        "n":  "小米视频电视版",
+                                        "t":  "影音播放",
+                                        "d":  "自带影视入口",
+                                        "r":  1
+                                    },
+                 "com.mitv.games":  {
+                                        "n":  "小米游戏中心电视版",
+                                        "t":  "应用商店",
+                                        "d":  "游戏下载入口",
+                                        "r":  0
+                                    },
+                 "com.xiaomi.mitv.tvmanager":  {
+                                                   "n":  "小米电视管家",
+                                                   "t":  "工具",
+                                                   "d":  "清理加速类",
+                                                   "r":  1
+                                               },
+                 "com.xiaomi.mitv.remotecontroller":  {
+                                                          "n":  "小米遥控服务",
+                                                          "t":  "系统组件",
+                                                          "d":  "蓝牙遥控器配对与按键",
+                                                          "r":  1
+                                                      },
+                 "com.mitv.remotecontrol":  {
+                                                "n":  "遥控服务",
+                                                "t":  "系统组件",
+                                                "d":  "遥控器支撑",
+                                                "r":  1
+                                            },
+                 "com.droidlogic.tvinput":  {
+                                                "n":  "晶晨信号源输入",
+                                                "t":  "系统组件",
+                                                "d":  "HDMI 信号源切换靠它，删了信号源键失效",
+                                                "r":  2
+                                            },
+                 "com.droidlogic.videoplayer":  {
+                                                    "n":  "晶晨播放器",
+                                                    "t":  "影音播放",
+                                                    "d":  "硬件解码播放器",
+                                                    "r":  1
+                                                },
+                 "com.droidlogic.appinstall":  {
+                                                   "n":  "晶晨安装器",
+                                                   "t":  "系统组件",
+                                                   "d":  "安装流程依赖",
+                                                   "r":  2
+                                               },
+                 "com.mediatek.tvinput":  {
+                                              "n":  "联发科信号源输入",
+                                              "t":  "系统组件",
+                                              "d":  "同上，联发科机型",
+                                              "r":  2
+                                          },
+                 "com.mediatek.tvsettings":  {
+                                                 "n":  "联发科电视设置",
+                                                 "t":  "系统组件",
+                                                 "d":  "芯片层设置",
+                                                 "r":  2
+                                             },
+                 "com.tv.videoplayer":  {
+                                            "n":  "系统播放器",
+                                            "t":  "影音播放",
+                                            "d":  "通用播放组件",
+                                            "r":  1
+                                        }
+             }
 }
