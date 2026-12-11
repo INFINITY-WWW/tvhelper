@@ -1,6 +1,6 @@
 {
-  "versionCode": 193,
-  "versionName": "2.16.0",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.16.0.apk",
-  "notes": "2.16.0 应用说明库上云 + 话术重写：\n· 新增云端知识库 catalog.json（148 条包说明，自写文案），启动自动拉取，多源回退 ghfast → jsDelivr → gcore → GitHub 原始，落盘缓存，断网用缓存\n· 应用管理里每个包现在能显示「中文名 / 分类 / 能删不能删 / 删了会怎样」，这些解释来自云端，改文案不用再发版\n· 设置页新增「应用说明库」卡片，显示当前版本与来源，可手动检查更新\n· 卸载失败的解释话术重写：按桌面/信号源、系统框架、输入法、普通应用四类分别给出下一步，不再只说失败\n· 连接电视时如果 ADB 开关找不到，会额外提示用机身实体键进工厂菜单打开（按品牌给不同组合）"
+  "versionCode": 194,
+  "versionName": "2.16.1",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.16.1.apk",
+  "notes": "2.16.1 机型档案引源扩充（28 → 125）：\n· 从公开机型档案（Gathin23/cleanyourtv 的 docs/devices，161 份机型笔记）解析出品牌、型号、Android 版本、原厂桌面包名、ADB 入口状态\n· 合并进本地档案后共 125 个机型；小米/华为/TCL/海信/创维/当贝这几个我们已精修的品牌保持原样不被覆盖\n· 新录入的机型都带「ADB 怎么开」的提示：固件关掉的会明确要求走工厂菜单，并强调只改 ADB 一项\n· 说明文案全部重新撰写，只陈述解析出的事实字段，不复用来源正文\n· 知识库新增内置兜底：没网时先用 APK 里那份 148 条，联网后再替换\n说明：机型档案目前随 APK 发布，下一步会挪到 catalog.json 实现真正免发版更新"
 }
