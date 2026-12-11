@@ -179,6 +179,19 @@
                      "iconText":  "R",
                      "category":  "播放",
                      "sha256":  "2bcf88da242b28e9774b141730af268f59ad9850518d53af6c2e10190b46d0dc"
+                 },
+                 {
+                     "id":  "mydouyin",
+                     "name":  "MyDouyin 平板版",
+                     "pkg":  "dev.margbug.mydouyin.android.tabletpreview",
+                     "desc":  "第三方抖音平板客户端，遥控器/触屏都能刷；开源项目 MyDouyin（非官方）",
+                     "tvApkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/mydouyin-tablet-0.2.83.apk",
+                     "officialPage":  "https://github.com/catmint163/MyDouyin-Android-Tablet",
+                     "version":  "0.2.83",
+                     "versionCode":  111,
+                     "iconText":  "抖",
+                     "category":  "影视",
+                     "sha256":  "b86cc2cfb38dd260a36b37e8356e6ecd8138296d2d90de6608f1b8b69b0fd235"
                  }
              ]
 }
