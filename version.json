@@ -1,6 +1,6 @@
 {
-  "versionCode": 192,
-  "versionName": "2.15.1",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.15.1.apk",
-  "notes": "2.15.1 商店区分 MyDouyin 的电视版和手机版：\n· MyDouyin 平板版 0.2.83（dev.margbug.mydouyin.android.tabletpreview，49.6MB）→ 装到电视，标「安装」\n· MyDouyin 手机版 0.2.83（dev.margbug.mydouyin.android，30.9MB）→ 装到手机，标「装到手机」，走系统安装器\n· 两个是不同包名，可以同时装在同一台设备上，互不覆盖\n· 都带 sha256 校验、走 ghfast 加速"
+  "versionCode": 193,
+  "versionName": "2.16.0",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.16.0.apk",
+  "notes": "2.16.0 应用说明库上云 + 话术重写：\n· 新增云端知识库 catalog.json（148 条包说明，自写文案），启动自动拉取，多源回退 ghfast → jsDelivr → gcore → GitHub 原始，落盘缓存，断网用缓存\n· 应用管理里每个包现在能显示「中文名 / 分类 / 能删不能删 / 删了会怎样」，这些解释来自云端，改文案不用再发版\n· 设置页新增「应用说明库」卡片，显示当前版本与来源，可手动检查更新\n· 卸载失败的解释话术重写：按桌面/信号源、系统框架、输入法、普通应用四类分别给出下一步，不再只说失败\n· 连接电视时如果 ADB 开关找不到，会额外提示用机身实体键进工厂菜单打开（按品牌给不同组合）"
 }
