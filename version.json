@@ -1,6 +1,6 @@
 {
-  "versionCode": 190,
-  "versionName": "2.14.9",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.14.9.apk",
-  "notes": "2.14.9 Railux 进度同步改为纯本地：\n· ProgressSyncWorker 直接返回成功，不再向 api.railux.top 上报/拉取进度\n· 观看进度只写本机数据库，断网也能记录\n· 清单里给主界面加了 SEARCH intent-filter 并置为 exported，方便外部拉起（实测它自身不处理 ACTION_SEARCH，搜索入口仍需另行实现）"
+  "versionCode": 191,
+  "versionName": "2.15.0",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.15.0.apk",
+  "notes": "2.15.0 商店新增 MyDouyin 平板版：\n· MyDouyin Tablet Preview 0.2.83（dev.margbug.mydouyin.android.tabletpreview，versionCode 111），49.6MB\n· 开源第三方抖音客户端（catmint163/MyDouyin-Android-Tablet），非官方\n· 安装包已镜像到自有 release 走 ghfast 加速，带 sha256 校验\n· 商店共 15 个应用"
 }
