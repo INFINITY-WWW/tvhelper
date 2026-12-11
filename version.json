@@ -1,6 +1,6 @@
 {
-  "versionCode": 196,
-  "versionName": "2.16.3",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.16.3.apk",
-  "notes": "2.16.3 逐包处置规则也上云了：\n· catalog.json 新增 rules 段：从 28 个机型档案里聚合出 62 条跨机型通用规则（remove/disable/keep/protect + 名称 + 原因）\n· 查询顺序改成三级：当前机型档案 → 云端聚合规则 → 按包名推断，先精确后兜底\n· 好处是别的品牌机型即使没有专属档案，也能拿到「这个包是什么、能不能删、删了会怎样」的具体建议，不用等我们补档案\n· 设置页状态行现在显示四项：说明条数 / 规则条数 / 机型数 / 来源\n· 内置 catalog 同步升到 v3（207KB）"
+  "versionCode": 197,
+  "versionName": "2.16.4",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.16.4.apk",
+  "notes": "2.16.4 规则扩到 169 条 + 加自检：\n· 逐包规则从 62 扩到 169 条，覆盖小米、TCL/雷鸟、海信、创维/酷开、当贝、华为/荣耀、长虹、康佳、运营商定制，以及常见第三方影音/统计 SDK\n· 每条都带「能不能动 + 一句话原因」，例如「长虹系统桌面：不先停用它换桌面会被抢回去」\n· 设置页新增「规则自检」按钮：把全部规则跑一遍，检查每条是否都能给出建议，结果显示在卡片上\n· 实测自检 169/169，全部命中，没有掉回兜底的\n· 修了个隐患：云端数据版本比本地旧时不再覆盖（之前会被打回旧版本）"
 }
