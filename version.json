@@ -1,6 +1,6 @@
 {
-  "versionCode": 194,
-  "versionName": "2.16.1",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.16.1.apk",
-  "notes": "2.16.1 机型档案引源扩充（28 → 125）：\n· 从公开机型档案（Gathin23/cleanyourtv 的 docs/devices，161 份机型笔记）解析出品牌、型号、Android 版本、原厂桌面包名、ADB 入口状态\n· 合并进本地档案后共 125 个机型；小米/华为/TCL/海信/创维/当贝这几个我们已精修的品牌保持原样不被覆盖\n· 新录入的机型都带「ADB 怎么开」的提示：固件关掉的会明确要求走工厂菜单，并强调只改 ADB 一项\n· 说明文案全部重新撰写，只陈述解析出的事实字段，不复用来源正文\n· 知识库新增内置兜底：没网时先用 APK 里那份 148 条，联网后再替换\n说明：机型档案目前随 APK 发布，下一步会挪到 catalog.json 实现真正免发版更新"
+  "versionCode": 195,
+  "versionName": "2.16.2",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.16.2.apk",
+  "notes": "2.16.2 机型档案也能云端更新了：\n· Catalog 现在同时解析 catalog.json 里的 pkgs（包说明）和 profiles（机型档案）\n· DeviceProfiles 改成「内置打底 + 云端覆盖」：同一 id 以云端为准，其余追加\n· 云端刷新完成后自动重建档案表，当前连接不用重连也能吃到新档案\n· 顺手修了个老问题：protected 是对象结构（包名→等级），旧代码按数组读，实际一直是空的，现在能正确读到 8 个受保护包\n· 设置页的说明库状态里现在会显示机型数量：v2 · 148 条说明 · 125 个机型\n· 内置 catalog.json 同步升级到 v2（187KB），断网也有 125 个机型可用"
 }
