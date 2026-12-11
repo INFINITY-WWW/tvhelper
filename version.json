@@ -1,6 +1,6 @@
 {
-  "versionCode": 191,
-  "versionName": "2.15.0",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.15.0.apk",
-  "notes": "2.15.0 商店新增 MyDouyin 平板版：\n· MyDouyin Tablet Preview 0.2.83（dev.margbug.mydouyin.android.tabletpreview，versionCode 111），49.6MB\n· 开源第三方抖音客户端（catmint163/MyDouyin-Android-Tablet），非官方\n· 安装包已镜像到自有 release 走 ghfast 加速，带 sha256 校验\n· 商店共 15 个应用"
+  "versionCode": 192,
+  "versionName": "2.15.1",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.15.1.apk",
+  "notes": "2.15.1 商店区分 MyDouyin 的电视版和手机版：\n· MyDouyin 平板版 0.2.83（dev.margbug.mydouyin.android.tabletpreview，49.6MB）→ 装到电视，标「安装」\n· MyDouyin 手机版 0.2.83（dev.margbug.mydouyin.android，30.9MB）→ 装到手机，标「装到手机」，走系统安装器\n· 两个是不同包名，可以同时装在同一台设备上，互不覆盖\n· 都带 sha256 校验、走 ghfast 加速"
 }
