@@ -1,6 +1,6 @@
 {
-  "versionCode": 199,
-  "versionName": "2.17.1",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.17.1.apk",
-  "notes": "2.17.1 把说明库收进后台，只留自动运转：\n· 设置页不再显示「应用说明库」卡片，普通用户看不到版本号、条数这些技术细节\n· 启动后自动更新（8 小时内只拉一次，不重复耗流量），手动入口保留在诊断页\n· 自动自检：只有发现规则缺中文名这类问题时才在日志提示一句，正常完全不打扰\n· 诊断页改为隐藏入口：设置页连点「当前版本」5 次进入，里面能看说明库状态、规则自检结果、机型匹配，点确定可导出报告并手动拉一次最新数据\n· 报告导出与自检逻辑复用同一套，导出的仍是「包名 | 名称 | 分类 | 可清/保留」四列格式"
+  "versionCode": 200,
+  "versionName": "2.17.2",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.17.2.apk",
+  "notes": "2.17.2 修正 MyDouyin 手机版的商店图标：\n· 之前手机版条目缺图标文件，回退成了文字占位「抖」\n· 现在从 MyDouyin 手机版 APK 里取出它自己的启动图标（256×256，抖音音符造型），缩到 192 存为 store_icons/mydouyin-phone.png\n· 商店里手机版和平板版现在都显示原生图标，不再是文字块"
 }
