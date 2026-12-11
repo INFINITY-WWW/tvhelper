@@ -1,7 +1,12 @@
 {
-    "v":  1,
+    "v":  2,
     "updated":  "2026-12-11",
-    "note":  "应用知识库：n 名称 / t 分类 / d 说明 / r 风险（0 放心清，1 建议留，2 别动）",
+    "note":  "应用知识库 + 机型档案：pkgs 是包说明（n 名称/t 分类/d 说明/r 风险 0 放心清 1 建议留 2 别动）；profiles 是机型档案，来源含公开机型笔记整理",
+    "src":  [
+                "自写包说明 148 条",
+                "Gathin23/cleanyourtv docs/devices 解析整理 97 条",
+                "自研机型档案 28 条"
+            ],
     "pkgs":  {
                  "com.miui.systemAdSolution":  {
                                                    "n":  "小米广告服务",
@@ -891,5 +896,2381 @@
                                             "d":  "通用播放组件",
                                             "r":  1
                                         }
-             }
+             },
+    "profiles":  [
+                     {
+                         "id":  "xiaomi-mitv",
+                         "brand":  [
+                                       "xiaomi",
+                                       "mitv",
+                                       "redmi",
+                                       "mibox",
+                                       "小米"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.mitv.tvhome",
+                         "launcher":  "guard",
+                         "step":  "设置 → 关于 → 连点「产品型号」7 次进开发者 → 账号与安全 → 打开 ADB 调试",
+                         "note":  "小米/Redmi 电视与小米盒子：原厂 PatchWall 写死在固件层，直接换标准桌面会被系统拉回，建议用守护版接管。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.xiaomi.mitv.advert",
+                                          "name":  "小米开机广告",
+                                          "level":  "remove",
+                                          "reason":  "开机广告组件，可放心卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.miui.systemAdSolution",
+                                          "name":  "小米广告服务",
+                                          "level":  "remove",
+                                          "reason":  "广告投放组件，可放心卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.miui.analytics",
+                                          "name":  "小米统计上报",
+                                          "level":  "remove",
+                                          "reason":  "数据统计上报，可放心卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.mitv.tvhome.michannel",
+                                          "name":  "小米频道推荐",
+                                          "level":  "remove",
+                                          "reason":  "桌面推广位，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.mitv.tvhome.mibrowser",
+                                          "name":  "小米浏览器",
+                                          "level":  "remove",
+                                          "reason":  "预装浏览器，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.xiaomi.mitv.karaoke.service",
+                                          "name":  "小米K歌",
+                                          "level":  "disable",
+                                          "reason":  "K歌服务，用不到可停用"
+                                      },
+                                      {
+                                          "pkg":  "com.mitv.tvhome",
+                                          "name":  "PatchWall 桌面",
+                                          "level":  "protect",
+                                          "reason":  "原厂桌面，卸载会黑屏或无法开机，仅可被守护版接管"
+                                      },
+                                      {
+                                          "pkg":  "com.sohu.inputmethod.sogou.tv",
+                                          "name":  "搜狗输入法",
+                                          "level":  "keep",
+                                          "reason":  "默认输入法，卸载后无法输入"
+                                      },
+                                      {
+                                          "pkg":  "com.xiaomi.mitv.smartshare",
+                                          "name":  "小米投屏",
+                                          "level":  "keep",
+                                          "reason":  "投屏/镜像依赖，建议保留"
+                                      },
+                                      {
+                                          "pkg":  "com.xiaomi.voicecontrol",
+                                          "name":  "小爱语音",
+                                          "level":  "keep",
+                                          "reason":  "语音遥控依赖，建议保留"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "huawei-harmony",
+                         "brand":  [
+                                       "huawei",
+                                       "honor",
+                                       "华为",
+                                       "荣耀"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.huawei.tv.launcher",
+                         "launcher":  "guard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → 打开「ADB 调试」",
+                         "note":  "华为/荣耀智慧屏：部分 HarmonyOS 版本会限制 ADB，需要先登录华为账号并在「开发者选项」里开启「允许未知来源安装」。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.huawei.android.hwouc",
+                                          "name":  "华为系统更新",
+                                          "level":  "disable",
+                                          "reason":  "系统更新推送，用不到可停用"
+                                      },
+                                      {
+                                          "pkg":  "com.huawei.hwid",
+                                          "name":  "华为账号",
+                                          "level":  "disable",
+                                          "reason":  "账号服务，停用后不影响本机使用"
+                                      },
+                                      {
+                                          "pkg":  "com.huawei.tv.launcher",
+                                          "name":  "华为桌面",
+                                          "level":  "protect",
+                                          "reason":  "原厂桌面，卸载会黑屏"
+                                      },
+                                      {
+                                          "pkg":  "com.huawei.tv.appstore",
+                                          "name":  "华为应用市场",
+                                          "level":  "disable",
+                                          "reason":  "预装市场，停用即可"
+                                      },
+                                      {
+                                          "pkg":  "com.huawei.voiceassist",
+                                          "name":  "华为语音助手",
+                                          "level":  "keep",
+                                          "reason":  "语音遥控依赖"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "skyworth-coocaa",
+                         "brand":  [
+                                       "skyworth",
+                                       "coocaa",
+                                       "创维",
+                                       "酷开"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.tianci.launcher",
+                         "launcher":  "guard",
+                         "step":  "设置 → 关于 → 连点「型号」5 次 → 打开 ADB 调试（部分机型在工厂菜单：信号源 → 1936 → 通用设置）",
+                         "note":  "创维/酷开：ADB 开关常藏在工厂菜单里，路径：遥控器「信号源」→ 输入 1936 → 通用设置 → ADB 开关。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.coocaa.ad",
+                                          "name":  "酷开广告",
+                                          "level":  "remove",
+                                          "reason":  "广告组件，可放心卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.tianci.ad",
+                                          "name":  "创维广告",
+                                          "level":  "remove",
+                                          "reason":  "广告组件，可放心卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.coocaa.tvbrowser",
+                                          "name":  "酷开浏览器",
+                                          "level":  "remove",
+                                          "reason":  "预装浏览器，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.tianci.launcher",
+                                          "name":  "酷开桌面",
+                                          "level":  "protect",
+                                          "reason":  "原厂桌面，卸载会黑屏"
+                                      },
+                                      {
+                                          "pkg":  "com.coocaa.voiceservice",
+                                          "name":  "酷开语音",
+                                          "level":  "keep",
+                                          "reason":  "语音遥控依赖"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "hisense-vidaa",
+                         "brand":  [
+                                       "hisense",
+                                       "vidaa",
+                                       "海信",
+                                       "东芝",
+                                       "toshiba"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.vidaa.launcher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试；东芝机型路径相同",
+                         "note":  "海信/VIDAA/东芝：原厂桌面本体删除会黑屏，只能停用或用标准桌面覆盖显示。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.hisense.tv.advertisement",
+                                          "name":  "海信广告",
+                                          "level":  "remove",
+                                          "reason":  "广告组件，可放心卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.hisense.tv.advertisementproxy",
+                                          "name":  "海信广告代理",
+                                          "level":  "remove",
+                                          "reason":  "广告组件，可放心卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.hisense.tv.ota",
+                                          "name":  "海信系统更新",
+                                          "level":  "disable",
+                                          "reason":  "系统更新，用不到可停用"
+                                      },
+                                      {
+                                          "pkg":  "com.vidaa.launcher",
+                                          "name":  "VIDAA 桌面",
+                                          "level":  "protect",
+                                          "reason":  "原厂桌面，删除会黑屏，仅停用"
+                                      },
+                                      {
+                                          "pkg":  "com.hisense.tv.input",
+                                          "name":  "海信信号源",
+                                          "level":  "protect",
+                                          "reason":  "HDMI/AV 信号源，删除会导致信号源键失灵"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "tcl-leijun",
+                         "brand":  [
+                                       "tcl",
+                                       "雷鸟",
+                                       "ffalcon"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.tcl.tvhome",
+                         "launcher":  "guard",
+                         "step":  "设置 → 系统 → 关于 → 连点「版本号」7 次 → 开发者选项（部分机型需在「系统信息」里）→ ADB 调试",
+                         "note":  "TCL/雷鸟：固件可能拒绝声明桌面的包，需改推守护版接管。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.tcl.browser",
+                                          "name":  "TCL 浏览器",
+                                          "level":  "remove",
+                                          "reason":  "预装浏览器，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.tcl.tvweishi",
+                                          "name":  "TCL 微视",
+                                          "level":  "remove",
+                                          "reason":  "预装视频，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.tcl.ad",
+                                          "name":  "TCL 广告",
+                                          "level":  "remove",
+                                          "reason":  "广告组件，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.tcl.tvinput",
+                                          "name":  "TCL 信号源",
+                                          "level":  "protect",
+                                          "reason":  "HDMI/AV 信号源，删除会导致信号源键失灵"
+                                      },
+                                      {
+                                          "pkg":  "com.tcl.tv.mediashare",
+                                          "name":  "TCL 投屏",
+                                          "level":  "keep",
+                                          "reason":  "投屏依赖，建议保留"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "sony-bravia",
+                         "brand":  [
+                                       "sony",
+                                       "bravia",
+                                       "索尼"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 设备偏好设置 → 关于 → 连点「版本」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "索尼 BRAVIA：原生 Android TV，可直接换标准桌面；ADB 在「设备偏好设置」里。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.sony.dtv.tvinput.atsc3tuner",
+                                          "name":  "ATSC3 调谐器",
+                                          "level":  "protect",
+                                          "reason":  "地面数字电视调谐，删除会导致信号源失效"
+                                      },
+                                      {
+                                          "pkg":  "com.sony.dtv.hbbtvlauncher",
+                                          "name":  "HbbTV 启动器",
+                                          "level":  "keep",
+                                          "reason":  "互动电视功能，建议保留"
+                                      },
+                                      {
+                                          "pkg":  "com.sony.dtv.osd",
+                                          "name":  "索尼 OSD",
+                                          "level":  "protect",
+                                          "reason":  "屏幕菜单，删除会影响设置界面"
+                                      },
+                                      {
+                                          "pkg":  "com.google.android.tvlauncher",
+                                          "name":  "Android TV 桌面",
+                                          "level":  "keep",
+                                          "reason":  "原生桌面，可被第三方桌面替换"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "philips-tv",
+                         "brand":  [
+                                       "philips",
+                                       "飞利浦"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.tpv.philips.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「软件版本」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "飞利浦：原生 Android TV，桌面可替换；注意部分欧版机型 ADB 默认关闭且无开关。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.tpv.philips.ad",
+                                          "name":  "飞利浦广告",
+                                          "level":  "remove",
+                                          "reason":  "广告组件，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.tpv.philips.tvlauncher",
+                                          "name":  "飞利浦桌面",
+                                          "level":  "keep",
+                                          "reason":  "原厂桌面，可被替换"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "changhong-tv",
+                         "brand":  [
+                                       "changhong",
+                                       "长虹",
+                                       "长虹CHiQ"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.changhong.launcher",
+                         "launcher":  "guard",
+                         "step":  "设置 → 关于 → 连点「版本信息」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "长虹/CHiQ：固件较深，建议守护版接管。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.changhong.ad",
+                                          "name":  "长虹广告",
+                                          "level":  "remove",
+                                          "reason":  "广告组件，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.changhong.launcher",
+                                          "name":  "长虹桌面",
+                                          "level":  "protect",
+                                          "reason":  "原厂桌面，卸载会黑屏"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "konka-tv",
+                         "brand":  [
+                                       "konka",
+                                       "康佳",
+                                       "kkTV"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.konka.launcher",
+                         "launcher":  "guard",
+                         "step":  "设置 → 关于 → 连点「版本号」5 次 → 打开 ADB 调试",
+                         "note":  "康佳/KKTV：部分机型 ADB 默认开启无需设置。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.konka.ad",
+                                          "name":  "康佳广告",
+                                          "level":  "remove",
+                                          "reason":  "广告组件，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.konka.launcher",
+                                          "name":  "康佳桌面",
+                                          "level":  "protect",
+                                          "reason":  "原厂桌面，卸载会黑屏"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "haier-tv",
+                         "brand":  [
+                                       "haier",
+                                       "海尔",
+                                       "卡萨帝"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.haier.tv.launcher",
+                         "launcher":  "guard",
+                         "step":  "设置 → 系统 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "海尔：桌面较重，建议守护版接管。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.haier.tv.ad",
+                                          "name":  "海尔广告",
+                                          "level":  "remove",
+                                          "reason":  "广告组件，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.haier.tv.launcher",
+                                          "name":  "海尔桌面",
+                                          "level":  "protect",
+                                          "reason":  "原厂桌面，卸载会黑屏"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "sharp-tv",
+                         "brand":  [
+                                       "sharp",
+                                       "夏普"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.sharp.tvhome",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "夏普：原生 Android TV 机型可替换桌面。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.sharp.tvhome",
+                                          "name":  "夏普桌面",
+                                          "level":  "keep",
+                                          "reason":  "原厂桌面，可被替换"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "panasonic-tv",
+                         "brand":  [
+                                       "panasonic",
+                                       "松下"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.panasonic.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "松下：原生 Android TV 机型可替换桌面。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.panasonic.tvlauncher",
+                                          "name":  "松下桌面",
+                                          "level":  "keep",
+                                          "reason":  "原厂桌面，可被替换"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "letv-tv",
+                         "brand":  [
+                                       "letv",
+                                       "乐视"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.letv.launcher",
+                         "launcher":  "guard",
+                         "step":  "设置 → 系统 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "乐视：固件较深，建议守护版接管。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.letv.ad",
+                                          "name":  "乐视广告",
+                                          "level":  "remove",
+                                          "reason":  "广告组件，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.letv.launcher",
+                                          "name":  "乐视桌面",
+                                          "level":  "protect",
+                                          "reason":  "原厂桌面，卸载会黑屏"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "whaley-tv",
+                         "brand":  [
+                                       "whaley",
+                                       "微鲸"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.whaley.launcher",
+                         "launcher":  "guard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "微鲸：固件较深，建议守护版接管。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.whaley.launcher",
+                                          "name":  "微鲸桌面",
+                                          "level":  "protect",
+                                          "reason":  "原厂桌面，卸载会黑屏"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "fengxing-tv",
+                         "brand":  [
+                                       "funshion",
+                                       "风行"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.funshion.launcher",
+                         "launcher":  "guard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "风行：固件较深，建议守护版接管。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.funshion.launcher",
+                                          "name":  "风行桌面",
+                                          "level":  "protect",
+                                          "reason":  "原厂桌面，卸载会黑屏"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "pptv-tv",
+                         "brand":  [
+                                       "pptv",
+                                       "聚力"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.pplive.tvlauncher",
+                         "launcher":  "guard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "PPTV/聚力：固件较深，建议守护版接管。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.pplive.tvlauncher",
+                                          "name":  "PPTV 桌面",
+                                          "level":  "protect",
+                                          "reason":  "原厂桌面，卸载会黑屏"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "tianmao-box",
+                         "brand":  [
+                                       "tianmao",
+                                       "天猫魔盒",
+                                       "tmall"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.tmall.tv.launcher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "天猫魔盒：Android 盒子，可直接替换桌面；注意部分固件限制 ADB。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.tmall.tv.ad",
+                                          "name":  "天猫广告",
+                                          "level":  "remove",
+                                          "reason":  "广告组件，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.tmall.tv.launcher",
+                                          "name":  "天猫桌面",
+                                          "level":  "keep",
+                                          "reason":  "原厂桌面，可被替换"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "dangbei-box",
+                         "brand":  [
+                                       "dangbei",
+                                       "当贝"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.dangbei.launcher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "当贝盒子：自有桌面本身就干净，ADB 默认可用。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.dangbei.launcher",
+                                          "name":  "当贝桌面",
+                                          "level":  "keep",
+                                          "reason":  "原厂桌面，较干净可保留"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "jimi-projector",
+                         "brand":  [
+                                       "jimi",
+                                       "极米",
+                                       "xgimi"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.xgimi.launcher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "极米投影：Android 系统，可装第三方应用；注意部分机型系统精简。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.xgimi.ad",
+                                          "name":  "极米广告",
+                                          "level":  "remove",
+                                          "reason":  "广告组件，可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.xgimi.launcher",
+                                          "name":  "极米桌面",
+                                          "level":  "keep",
+                                          "reason":  "原厂桌面，可被替换"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "jmgo-projector",
+                         "brand":  [
+                                       "jmgo",
+                                       "坚果",
+                                       "坚果投影"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.jmgo.launcher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "坚果投影：Android 系统，可装第三方应用。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.jmgo.launcher",
+                                          "name":  "坚果桌面",
+                                          "level":  "keep",
+                                          "reason":  "原厂桌面，可被替换"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "fengmi-projector",
+                         "brand":  [
+                                       "fengmi",
+                                       "峰米",
+                                       "formovie"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.formovie.launcher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "峰米投影：Android 系统，可装第三方应用。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.formovie.launcher",
+                                          "name":  "峰米桌面",
+                                          "level":  "keep",
+                                          "reason":  "原厂桌面，可被替换"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "tencent-box",
+                         "brand":  [
+                                       "tencent",
+                                       "腾讯极光",
+                                       "极光盒子"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.tencent.tvgame.launcher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "腾讯极光盒子：Android 盒子，可替换桌面。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.tencent.tvgame.launcher",
+                                          "name":  "腾讯极光桌面",
+                                          "level":  "keep",
+                                          "reason":  "原厂桌面，可被替换"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "x96-foreign",
+                         "brand":  [
+                                       "x96",
+                                       "hk1",
+                                       "tanix",
+                                       "a95x",
+                                       "外贸盒子",
+                                       "tvbox"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → ADB 调试（多数默认已开）",
+                         "note":  "外贸 Android 盒子：系统接近原生，ADB 默认开启，可直接换桌面。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.android.tvlauncher",
+                                          "name":  "原生桌面",
+                                          "level":  "keep",
+                                          "reason":  "原生桌面，可被替换"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "androidtv-generic",
+                         "brand":  [
+                                       "google",
+                                       "chromecast",
+                                       "nvidia",
+                                       "shield",
+                                       "androidtv",
+                                       "intex",
+                                       "mecool"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 系统 → 关于 → 连点「Android 版本」7 次 → 开发者选项 → ADB 调试",
+                         "note":  "原生 Android TV / Google TV 设备：桌面可直接替换，兼容性最好。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.google.android.tvlauncher",
+                                          "name":  "Android TV 桌面",
+                                          "level":  "keep",
+                                          "reason":  "原生桌面，可被替换"
+                                      },
+                                      {
+                                          "pkg":  "com.google.android.tvlauncher.apps",
+                                          "name":  "Google 应用推荐",
+                                          "level":  "remove",
+                                          "reason":  "推荐位组件，可卸载"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "firetv-amazon",
+                         "brand":  [
+                                       "amazon",
+                                       "firetv",
+                                       "fire tv"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.amazon.tv.launcher",
+                         "launcher":  "guard",
+                         "step":  "设置 → My Fire TV → About → 连点「Fire TV」7 次 → Developer Options → ADB Debugging",
+                         "note":  "亚马逊 Fire TV：系统限制较严，需开发者选项里同时开启「ADB 调试」和「未知来源应用」。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.amazon.tv.launcher",
+                                          "name":  "Fire TV 桌面",
+                                          "level":  "protect",
+                                          "reason":  "原厂桌面，卸载会黑屏"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "samsung-tizen",
+                         "brand":  [
+                                       "samsung",
+                                       "三星"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "none",
+                         "step":  "不支持：三星 Tizen 系统不是 Android，无法用 ADB 管理",
+                         "note":  "三星电视是 Tizen 系统，不是 Android，本工具无法连接管理。",
+                         "apps":  [
+
+                                  ]
+                     },
+                     {
+                         "id":  "lg-webos",
+                         "brand":  [
+                                       "lg",
+                                       "webos"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "none",
+                         "step":  "不支持：LG 电视是 webOS 系统，不是 Android，无法用 ADB 管理",
+                         "note":  "LG 电视是 webOS 系统，不是 Android，本工具无法连接管理。",
+                         "apps":  [
+
+                                  ]
+                     },
+                     {
+                         "id":  "dangbei-projector",
+                         "brand":  [
+                                       "dangbei",
+                                       "当贝",
+                                       "db2021",
+                                       "hy2s",
+                                       "dbod"
+                                   ],
+                         "sdk":  "26-34",
+                         "home":  "com.dangbei.launcher",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于/设备信息 → 连点「版本号」7 次（没有版本号就长按「型号」几次）→ 开发者选项 → 打开「ADB 调试 / 网络调试」",
+                         "note":  "当贝投影：部分机型把版本号藏在「系统更新」里点不出来。实在开不了，就在当贝助手里开「ADB 测试」，或装「应用管家」用它的「临时开启 ADB 无线调试」。开好后同一 Wi-Fi 下用 IP:5555 连接，投影上弹窗点允许。",
+                         "apps":  [
+                                      {
+                                          "pkg":  "com.dangbei.launcher",
+                                          "name":  "当贝桌面",
+                                          "level":  "keep",
+                                          "reason":  "原厂桌面，比较干净可保留"
+                                      },
+                                      {
+                                          "pkg":  "com.dangbei.tvmarket",
+                                          "name":  "当贝市场",
+                                          "level":  "remove",
+                                          "reason":  "应用市场，用不到可卸载"
+                                      },
+                                      {
+                                          "pkg":  "com.dangbei.paidlauncher",
+                                          "name":  "当贝付费推荐位",
+                                          "level":  "remove",
+                                          "reason":  "桌面付费/推荐位组件"
+                                      }
+                                  ]
+                     },
+                     {
+                         "id":  "cyt-acer-ar55ar2851udfl",
+                         "brand":  [
+                                       "acer",
+                                       "acer-ar55ar2851udfl"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-acerpure-dac41f",
+                         "brand":  [
+                                       "acerpure",
+                                       "acerpure-dac41f"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-acer-r4g",
+                         "brand":  [
+                                       "acer",
+                                       "acer-r4g"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-amazon-fire-tv-aftma08c15",
+                         "brand":  [
+                                       "amazon",
+                                       "amazon-fire-tv-aftma08c15"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-amazon-fire-tv-stick-aftm",
+                         "brand":  [
+                                       "amazon",
+                                       "amazon-fire-tv-stick-aftm"
+                                   ],
+                         "sdk":  "22-22",
+                         "home":  "com.amazon.tv.launcher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 5。原厂桌面为 com.amazon.tv.launcher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-cellecor-mt9255t",
+                         "brand":  [
+                                       "cellecor",
+                                       "cellecor-mt9255t"
+                                   ],
+                         "sdk":  "28-28",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 9。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-changhong-58d4p",
+                         "brand":  [
+                                       "changhong",
+                                       "changhongandroidtv"
+                                   ],
+                         "sdk":  "28-28",
+                         "home":  "com.changhong.system.launcher.v2",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 9。原厂桌面为 com.changhong.system.launcher.v2，换桌面记得先把新桌面设成默认再停用原桌面。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-coocaa-14k-8s61",
+                         "brand":  [
+                                       "coocaa",
+                                       "coocaa-14k-8s61"
+                                   ],
+                         "sdk":  "19-20",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 4。ADB 开关藏在工厂菜单里，机身按键组合进入后只改这一项，别碰恢复出厂。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-coop-cotv-0001",
+                         "brand":  [
+                                       "coop",
+                                       "coop-cotv-0001"
+                                   ],
+                         "sdk":  "19-20",
+                         "home":  "com.haiersoft.launcherproject2995hk",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → 打开 ADB 调试",
+                         "note":  "录入自公开机型档案。系统 Android 4。原厂桌面为 com.haiersoft.launcherproject2995hk，换桌面记得先把新桌面设成默认再停用原桌面。ADB 在开发者选项里，连点版本号即可出现。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-dalton-85-cs2560u-noah7",
+                         "brand":  [
+                                       "dalton",
+                                       "dalton-85-cs2560u-noah7"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-durabrand-durat32isdb",
+                         "brand":  [
+                                       "durabrand",
+                                       "durabrand-durat32isdb"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.haier.launcher.haiermatrix",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.haier.launcher.haiermatrix，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-epson-ef21-settings-key",
+                         "brand":  [
+                                       "epson",
+                                       "epson-ef21-settings-key"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-estream4k-sei500l",
+                         "brand":  [
+                                       "estream4k",
+                                       "estream4k-sei500l"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-ffalcon-75r69b-ultra",
+                         "brand":  [
+                                       "ffalcon",
+                                       "ffalcon-75r69b-ultra"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-fpd-cg50-c3",
+                         "brand":  [
+                                       "fpd",
+                                       "fpd-cg50-c3"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-haam-r4",
+                         "brand":  [
+                                       "haam",
+                                       "haam-r4"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-haier-haieratvt32dvb",
+                         "brand":  [
+                                       "haier",
+                                       "haier-haieratvt32dvb"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-haier-hra962x2-ali6g-cn",
+                         "brand":  [
+                                       "haier",
+                                       "haier-hra962x2-ali6g-cn"
+                                   ],
+                         "sdk":  "28-28",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 9。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-haier-m638-mooka-ud-yunos44",
+                         "brand":  [
+                                       "haier",
+                                       "haier-m638-mooka-ud-yunos44"
+                                   ],
+                         "sdk":  "19-20",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 4。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-hdplus-ip-tv-stick-sei900hdplus",
+                         "brand":  [
+                                       "hdplus",
+                                       "hdplus-ip-tv-stick-sei900hdplus"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.nes.leanbacklauncher.partnercustomizer",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.nes.leanbacklauncher.partnercustomizer，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-hi-vhix-43f169msy",
+                         "brand":  [
+                                       "hi",
+                                       "hi-vhix-43f169msy"
+                                   ],
+                         "sdk":  "28-28",
+                         "home":  "com.yandex.launcher.updaterapp",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 9。原厂桌面为 com.yandex.launcher.updaterapp，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-homatics-box-r-4k-plus",
+                         "brand":  [
+                                       "homatics",
+                                       "homatics-box-r-4k-plus"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-hq-hqs32nkh",
+                         "brand":  [
+                                       "hq",
+                                       "hq-hqs32nkh"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 14。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-hyundai-ai-pont-co-osaka",
+                         "brand":  [
+                                       "hyundai",
+                                       "dvb86hy"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 14。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-iffalcon-32s45-c06",
+                         "brand":  [
+                                       "iffalcon",
+                                       "iffalcon-32s45-c06"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-impex-evoq-2k",
+                         "brand":  [
+                                       "impex",
+                                       "impex-evoq-2k"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-insignia-ns-50f301na24",
+                         "brand":  [
+                                       "insignia",
+                                       "insignia-ns-50f301na24"
+                                   ],
+                         "sdk":  "28-28",
+                         "home":  "com.amazon.tv.launcher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 9。原厂桌面为 com.amazon.tv.launcher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-insignia-ns55f301na22-aftdct31",
+                         "brand":  [
+                                       "insignia",
+                                       "insignia-ns55f301na22-aftdct31"
+                                   ],
+                         "sdk":  "28-28",
+                         "home":  "com.amazon.tv.launcher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 9。原厂桌面为 com.amazon.tv.launcher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-jmgo-g9s",
+                         "brand":  [
+                                       "jmgo",
+                                       "jmgo-g9s"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.jmgo.launcher",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.jmgo.launcher，换桌面记得先把新桌面设成默认再停用原桌面。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-jmgo-n1-air-k631cn",
+                         "brand":  [
+                                       "jmgo",
+                                       "jmgo-n1-air-k631cn"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.jmgo.launcher",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.jmgo.launcher，换桌面记得先把新桌面设成默认再停用原桌面。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-jmgo-n5s-pro",
+                         "brand":  [
+                                       "jmgo",
+                                       "jmgo-n5s-pro"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "com.jmgo.launcher",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 11。原厂桌面为 com.jmgo.launcher，换桌面记得先把新桌面设成默认再停用原桌面。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-kenwood-k32m15g6",
+                         "brand":  [
+                                       "kenwood",
+                                       "2ksmarttv"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-kivi-65u710kb",
+                         "brand":  [
+                                       "kivi",
+                                       "kivi-65u710kb"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-kodak-path-7xpro",
+                         "brand":  [
+                                       "kodak",
+                                       "kodak-path-7xpro"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-lg-webos",
+                         "brand":  [
+                                       "lg",
+                                       "lg-webos"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-lyncast-x3aq-allwinner-h726",
+                         "brand":  [
+                                       "lyncast",
+                                       "lyncast-x3aq-allwinner-h726"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android ro.build.version.sdk=34。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-magcubic-hy320-pro",
+                         "brand":  [
+                                       "magcubic",
+                                       "magcubic-hy320-pro"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 14。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-master-g-2k-smart-tv",
+                         "brand":  [
+                                       "master",
+                                       "master-g-2k-smart-tv"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-mtek-mk32cs1nb",
+                         "brand":  [
+                                       "mtek",
+                                       "mtek-mk32cs1nb"
+                                   ],
+                         "sdk":  "24-25",
+                         "home":  "com.cvte.tv.launcher",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 7。原厂桌面为 com.cvte.tv.launcher，换桌面记得先把新桌面设成默认再停用原桌面。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-nettv-sei700ntv",
+                         "brand":  [
+                                       "nettv",
+                                       "nettv-sei700ntv"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "com.nes.leanbacklauncher.partnercustomizer",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。原厂桌面为 com.nes.leanbacklauncher.partnercustomizer，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-onvo-4k-atv5",
+                         "brand":  [
+                                       "onvo",
+                                       "onvo_4k_atv5"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-oppo-k9-55-oppocnm632",
+                         "brand":  [
+                                       "oppo",
+                                       "oppo-k9-55-oppocnm632"
+                                   ],
+                         "sdk":  "28-28",
+                         "home":  "com.heytap.tv.launcher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 9。原厂桌面为 com.heytap.tv.launcher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-philips-49pus8303",
+                         "brand":  [
+                                       "philips",
+                                       "philips-49pus8303"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-philips-50puf7099-t3",
+                         "brand":  [
+                                       "philips",
+                                       "philips-50puf7099-t3"
+                                   ],
+                         "sdk":  "26-27",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 8。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-philips-50puh8215-96",
+                         "brand":  [
+                                       "philips",
+                                       "philips-50puh8215-96"
+                                   ],
+                         "sdk":  "28-28",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 9。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-philips-55puk7100",
+                         "brand":  [
+                                       "philips",
+                                       "qv151e"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.leanbacklauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android LMY48N。原厂桌面为 com.google.android.leanbacklauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-philips-55pus6432",
+                         "brand":  [
+                                       "philips",
+                                       "philips-55pus6432"
+                                   ],
+                         "sdk":  "26-27",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 8。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-philips-55pus6551",
+                         "brand":  [
+                                       "philips",
+                                       "philips-55pus6551"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-philips-65oled856",
+                         "brand":  [
+                                       "philips",
+                                       "philips-65oled856"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-philips-65pug7406-78",
+                         "brand":  [
+                                       "philips",
+                                       "philips-65pug7406-78"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-philips-r8g",
+                         "brand":  [
+                                       "philips",
+                                       "philips-r8g"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-pixpaq-gold-ray-mastered",
+                         "brand":  [
+                                       "pixpaq",
+                                       "pixpaq-gold-ray-mastered"
+                                   ],
+                         "sdk":  "33-33",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → 打开 ADB 调试",
+                         "note":  "录入自公开机型档案。系统 Android 13。ADB 在开发者选项里，连点版本号即可出现。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-pptv-p34a4p",
+                         "brand":  [
+                                       "pptv",
+                                       "pptv-p34a4p"
+                                   ],
+                         "sdk":  "22-22",
+                         "home":  "com.pptv.launcher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 5。原厂桌面为 com.pptv.launcher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-prismplus-q55-ultra-r10g",
+                         "brand":  [
+                                       "prismplus",
+                                       "prismplus-q55-ultra-r10g"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-qilive-fhd-android-tv-11",
+                         "brand":  [
+                                       "qilive",
+                                       "qilive-fhd-android-tv-11"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-samsung-c71kw-200",
+                         "brand":  [
+                                       "samsung",
+                                       "samsung-c71kw-200"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "com.directv.tv.dtvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。原厂桌面为 com.directv.tv.dtvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-samsung-tizen",
+                         "brand":  [
+                                       "samsung",
+                                       "samsung-tizen"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sankey-cled40sid3",
+                         "brand":  [
+                                       "sankey",
+                                       "sankey-cled40sid3"
+                                   ],
+                         "sdk":  "24-25",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 7。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sdmc-whaletv-smart4ktvplus",
+                         "brand":  [
+                                       "sdmc",
+                                       "sdmc-whaletv-smart4ktvplus"
+                                   ],
+                         "sdk":  "33-33",
+                         "home":  "com.whaletv.launcher",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 13。原厂桌面为 com.whaletv.launcher，换桌面记得先把新桌面设成默认再停用原桌面。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sharp-32fi4ea",
+                         "brand":  [
+                                       "sharp",
+                                       "sharp-32fi4ea"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sharp-aquos-4t-c70cn1",
+                         "brand":  [
+                                       "sharp",
+                                       "sharp-aquos-4t-c70cn1"
+                                   ],
+                         "sdk":  "29-29",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 10。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sony-bravia-4k-ae2-eu-remote-keys",
+                         "brand":  [
+                                       "sony",
+                                       "bravia4kae2"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sony-bravia-4k-vh22-settings-key",
+                         "brand":  [
+                                       "sony",
+                                       "bravia4kvh22"
+                                   ],
+                         "sdk":  "31-32",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 12。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sony-bravia-4k-vh2-remote-keys",
+                         "brand":  [
+                                       "sony",
+                                       "bravia4kvh2"
+                                   ],
+                         "sdk":  "31-32",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 12。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sony-k-55xr35m2",
+                         "brand":  [
+                                       "sony",
+                                       "braviact1"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android ro.product.first_api_level=34。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sony-k75xr50-ae2-cn",
+                         "brand":  [
+                                       "sony",
+                                       "sony-k75xr50-ae2-cn"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sony-k85xr70-ae2",
+                         "brand":  [
+                                       "sony",
+                                       "bravia4kae2"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sony-kd-55x9000h",
+                         "brand":  [
+                                       "sony",
+                                       "braviavh1"
+                                   ],
+                         "sdk":  "31-32",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 12。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sony-kd-65a8f-tw",
+                         "brand":  [
+                                       "sony",
+                                       "bravia4kgbatv3"
+                                   ],
+                         "sdk":  "28-28",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 9。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sony-x9000h-cn",
+                         "brand":  [
+                                       "sony",
+                                       "braviavh1"
+                                   ],
+                         "sdk":  "31-32",
+                         "home":  "com.dangbei.TVHomeLauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 12。原厂桌面为 com.dangbei.TVHomeLauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sony-xr-75x91k-cn",
+                         "brand":  [
+                                       "sony",
+                                       "bravia4kvh21"
+                                   ],
+                         "sdk":  "31-32",
+                         "home":  "com.dangbei.TVHomeLauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 12。原厂桌面为 com.dangbei.TVHomeLauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-sony-youview-uk-catchup",
+                         "brand":  [
+                                       "sony",
+                                       "sony-youview-uk-catchup"
+                                   ],
+                         "sdk":  "31-32",
+                         "home":  "com.sony.dtv.iplayerlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 12。原厂桌面为 com.sony.dtv.iplayerlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-strong-leap-s3",
+                         "brand":  [
+                                       "strong",
+                                       "strong-leap-s3"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-thomson-40fg2s14w",
+                         "brand":  [
+                                       "thomson",
+                                       "thomson-40fg2s14w"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-toshiba-32v35mp",
+                         "brand":  [
+                                       "toshiba",
+                                       "toshiba-32v35mp"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "com.mediatek.android.leanbacklauncher.partnercustomizer",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。原厂桌面为 com.mediatek.android.leanbacklauncher.partnercustomizer，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-toshiba-55z500qf-cn",
+                         "brand":  [
+                                       "toshiba",
+                                       "toshiba_tv"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-toshiba-shandao-android11",
+                         "brand":  [
+                                       "toshiba",
+                                       "toshiba-shandao-android11"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-tuvio-tm55ufbcv5",
+                         "brand":  [
+                                       "tuvio",
+                                       "tuvio-tm55ufbcv5"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-tuvio-tq55ufgsv1",
+                         "brand":  [
+                                       "tuvio",
+                                       "tq55ufgsv1"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "com.yandex.launcher.updaterapp",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → 打开 ADB 调试",
+                         "note":  "录入自公开机型档案。系统 Android 11。原厂桌面为 com.yandex.launcher.updaterapp，换桌面记得先把新桌面设成默认再停用原桌面。ADB 在开发者选项里，连点版本号即可出现。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-tvision-hub",
+                         "brand":  [
+                                       "tvision",
+                                       "tvision-hub"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-vidda-vl7r-pro",
+                         "brand":  [
+                                       "vidda",
+                                       "vidda-vl7r-pro"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "com.ju.main.launcher.LauncherActivity",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 14。原厂桌面为 com.ju.main.launcher.LauncherActivity，换桌面记得先把新桌面设成默认再停用原桌面。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-vu-smarttv-4k-ffm-remote-keys",
+                         "brand":  [
+                                       "vu",
+                                       "smarttv4kffm"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "com.google.android.apps.tv.launcherx.globalbutton.GlobalButtonLaunch_Receiver",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。原厂桌面为 com.google.android.apps.tv.launcherx.globalbutton.GlobalButtonLaunch_Receiver，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-waipu-tv-box",
+                         "brand":  [
+                                       "waipu",
+                                       "waipu-tv-box"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "com.nes.leanbacklauncher.partnercustomizer",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。原厂桌面为 com.nes.leanbacklauncher.partnercustomizer，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-waipu-tv-stick",
+                         "brand":  [
+                                       "waipu",
+                                       "waipu-tv-stick"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-waipu-tv-stick-g2",
+                         "brand":  [
+                                       "waipu",
+                                       "waipu-tv-stick-g2"
+                                   ],
+                         "sdk":  "34-34",
+                         "home":  "com.nes.leanbacklauncher.partnercustomizer",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 14。原厂桌面为 com.nes.leanbacklauncher.partnercustomizer，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-wanbo-t2-android9",
+                         "brand":  [
+                                       "wanbo",
+                                       "wanbo-t2-android9"
+                                   ],
+                         "sdk":  "28-28",
+                         "home":  "com.zeasn.whale.open.launcher.technical",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 9。原厂桌面为 com.zeasn.whale.open.launcher.technical，换桌面记得先把新桌面设成默认再停用原桌面。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-wanbo-t2-max-android6",
+                         "brand":  [
+                                       "wanbo",
+                                       "wanbo-t2-max-android6"
+                                   ],
+                         "sdk":  "23-23",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "设置 → 关于 → 连点「版本号」7 次 → 开发者选项 → 打开 ADB 调试",
+                         "note":  "录入自公开机型档案。系统 Android 6。ADB 在开发者选项里，连点版本号即可出现。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-wanbo-t6-max",
+                         "brand":  [
+                                       "wanbo",
+                                       "wanbo-t6-max"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.leanbacklauncher.recommendations",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.leanbacklauncher.recommendations，换桌面记得先把新桌面设成默认再停用原桌面。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-wanbo-t6r-max",
+                         "brand":  [
+                                       "wanbo",
+                                       "wanbo-t6r-max"
+                                   ],
+                         "sdk":  "28-28",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "机身实体键进工厂菜单 → 找「ADB 调试」打开（不同批次按键组合不同，先试 信号源键+音量+）",
+                         "note":  "录入自公开机型档案。系统 Android 9。该机的 ADB 在固件里被关掉，设置里找不到开关，需要从机身按键进工厂菜单打开。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-wanbo-x2-pro",
+                         "brand":  [
+                                       "wanbo",
+                                       "wanbo-x2-pro"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-whaley-wtv55k1",
+                         "brand":  [
+                                       "whaley",
+                                       "wtv55k1"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.helios.launcher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 5.0.2。原厂桌面为 com.helios.launcher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-xgimi-h1",
+                         "brand":  [
+                                       "xgimi",
+                                       "xgimitv"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.xgimi.launcher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android armeabi-v7a。原厂桌面为 com.xgimi.launcher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-xgimi-mogo-pro-android9",
+                         "brand":  [
+                                       "xgimi",
+                                       "xgimi-mogo-pro-android9"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-xgimi-xr13a",
+                         "brand":  [
+                                       "xgimi",
+                                       "xgimi-xr13a"
+                                   ],
+                         "sdk":  "30-30",
+                         "home":  "com.google.android.apps.tv.launcherx",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 11。原厂桌面为 com.google.android.apps.tv.launcherx，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-xgimi-z9x-dohko-android14",
+                         "brand":  [
+                                       "xgimi",
+                                       "xgimi-z9x-dohko-android14"
+                                   ],
+                         "sdk":  "31-32",
+                         "home":  "",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。系统 Android 12。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-zte-b866f",
+                         "brand":  [
+                                       "zte",
+                                       "zte-b866f"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     },
+                     {
+                         "id":  "cyt-zte-zbox-1-b866v2k",
+                         "brand":  [
+                                       "zte",
+                                       "zte-zbox-1-b866v2k"
+                                   ],
+                         "sdk":  "21-34",
+                         "home":  "com.google.android.tvlauncher",
+                         "launcher":  "standard",
+                         "step":  "",
+                         "note":  "录入自公开机型档案。原厂桌面为 com.google.android.tvlauncher，换桌面记得先把新桌面设成默认再停用原桌面。ADB 入口未在档案中记录，先按通用路径试：设置 → 关于 → 连点版本号。",
+                         "apps":  [
+
+                                  ],
+                         "src":  "cleanyourtv"
+                     }
+                 ],
+    "protected":  [
+                      "android",
+                      "com.android.providers.tv",
+                      "com.android.tv.settings",
+                      "com.android.settings",
+                      "com.android.shell",
+                      "com.android.systemui",
+                      "com.android.tv.input",
+                      "com.android.inputmethod.latin",
+                      "com.android.bluetooth"
+                  ]
 }
