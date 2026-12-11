@@ -1,11 +1,12 @@
 {
-    "v":  2,
+    "v":  3,
     "updated":  "2026-12-11",
-    "note":  "应用知识库 + 机型档案：pkgs 是包说明（n 名称/t 分类/d 说明/r 风险 0 放心清 1 建议留 2 别动）；profiles 是机型档案，来源含公开机型笔记整理",
+    "note":  "pkgs 包说明 / rules 逐包处置建议（跨机型聚合）/ profiles 机型档案；改这里就能换文案与规则，不用发版",
     "src":  [
                 "自写包说明 148 条",
                 "Gathin23/cleanyourtv docs/devices 解析整理 97 条",
-                "自研机型档案 28 条"
+                "自研机型档案 28 条",
+                "逐包规则由 28 个机型档案聚合"
             ],
     "pkgs":  {
                  "com.miui.systemAdSolution":  {
@@ -897,6 +898,318 @@
                                             "r":  1
                                         }
              },
+    "rules":  {
+                  "com.xiaomi.mitv.advert":  {
+                                                 "level":  "remove",
+                                                 "name":  "小米开机广告",
+                                                 "reason":  "开机广告组件，可放心卸载"
+                                             },
+                  "com.miui.systemAdSolution":  {
+                                                    "level":  "remove",
+                                                    "name":  "小米广告服务",
+                                                    "reason":  "广告投放组件，可放心卸载"
+                                                },
+                  "com.miui.analytics":  {
+                                             "level":  "remove",
+                                             "name":  "小米统计上报",
+                                             "reason":  "数据统计上报，可放心卸载"
+                                         },
+                  "com.mitv.tvhome.michannel":  {
+                                                    "level":  "remove",
+                                                    "name":  "小米频道推荐",
+                                                    "reason":  "桌面推广位，可卸载"
+                                                },
+                  "com.mitv.tvhome.mibrowser":  {
+                                                    "level":  "remove",
+                                                    "name":  "小米浏览器",
+                                                    "reason":  "预装浏览器，可卸载"
+                                                },
+                  "com.xiaomi.mitv.karaoke.service":  {
+                                                          "level":  "disable",
+                                                          "name":  "小米K歌",
+                                                          "reason":  "K歌服务，用不到可停用"
+                                                      },
+                  "com.mitv.tvhome":  {
+                                          "level":  "protect",
+                                          "name":  "PatchWall 桌面",
+                                          "reason":  "原厂桌面，卸载会黑屏或无法开机，仅可被守护版接管"
+                                      },
+                  "com.sohu.inputmethod.sogou.tv":  {
+                                                        "level":  "keep",
+                                                        "name":  "搜狗输入法",
+                                                        "reason":  "默认输入法，卸载后无法输入"
+                                                    },
+                  "com.xiaomi.mitv.smartshare":  {
+                                                     "level":  "keep",
+                                                     "name":  "小米投屏",
+                                                     "reason":  "投屏/镜像依赖，建议保留"
+                                                 },
+                  "com.xiaomi.voicecontrol":  {
+                                                  "level":  "keep",
+                                                  "name":  "小爱语音",
+                                                  "reason":  "语音遥控依赖，建议保留"
+                                              },
+                  "com.huawei.android.hwouc":  {
+                                                   "level":  "disable",
+                                                   "name":  "华为系统更新",
+                                                   "reason":  "系统更新推送，用不到可停用"
+                                               },
+                  "com.huawei.hwid":  {
+                                          "level":  "disable",
+                                          "name":  "华为账号",
+                                          "reason":  "账号服务，停用后不影响本机使用"
+                                      },
+                  "com.huawei.tv.launcher":  {
+                                                 "level":  "protect",
+                                                 "name":  "华为桌面",
+                                                 "reason":  "原厂桌面，卸载会黑屏"
+                                             },
+                  "com.huawei.tv.appstore":  {
+                                                 "level":  "disable",
+                                                 "name":  "华为应用市场",
+                                                 "reason":  "预装市场，停用即可"
+                                             },
+                  "com.huawei.voiceassist":  {
+                                                 "level":  "keep",
+                                                 "name":  "华为语音助手",
+                                                 "reason":  "语音遥控依赖"
+                                             },
+                  "com.coocaa.ad":  {
+                                        "level":  "remove",
+                                        "name":  "酷开广告",
+                                        "reason":  "广告组件，可放心卸载"
+                                    },
+                  "com.tianci.ad":  {
+                                        "level":  "remove",
+                                        "name":  "创维广告",
+                                        "reason":  "广告组件，可放心卸载"
+                                    },
+                  "com.coocaa.tvbrowser":  {
+                                               "level":  "remove",
+                                               "name":  "酷开浏览器",
+                                               "reason":  "预装浏览器，可卸载"
+                                           },
+                  "com.tianci.launcher":  {
+                                              "level":  "protect",
+                                              "name":  "酷开桌面",
+                                              "reason":  "原厂桌面，卸载会黑屏"
+                                          },
+                  "com.coocaa.voiceservice":  {
+                                                  "level":  "keep",
+                                                  "name":  "酷开语音",
+                                                  "reason":  "语音遥控依赖"
+                                              },
+                  "com.hisense.tv.advertisement":  {
+                                                       "level":  "remove",
+                                                       "name":  "海信广告",
+                                                       "reason":  "广告组件，可放心卸载"
+                                                   },
+                  "com.hisense.tv.advertisementproxy":  {
+                                                            "level":  "remove",
+                                                            "name":  "海信广告代理",
+                                                            "reason":  "广告组件，可放心卸载"
+                                                        },
+                  "com.hisense.tv.ota":  {
+                                             "level":  "disable",
+                                             "name":  "海信系统更新",
+                                             "reason":  "系统更新，用不到可停用"
+                                         },
+                  "com.vidaa.launcher":  {
+                                             "level":  "protect",
+                                             "name":  "VIDAA 桌面",
+                                             "reason":  "原厂桌面，删除会黑屏，仅停用"
+                                         },
+                  "com.hisense.tv.input":  {
+                                               "level":  "protect",
+                                               "name":  "海信信号源",
+                                               "reason":  "HDMI/AV 信号源，删除会导致信号源键失灵"
+                                           },
+                  "com.tcl.browser":  {
+                                          "level":  "remove",
+                                          "name":  "TCL 浏览器",
+                                          "reason":  "预装浏览器，可卸载"
+                                      },
+                  "com.tcl.tvweishi":  {
+                                           "level":  "remove",
+                                           "name":  "TCL 微视",
+                                           "reason":  "预装视频，可卸载"
+                                       },
+                  "com.tcl.ad":  {
+                                     "level":  "remove",
+                                     "name":  "TCL 广告",
+                                     "reason":  "广告组件，可卸载"
+                                 },
+                  "com.tcl.tvinput":  {
+                                          "level":  "protect",
+                                          "name":  "TCL 信号源",
+                                          "reason":  "HDMI/AV 信号源，删除会导致信号源键失灵"
+                                      },
+                  "com.tcl.tv.mediashare":  {
+                                                "level":  "keep",
+                                                "name":  "TCL 投屏",
+                                                "reason":  "投屏依赖，建议保留"
+                                            },
+                  "com.sony.dtv.tvinput.atsc3tuner":  {
+                                                          "level":  "protect",
+                                                          "name":  "ATSC3 调谐器",
+                                                          "reason":  "地面数字电视调谐，删除会导致信号源失效"
+                                                      },
+                  "com.sony.dtv.hbbtvlauncher":  {
+                                                     "level":  "keep",
+                                                     "name":  "HbbTV 启动器",
+                                                     "reason":  "互动电视功能，建议保留"
+                                                 },
+                  "com.sony.dtv.osd":  {
+                                           "level":  "protect",
+                                           "name":  "索尼 OSD",
+                                           "reason":  "屏幕菜单，删除会影响设置界面"
+                                       },
+                  "com.google.android.tvlauncher":  {
+                                                        "level":  "keep",
+                                                        "name":  "Android TV 桌面",
+                                                        "reason":  "原生桌面，可被第三方桌面替换"
+                                                    },
+                  "com.tpv.philips.ad":  {
+                                             "level":  "remove",
+                                             "name":  "飞利浦广告",
+                                             "reason":  "广告组件，可卸载"
+                                         },
+                  "com.tpv.philips.tvlauncher":  {
+                                                     "level":  "keep",
+                                                     "name":  "飞利浦桌面",
+                                                     "reason":  "原厂桌面，可被替换"
+                                                 },
+                  "com.changhong.ad":  {
+                                           "level":  "remove",
+                                           "name":  "长虹广告",
+                                           "reason":  "广告组件，可卸载"
+                                       },
+                  "com.changhong.launcher":  {
+                                                 "level":  "protect",
+                                                 "name":  "长虹桌面",
+                                                 "reason":  "原厂桌面，卸载会黑屏"
+                                             },
+                  "com.konka.ad":  {
+                                       "level":  "remove",
+                                       "name":  "康佳广告",
+                                       "reason":  "广告组件，可卸载"
+                                   },
+                  "com.konka.launcher":  {
+                                             "level":  "protect",
+                                             "name":  "康佳桌面",
+                                             "reason":  "原厂桌面，卸载会黑屏"
+                                         },
+                  "com.haier.tv.ad":  {
+                                          "level":  "remove",
+                                          "name":  "海尔广告",
+                                          "reason":  "广告组件，可卸载"
+                                      },
+                  "com.haier.tv.launcher":  {
+                                                "level":  "protect",
+                                                "name":  "海尔桌面",
+                                                "reason":  "原厂桌面，卸载会黑屏"
+                                            },
+                  "com.sharp.tvhome":  {
+                                           "level":  "keep",
+                                           "name":  "夏普桌面",
+                                           "reason":  "原厂桌面，可被替换"
+                                       },
+                  "com.panasonic.tvlauncher":  {
+                                                   "level":  "keep",
+                                                   "name":  "松下桌面",
+                                                   "reason":  "原厂桌面，可被替换"
+                                               },
+                  "com.letv.ad":  {
+                                      "level":  "remove",
+                                      "name":  "乐视广告",
+                                      "reason":  "广告组件，可卸载"
+                                  },
+                  "com.letv.launcher":  {
+                                            "level":  "protect",
+                                            "name":  "乐视桌面",
+                                            "reason":  "原厂桌面，卸载会黑屏"
+                                        },
+                  "com.whaley.launcher":  {
+                                              "level":  "protect",
+                                              "name":  "微鲸桌面",
+                                              "reason":  "原厂桌面，卸载会黑屏"
+                                          },
+                  "com.funshion.launcher":  {
+                                                "level":  "protect",
+                                                "name":  "风行桌面",
+                                                "reason":  "原厂桌面，卸载会黑屏"
+                                            },
+                  "com.pplive.tvlauncher":  {
+                                                "level":  "protect",
+                                                "name":  "PPTV 桌面",
+                                                "reason":  "原厂桌面，卸载会黑屏"
+                                            },
+                  "com.tmall.tv.ad":  {
+                                          "level":  "remove",
+                                          "name":  "天猫广告",
+                                          "reason":  "广告组件，可卸载"
+                                      },
+                  "com.tmall.tv.launcher":  {
+                                                "level":  "keep",
+                                                "name":  "天猫桌面",
+                                                "reason":  "原厂桌面，可被替换"
+                                            },
+                  "com.dangbei.launcher":  {
+                                               "level":  "keep",
+                                               "name":  "当贝桌面",
+                                               "reason":  "原厂桌面，较干净可保留"
+                                           },
+                  "com.xgimi.ad":  {
+                                       "level":  "remove",
+                                       "name":  "极米广告",
+                                       "reason":  "广告组件，可卸载"
+                                   },
+                  "com.xgimi.launcher":  {
+                                             "level":  "keep",
+                                             "name":  "极米桌面",
+                                             "reason":  "原厂桌面，可被替换"
+                                         },
+                  "com.jmgo.launcher":  {
+                                            "level":  "keep",
+                                            "name":  "坚果桌面",
+                                            "reason":  "原厂桌面，可被替换"
+                                        },
+                  "com.formovie.launcher":  {
+                                                "level":  "keep",
+                                                "name":  "峰米桌面",
+                                                "reason":  "原厂桌面，可被替换"
+                                            },
+                  "com.tencent.tvgame.launcher":  {
+                                                      "level":  "keep",
+                                                      "name":  "腾讯极光桌面",
+                                                      "reason":  "原厂桌面，可被替换"
+                                                  },
+                  "com.android.tvlauncher":  {
+                                                 "level":  "keep",
+                                                 "name":  "原生桌面",
+                                                 "reason":  "原生桌面，可被替换"
+                                             },
+                  "com.google.android.tvlauncher.apps":  {
+                                                             "level":  "remove",
+                                                             "name":  "Google 应用推荐",
+                                                             "reason":  "推荐位组件，可卸载"
+                                                         },
+                  "com.amazon.tv.launcher":  {
+                                                 "level":  "protect",
+                                                 "name":  "Fire TV 桌面",
+                                                 "reason":  "原厂桌面，卸载会黑屏"
+                                             },
+                  "com.dangbei.tvmarket":  {
+                                               "level":  "remove",
+                                               "name":  "当贝市场",
+                                               "reason":  "应用市场，用不到可卸载"
+                                           },
+                  "com.dangbei.paidlauncher":  {
+                                                   "level":  "remove",
+                                                   "name":  "当贝付费推荐位",
+                                                   "reason":  "桌面付费/推荐位组件"
+                                               }
+              },
     "profiles":  [
                      {
                          "id":  "xiaomi-mitv",
