@@ -1,6 +1,6 @@
 {
-  "versionCode": 208,
-  "versionName": "2.19.2",
+  "versionCode": 209,
+  "versionName": "2.20.0",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.19.2 全线被拦时给一条不依赖网络的路：\n· jsDelivr 换成三个入口轮换（cdn / gcore / testingcf），三个落地机房不同，一条被 TLS 重置时另两条常能通\n· 七条下载源全不通时，不再只丢一行报错，直接弹窗三选一：从本地选 APK / 用浏览器下载 / 重试\n· 「从本地选 APK」复用已有的本地推送链路：选中手机里的安装包就推到电视安装，完全绕开网络\n· 弹窗里直接把 jsDelivr 地址贴出来，用户复制到浏览器也能下"
+  "notes": "2.20.0 两款桌面都内置备用包：\n· Halo TV guard 4.5（5.94MB）与 Aerial guard（3.11MB）重新打进 APK，作为最后一道保险\n· 下载顺序不变：官方直链 → jsDelivr 三入口 → ghfast/ghproxy → 自有 release\n· 七条都不通时不再报错，直接用内置包释放到缓存并安装，日志会写「云端都下不动，改用内置安装包」\n· 请求变体没有内置时自动退回 guard 版，保证任何电视都有包可装\n· 代价：安装包从 0.66MB 变成 8.60MB"
 }
