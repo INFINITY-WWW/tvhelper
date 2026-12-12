@@ -1,6 +1,6 @@
 {
-  "versionCode": 202,
-  "versionName": "2.18.1",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.18.1.apk",
-  "notes": "2.18.1 修复部分电视连不上（服务被拒绝）：\n· 之前默认用 shell v2 协议（shell,v2,raw:），老电视和部分盒子只认经典 shell 协议，会在第一句 getprop 就报「服务被拒绝」\n· 现在先读电视在握手时声明的能力，有 shell_v2 才用新版协议，没有就用经典协议\n· 就算判断错了，两种协议也会互相回退重试一次，不再一失败就断\n· 两种都不接受时，提示会明说「把 ADB 调试关掉再打开一次」，而不是丢一串原始错误\n· 已在模拟器上连真机（小米电视 Android 14）回归，连接、机型匹配、ADB 引导均正常"
+  "versionCode": 203,
+  "versionName": "2.18.2",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.18.2.apk",
+  "notes": "2.18.2 修复精简固件装不上（wc not found）：\n· 之前推送完用 wc -c 核对文件大小，部分电视的固件里没有 wc，直接报「没法确认文件大小」把安装拦下来\n· 现在按 stat -c %s → toybox stat → busybox stat → ls -l → toybox ls → busybox ls 逐条试，能用哪条用哪条\n· 一条都用不了时不再拦人：跳过大小校验继续安装，日志里说明一句，真装不上会报安装器的真实错误\n· 顺带修了「下载完成（0 KB）」：镜像返回错误页导致空文件时会直接判失败并换源，不再把空包当成功去推送\n· 下到的文件如果不像安装包（小于 200KB 且解析不出包名），同样换源重试"
 }
