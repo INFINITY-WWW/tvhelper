@@ -1,6 +1,6 @@
 {
-  "versionCode": 203,
-  "versionName": "2.18.2",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.18.2.apk",
-  "notes": "2.18.2 修复精简固件装不上（wc not found）：\n· 之前推送完用 wc -c 核对文件大小，部分电视的固件里没有 wc，直接报「没法确认文件大小」把安装拦下来\n· 现在按 stat -c %s → toybox stat → busybox stat → ls -l → toybox ls → busybox ls 逐条试，能用哪条用哪条\n· 一条都用不了时不再拦人：跳过大小校验继续安装，日志里说明一句，真装不上会报安装器的真实错误\n· 顺带修了「下载完成（0 KB）」：镜像返回错误页导致空文件时会直接判失败并换源，不再把空包当成功去推送\n· 下到的文件如果不像安装包（小于 200KB 且解析不出包名），同样换源重试"
+  "versionCode": 204,
+  "versionName": "2.18.3",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.18.3.apk",
+  "notes": "2.18.3 彻底堵住「下载 0 KB 还去装」：\n· 下载完先看字节数：0 字节直接判失败换源，不再把空包推到电视\n· 再验 ZIP 头：不是 PK 开头的（错误页、限流页）一律丢弃换源\n· 实测发现 gh-proxy.com 这个镜像会回 HTTP 206 却给 0 字节，已从镜像列表移除，改为 ghfast + ghproxy.net + 直连\n· 所有源都失败时改用 APK 内置的 Halo guard 包顶上（5.8MB 内置），不再让用户卡在部署这一步\n· 副作用：安装包从 0.66MB 变成 5.8MB，因为内置了 Halo guard APK；Aerial 仍然走下载"
 }
