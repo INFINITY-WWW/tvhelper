@@ -1,6 +1,6 @@
 {
-  "versionCode": 207,
-  "versionName": "2.19.1",
+  "versionCode": 208,
+  "versionName": "2.19.2",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.19.1 官方链接被墙时的备选补齐：\n· 新增 jsDelivr 作为第二下载源（独立 CDN，域名和 GitHub 完全无关，墙内通常能解析）\n· 桌面安装包同时放进仓库主目录，jsDelivr 直接可读，实测 206 正常\n· 下载源顺序：官方直链 → jsDelivr → ghfast 加速官方 → ghproxy 加速官方 → 自有 release → ghfast 加速自有\n· 无数据超时从 15 秒收紧到 12 秒，坏源更快跳过\n· 去掉实测已失效的 hub.gitmirror.com"
+  "notes": "2.19.2 全线被拦时给一条不依赖网络的路：\n· jsDelivr 换成三个入口轮换（cdn / gcore / testingcf），三个落地机房不同，一条被 TLS 重置时另两条常能通\n· 七条下载源全不通时，不再只丢一行报错，直接弹窗三选一：从本地选 APK / 用浏览器下载 / 重试\n· 「从本地选 APK」复用已有的本地推送链路：选中手机里的安装包就推到电视安装，完全绕开网络\n· 弹窗里直接把 jsDelivr 地址贴出来，用户复制到浏览器也能下"
 }
