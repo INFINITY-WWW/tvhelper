@@ -1,6 +1,6 @@
 {
-  "versionCode": 204,
-  "versionName": "2.18.3",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.18.3.apk",
-  "notes": "2.18.3 彻底堵住「下载 0 KB 还去装」：\n· 下载完先看字节数：0 字节直接判失败换源，不再把空包推到电视\n· 再验 ZIP 头：不是 PK 开头的（错误页、限流页）一律丢弃换源\n· 实测发现 gh-proxy.com 这个镜像会回 HTTP 206 却给 0 字节，已从镜像列表移除，改为 ghfast + ghproxy.net + 直连\n· 所有源都失败时改用 APK 内置的 Halo guard 包顶上（5.8MB 内置），不再让用户卡在部署这一步\n· 副作用：安装包从 0.66MB 变成 5.8MB，因为内置了 Halo guard APK；Aerial 仍然走下载"
+  "versionCode": 205,
+  "versionName": "2.18.4",
+  "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
+  "notes": "2.18.4 更新下载不再依赖 raw.githubusercontent：\n· 更新包改放到 release 资产（github.com 域名），避开部分地区解析不了 raw.githubusercontent.com 的问题\n· 下载失败时不再只显示英文报错，会翻译成「当前网络解析不了 GitHub（DNS 被拦），换手机数据网或改 DNS 再试」这类能照做的提示\n· 失败后点提示条可以直接用浏览器打开镜像下载，装不上至少能手动下\n· 更新包本身也带上多镜像（ghfast 优先），实测 ghfast 目前是国内最稳的一条"
 }
