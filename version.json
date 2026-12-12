@@ -1,6 +1,6 @@
 {
-  "versionCode": 201,
-  "versionName": "2.18.0",
-  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.18.0.apk",
-  "notes": "2.18.0 商店换成 MyDouyin 官方构建：\n· 移除原来那两条（catmint163 的平板预览版 0.2.83 与手机版 0.2.83）\n· 新增「MyDouyin TV版」：官方 margbug01/MyDouyin v0.3.8 的 arm64 电视包，12.6MB\n· 新增「MyDouyin 手机版」：同版本 universal 包，22.5MB，手机平板通用，走「装到手机」\n· 两版都带 sha256 校验，已镜像到自有 release 走 ghfast 加速\n· 图标换成官方 0.3.8 安装包里的启动图标（432×432 缩放而来），不再是旧版素材\n说明：官方这两个包包名相同（dev.margbug.mydouyin.tv），区别只在架构覆盖面，装任意一个即可"
+  "versionCode": 202,
+  "versionName": "2.18.1",
+  "apkUrl": "https://raw.githubusercontent.com/INFINITY-WWW/tvhelper/main/app-2.18.1.apk",
+  "notes": "2.18.1 修复部分电视连不上（服务被拒绝）：\n· 之前默认用 shell v2 协议（shell,v2,raw:），老电视和部分盒子只认经典 shell 协议，会在第一句 getprop 就报「服务被拒绝」\n· 现在先读电视在握手时声明的能力，有 shell_v2 才用新版协议，没有就用经典协议\n· 就算判断错了，两种协议也会互相回退重试一次，不再一失败就断\n· 两种都不接受时，提示会明说「把 ADB 调试关掉再打开一次」，而不是丢一串原始错误\n· 已在模拟器上连真机（小米电视 Android 14）回归，连接、机型匹配、ADB 引导均正常"
 }
