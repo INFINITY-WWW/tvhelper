@@ -1,6 +1,6 @@
 {
-  "versionCode": 211,
-  "versionName": "2.21.1",
+  "versionCode": 212,
+  "versionName": "2.22.0",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.21.1 修连接被电视切断（Broken pipe）时反复横跳的问题：\n· 之前只要执行命令报错就当成「协议不对」，在两种协议之间来回切换，日志刷出一串「新版被拒/经典被拒」，实际上连接早就断了\n· 现在区分两类错误：只有设备明确回「服务被拒绝」才换协议，而且只换一次；Broken pipe / 连接重置属于断线，重连后用同一协议重试\n· 断线重试最多 3 次，仍失败就老实报错，不再无意义刷屏\n· 失败提示补上 Broken pipe 的具体建议：电视待机或别的调试工具占用时会这样，重试即可，连续三次失败就重启电视 ADB\n· 顺带：部署桌面已改为内置包优先，装包不再依赖网络"
+  "notes": "2.22.0 全量自检修复版（lint 错误 13 → 0）：\n· 修掉 5 处「API 等级不够」的致命兼容问题：BigInteger.TWO(API33)、Files.readAllBytes/write(API26)、List.sort(API24)、ConcurrentHashMap.newKeySet(API24)、java.util.function.Consumer(API24)，这些在 Android 5~7 的电视上会直接崩\n· ADB 密钥读写改成流式，不再依赖 java.nio.file，Android 5/6 也能正常生成并复用密钥\n· WakeLock 加 30 分钟上限，断开连接时主动释放，避免异常退出后一直占着耗电\n· 修两处 AssetFileDescriptor 未关闭的文件句柄泄漏\n· windowLightStatusBar 移到 values-v23，低版本不再解析到高版本属性\n· 清理仓库里陈旧的 app-2.14.8.apk\n· 静态检查：0 error / 79 warning"
 }
