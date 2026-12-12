@@ -1,6 +1,6 @@
 {
-  "versionCode": 206,
-  "versionName": "2.19.0",
+  "versionCode": 207,
+  "versionName": "2.19.1",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.19.0 桌面安装包改走官方直链：\n· 去掉 APK 内置的 Halo 安装包，安装包从 5.8MB 回到 0.66MB\n· Aerial 用官方 aerial.qust.me 直链，Halo 用作者 Null9797/halo-tv 的官方 release 链接，官方地址排第一\n· 官方排在前面之后，我们的镜像只做兜底（ghfast 加速官方链接 → 自有镜像）\n· 镜像内容同步升级到 Halo 4.5（原来还是 4.2.1），两个版本号不再打架\n· 下载仍然带空包检测与 ZIP 头校验，官方链接给错误页也会被挡下并换源"
+  "notes": "2.19.1 官方链接被墙时的备选补齐：\n· 新增 jsDelivr 作为第二下载源（独立 CDN，域名和 GitHub 完全无关，墙内通常能解析）\n· 桌面安装包同时放进仓库主目录，jsDelivr 直接可读，实测 206 正常\n· 下载源顺序：官方直链 → jsDelivr → ghfast 加速官方 → ghproxy 加速官方 → 自有 release → ghfast 加速自有\n· 无数据超时从 15 秒收紧到 12 秒，坏源更快跳过\n· 去掉实测已失效的 hub.gitmirror.com"
 }
