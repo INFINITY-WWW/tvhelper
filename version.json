@@ -1,6 +1,6 @@
 {
-  "versionCode": 212,
-  "versionName": "2.22.0",
+  "versionCode": 213,
+  "versionName": "2.22.1",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.22.0 全量自检修复版（lint 错误 13 → 0）：\n· 修掉 5 处「API 等级不够」的致命兼容问题：BigInteger.TWO(API33)、Files.readAllBytes/write(API26)、List.sort(API24)、ConcurrentHashMap.newKeySet(API24)、java.util.function.Consumer(API24)，这些在 Android 5~7 的电视上会直接崩\n· ADB 密钥读写改成流式，不再依赖 java.nio.file，Android 5/6 也能正常生成并复用密钥\n· WakeLock 加 30 分钟上限，断开连接时主动释放，避免异常退出后一直占着耗电\n· 修两处 AssetFileDescriptor 未关闭的文件句柄泄漏\n· windowLightStatusBar 移到 values-v23，低版本不再解析到高版本属性\n· 清理仓库里陈旧的 app-2.14.8.apk\n· 静态检查：0 error / 79 warning"
+  "notes": "2.22.1 大包传输少字节不再整块重传：\n· 分块推送时如果电视上那块比本地短，只把缺的尾巴补上去（exec:cat >>），不再整块重发\n· 日志里「第 N/99 块重试」这类噪音大幅减少，只有真重传才打一行「块重传」\n· 补齐后仍不符才判定失败重传，最多 4 次，逻辑不变\n· 实测 98MB 的包以前要重传十来块，现在多数块一次补齐就好"
 }
