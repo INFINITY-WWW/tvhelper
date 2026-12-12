@@ -1,6 +1,6 @@
 {
-  "versionCode": 209,
-  "versionName": "2.20.0",
+  "versionCode": 210,
+  "versionName": "2.21.0",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.20.0 两款桌面都内置备用包：\n· Halo TV guard 4.5（5.94MB）与 Aerial guard（3.11MB）重新打进 APK，作为最后一道保险\n· 下载顺序不变：官方直链 → jsDelivr 三入口 → ghfast/ghproxy → 自有 release\n· 七条都不通时不再报错，直接用内置包释放到缓存并安装，日志会写「云端都下不动，改用内置安装包」\n· 请求变体没有内置时自动退回 guard 版，保证任何电视都有包可装\n· 代价：安装包从 0.66MB 变成 8.60MB"
+  "notes": "2.21.0 部署桌面默认用内置包：\n· 取包顺序改为「内置包 → 本地缓存 → 七条下载源」，内置了就直接装，不用等网络\n· 保留一条防呆：如果内置包比电视上已装的版本还旧，会自动改走网络找新版，不会把用户降级\n· 日志会写明「使用内置安装包（4.5，5915 KB）」，装的是哪个版本一眼能看到\n· 网络被墙、DNS 被拦、TLS 被重置这些情况在部署这一步不再影响结果\n· 内置为 Halo TV guard 4.5 与 Aerial guard，安装包 8.60MB"
 }
