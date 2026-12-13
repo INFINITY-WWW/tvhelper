@@ -1,6 +1,6 @@
 {
-  "versionCode": 213,
-  "versionName": "2.22.1",
+  "versionCode": 214,
+  "versionName": "2.22.2",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.22.1 大包传输少字节不再整块重传：\n· 分块推送时如果电视上那块比本地短，只把缺的尾巴补上去（exec:cat >>），不再整块重发\n· 日志里「第 N/99 块重试」这类噪音大幅减少，只有真重传才打一行「块重传」\n· 补齐后仍不符才判定失败重传，最多 4 次，逻辑不变\n· 实测 98MB 的包以前要重传十来块，现在多数块一次补齐就好"
+  "notes": "2.22.2 参考 TV桌面工具的清单设计：\n· 商店清单支持可选 size 字段（字节数），下载完成后按清单校验长度，截断包直接判失败换源，不再推给电视\n· 补齐逻辑延续 2.22.1：分块短了只补尾巴，不重传整块\n· 说明：现有 16 条清单尚未填 size，填入后校验即生效"
 }
