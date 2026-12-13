@@ -1,6 +1,6 @@
 {
-  "versionCode": 215,
-  "versionName": "2.23.0",
+  "versionCode": 216,
+  "versionName": "2.24.0",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.23.0 电视自取通道（新）+ 一批收尾改动，合并发布：\n· 新增「自取通道」：手机开本地 HTTP 服务，电视用内置的 2.7KB 取件 dex（app_process 跑 Fetch）自己把包拉下来，数据走普通 TCP，不经过 ADB 命令通道，绕开 60 秒超时和小流控\n· 商店安装顺序改为：直传 → 自取通道 → 下载后分块推送，前一条不行自动降级\n· 新增「自取通道自检」页（goto=selftest），用一个内置 5.8MB 包跑完整流程并报速度，方便现场判断通道可用性\n· 商店清单支持 size 字段，下载后按清单校验长度，截断包直接换源\n· 分块推送短包只补尾巴，不重传整块（2.22.1 起）\n· lint：0 error / 79 warning"
+  "notes": "2.24.0 传输完整性（批次发布）：\n· 流式推送后新增 MD5 内容校验：大小对但字节被写坏的情况现在能被发现，自动改用分块通道重传\n· 安装报「包不完整 / NO_MATCHING_ABIS / res=-113」时，自动换分块重传，不再当成设备不兼容直接失败\n· 修正上一版 MD5 比对取错数据源导致的误报（那时会把正常包判成坏包）\n· 商店清单新增可选 size 字段校验，下载长度不符直接换源\n· 商店移除 PikPak（云端清单已生效；本版起内置清单也同步删掉）\n· 新增两个隐藏诊断页：feature=pushtest（推送链路自检）、feature=diaginstall:<id>（下载→直传→安装全链路自检）\n· lint 0 error / 80 warning"
 }
