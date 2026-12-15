@@ -1,6 +1,6 @@
 {
-    "v":  6,
-    "updated":  "2026-12-14",
+    "v":  7,
+    "updated":  "2026-12-15",
     "note":  "pkgs 包说明 / rules 逐包规则 / profiles 机型档案 / apps 商店清单（增删应用改这里即可，不用发版）",
     "src":  [
                 "自写包说明 148 条",
@@ -4214,12 +4214,13 @@
                      "name":  "AfuseKt TV版",
                      "pkg":  "com.attempt.afusektv",
                      "desc":  "网盘 / Emby / WebDAV 影视播放器，TV 端只负责播放（建库请用手机端 AfuseKt）",
-                     "tvApkUrl":  "https://github.com/AttemptD/AfuseKtV-release/releases/download/AfuseKtV-4.0.0/AfusektV-armeabi-v7aRelease_4.0.0.apk",
+                     "tvApkUrl":  "https://github.com/AttemptD/AfuseKtV-release/releases/download/AfuseKtV-4.0.1.2/AfusektV-armeabi-v7aRelease_4.0.1.2.apk",
                      "officialPage":  "https://github.com/AttemptD/AfuseKtV-release/releases",
-                     "version":  "4.0.0",
-                     "versionCode":  10764,
+                     "version":  "4.0.1.2",
+                     "versionCode":  10770,
                      "iconText":  "A",
-                     "category":  "播放"
+                     "category":  "播放",
+                     "sha256":  "81279b8ebd3ab54ab35f8b2c3261e520b9a3da637cfc074387e3cd31235b9c40"
                  },
                  {
                      "id":  "hgtv",
