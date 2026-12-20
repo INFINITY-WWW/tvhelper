@@ -1,6 +1,6 @@
 {
-  "versionCode": 219,
-  "versionName": "2.27.0",
+  "versionCode": 220,
+  "versionName": "2.28.0",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.27.0 修复退出页面后弹窗崩溃（BadTokenException）：\n· 下载失败后要弹的「改用本地安装包」对话框，如果用户已经离开部署页/返回，会被系统判定 token 失效直接闪退——现在先检查页面是否已关闭/正在销毁，已关闭就安静跳过，结果照常进通知和日志\n· confirm 确认框、商店详情框、文件操作框、安装未知来源授权框、主页「连不上电视」与「发现新版本」弹窗全部加同样保护\n· 失败提示文案改为「所有下载源都不通」（不再是六条）\n· 仍然零内置安装包，0.67MB，lint 0 error"
+  "notes": "2.28.0 修复应用商店大部分应用装不上：\n· 原因是商店里除搜剧AI/看剧AI外的13个应用都托管在 GitHub 上，而旧下载列表里的加速镜像几乎全挂了（ghfast、llkk、moeyy、ghproxy.cc、gitmirror 等），只有一个还能用还排在最后\n· 重排并更新 GitHub 下载镜像：ghproxy.net → gh-proxy.com → gh-proxy.org → edgeone.gh-proxy.com → ghfast → 官方直连\n· 实测全部13个应用通过新镜像可下载，抽检4个完整包 sha256 全部与清单一致\n· 内置商店清单同步为线上最新（5个应用改到 release 地址、AfuseKt 4.0.1.2）\n· 桌面部署、知识库/版本表拉取、浏览器兜底、网络自检的镜像列表同步更新\n· 仍然零内置安装包，0.67MB，lint 0 error"
 }
