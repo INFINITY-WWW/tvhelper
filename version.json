@@ -1,6 +1,6 @@
 {
-  "versionCode": 216,
-  "versionName": "2.24.0",
+  "versionCode": 217,
+  "versionName": "2.25.0",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.24.0 传输完整性（批次发布）：\n· 流式推送后新增 MD5 内容校验：大小对但字节被写坏的情况现在能被发现，自动改用分块通道重传\n· 安装报「包不完整 / NO_MATCHING_ABIS / res=-113」时，自动换分块重传，不再当成设备不兼容直接失败\n· 修正上一版 MD5 比对取错数据源导致的误报（那时会把正常包判成坏包）\n· 商店清单新增可选 size 字段校验，下载长度不符直接换源\n· 商店移除 PikPak（云端清单已生效；本版起内置清单也同步删掉）\n· 新增两个隐藏诊断页：feature=pushtest（推送链路自检）、feature=diaginstall:<id>（下载→直传→安装全链路自检）\n· lint 0 error / 80 warning"
+  "notes": "2.25.0 去除全部内置安装包：\n· 删掉 assets 里的 Halo guard 4.5 与 Aerial guard 2.28（共 9.05MB），安装包从 8.61MB 降到 0.67MB\n· 部署桌面改为纯直链下载：本地缓存 → 官方直链 → jsDelivr 三入口 → ghfast/ghproxy → 自有 release，前一条不行自动换下一条\n· 所有源都不通时正常报错并给出手动下载入口，不再偷偷用内置包顶上\n· 移除依赖内置包的「自取通道自检」「推送链路自检」两个调试页\n· 顺带保留：fetch.dex 取件通道、商店远程清单、MD5 内容校验、分块补齐\n· lint 0 error / 80 warning"
 }
