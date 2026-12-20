@@ -1,16 +1,16 @@
 {
-    "updatedAt":  "2026-12-15T15:16:05Z",
+    "updatedAt":  "2026-12-20T09:13:57Z",
     "note":  "桌面与应用的最新版本清单。App 用它判断「可升级」，避免把最新版写死在代码里。修改后立即生效（App 有 6 小时缓存）。",
     "launchers":  {
                       "aerial":  {
-                                     "standard":  "2.24",
-                                     "guard":  "2.24",
-                                     "lite":  "1.40"
+                                     "standard":  "2.33",
+                                     "guard":  "2.33",
+                                     "lite":  "1.53"
                                  },
                       "halo":  {
-                                   "standard":  "4.2.1",
-                                   "guard":  "4.2.1",
-                                   "lite":  "4.2.1"
+                                   "standard":  "5.2",
+                                   "guard":  "5.2",
+                                   "lite":  "5.2"
                                }
                   },
     "apps":  {
