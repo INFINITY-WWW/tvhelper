@@ -1,6 +1,6 @@
 {
-  "versionCode": 217,
-  "versionName": "2.25.0",
+  "versionCode": 218,
+  "versionName": "2.26.0",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.25.0 去除全部内置安装包：\n· 删掉 assets 里的 Halo guard 4.5 与 Aerial guard 2.28（共 9.05MB），安装包从 8.61MB 降到 0.67MB\n· 部署桌面改为纯直链下载：本地缓存 → 官方直链 → jsDelivr 三入口 → ghfast/ghproxy → 自有 release，前一条不行自动换下一条\n· 所有源都不通时正常报错并给出手动下载入口，不再偷偷用内置包顶上\n· 移除依赖内置包的「自取通道自检」「推送链路自检」两个调试页\n· 顺带保留：fetch.dex 取件通道、商店远程清单、MD5 内容校验、分块补齐\n· lint 0 error / 80 warning"
+  "notes": "2.26.0 修复部署桌面全线失败（直链跟不上官方版本）：\n· Halo 官方地址按最新版本动态拼（v5.2-halo/HaloTV-5.2-xxx.apk），不再写死 v4.5 导致 404\n· 仓库镜像与 launchers-mirror 全部升到最新：Halo TV 5.2、Aerial 2.33（guard/standard/lite 六份），jsDelivr 同步，不再因「镜像只有旧版」被跳过\n· 代理顺序调整：ghproxy.net / gh-proxy.com 排到 ghfast 前面（12-20 实测 ghfast 挂了）\n· 新增旧版兜底：新版全部拿不到时，用镜像里能找到的最近版本顶上并提示，不再直接失败\n· versions.json 的 launchers 段同步为 5.2 / 2.33 / 1.53\n· 仍然零内置安装包，安装包 0.67MB，lint 0 error"
 }
