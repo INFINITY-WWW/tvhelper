@@ -1,6 +1,6 @@
 {
-  "versionCode": 218,
-  "versionName": "2.26.0",
+  "versionCode": 219,
+  "versionName": "2.27.0",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.26.0 修复部署桌面全线失败（直链跟不上官方版本）：\n· Halo 官方地址按最新版本动态拼（v5.2-halo/HaloTV-5.2-xxx.apk），不再写死 v4.5 导致 404\n· 仓库镜像与 launchers-mirror 全部升到最新：Halo TV 5.2、Aerial 2.33（guard/standard/lite 六份），jsDelivr 同步，不再因「镜像只有旧版」被跳过\n· 代理顺序调整：ghproxy.net / gh-proxy.com 排到 ghfast 前面（12-20 实测 ghfast 挂了）\n· 新增旧版兜底：新版全部拿不到时，用镜像里能找到的最近版本顶上并提示，不再直接失败\n· versions.json 的 launchers 段同步为 5.2 / 2.33 / 1.53\n· 仍然零内置安装包，安装包 0.67MB，lint 0 error"
+  "notes": "2.27.0 修复退出页面后弹窗崩溃（BadTokenException）：\n· 下载失败后要弹的「改用本地安装包」对话框，如果用户已经离开部署页/返回，会被系统判定 token 失效直接闪退——现在先检查页面是否已关闭/正在销毁，已关闭就安静跳过，结果照常进通知和日志\n· confirm 确认框、商店详情框、文件操作框、安装未知来源授权框、主页「连不上电视」与「发现新版本」弹窗全部加同样保护\n· 失败提示文案改为「所有下载源都不通」（不再是六条）\n· 仍然零内置安装包，0.67MB，lint 0 error"
 }
