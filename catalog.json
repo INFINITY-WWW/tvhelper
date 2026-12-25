@@ -1,6 +1,6 @@
 {
-    "v":  7,
-    "updated":  "2026-12-15",
+    "v":  8,
+    "updated":  "2026-12-26",
     "note":  "pkgs 包说明 / rules 逐包规则 / profiles 机型档案 / apps 商店清单（增删应用改这里即可，不用发版）",
     "src":  [
                 "自写包说明 148 条",
@@ -4314,6 +4314,48 @@
                      "category":  "影视",
                      "target":  "phone",
                      "sha256":  "004b39298d3eef9a4fe9451ccb1816a15971ec4fda7635ab9a7e3a1b5d6d477d"
+                 },
+                 {
+                     "id":  "entryway-tv",
+                     "name":  "Entryway TV版",
+                     "pkg":  "com.entryway.tv",
+                     "desc":  "多源影音客户端：Emby / Jellyfin / Plex / 飞牛 / 极空间、IPTV、网盘、NAS 与本地文件",
+                     "tvApkUrl":  "https://gitea.yamby.cn/yusheng/Entryway_Release/releases/download/android-tv-v1.0.24/Entryway-tv-release-1.0.24-armeabi-v7a.apk",
+                     "officialPage":  "https://entryway.top",
+                     "version":  "1.0.24",
+                     "versionCode":  68,
+                     "iconText":  "E",
+                     "category":  "播放",
+                     "sha256":  "a8563ae94c7b376220fdab50808f47bd71bc0d26058c6a7704f15ec835b90a69",
+                     "size":  52552975
+                 },
+                 {
+                     "id":  "capyplayer-tv",
+                     "name":  "CapyPlayer TV版",
+                     "pkg":  "com.feifeiduck.capyplayer.tv",
+                     "desc":  "Emby / Plex / Jellyfin / 飞牛影视播放器，支持 4K HDR、多音轨与外挂字幕；TV 端为公测版",
+                     "tvApkUrl":  "https://app.capyplayer.feifeiduck.com/tv/capyplayer-tv-1.1.6-42.apk",
+                     "officialPage":  "https://capyplayer.feifeiduck.com/zh/download",
+                     "version":  "1.1.6",
+                     "versionCode":  42,
+                     "iconText":  "C",
+                     "category":  "播放",
+                     "sha256":  "c739ba1acaf033790a8be0833525e39b47476e3d577c812ab80c546e9bd1d54b",
+                     "size":  47132708
+                 },
+                 {
+                     "id":  "senplayer-tv",
+                     "name":  "SenPlayer TV版",
+                     "pkg":  "com.wuziqi.SenPlayer",
+                     "desc":  "网盘 / NAS 海报墙播放器：支持 Emby、Jellyfin、Plex、115/百度等网盘，原生杜比视界与 HDR；TV 端测试版",
+                     "tvApkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/senplayer-tv-1.0.0-b9-armeabi-v7a.apk",
+                     "officialPage":  "https://t.me/SenPlayerNews",
+                     "version":  "1.0.0",
+                     "versionCode":  9,
+                     "iconText":  "S",
+                     "category":  "播放",
+                     "sha256":  "724230cbbdb9e46ffe5e06c42c28196eecaa46a6fc5cd4e349ecc4c99b33ac26",
+                     "size":  70629977
                  }
              ]
 }
