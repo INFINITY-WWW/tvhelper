@@ -1,6 +1,6 @@
 {
-  "versionCode": 221,
-  "versionName": "2.29.0",
+  "versionCode": 222,
+  "versionName": "2.30.0",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.29.0 支持 TCL / Android 11+ 电视的无线调试（TLS 加密 ADB 通道）：\n· 之前连 TCL 报「握手异常 cmd=534c5453」：534c5453 是 STLS，表示这台电视的 ADB 端口是无线调试加密端口，旧版只会明文握手所以直接失败\n· 现在收到 STLS 会自动回应并升级 TLS（客户端证书用与电视配对时注册的同一把 ADB RSA 密钥签发自签证书），TLS 握手后读取设备发来的 CNXN，后续 shell/安装照常\n· 无线配对对话框重做：新增「连接地址」栏——填「使用配对码配对设备」画面的 IP:端口+6 位码，再填无线调试主界面显示的 IP:端口，配对成功后直接连这个动态端口（之前写死 5555）\n· 连接失败时给出配对步骤指引；TCL 部分固件只有 ADB 开关没有配对码入口的，会提示只能电脑数据线 adb tcpip 5555\n· 普通明文 ADB（5555 端口的小米/其它电视）逻辑不变\n· 验证：模拟器 + 本地 TLS ADB 模拟服务端跑通 STLS→TLS1.3→CNXN→shell 全流程；明文模式回归通过；尚未在真实 TCL 电视上验证\n· lint 0 error，安装包 0.67MB"
+  "notes": "2.30.0 应用商店新增三款 TV 播放器（已在云端清单生效，此版本同步内置清单与图标）：\n· Entryway TV版 1.0.24（com.entryway.tv）：Emby / Jellyfin / Plex / 飞牛 / 极空间、IPTV、网盘、NAS、本地文件；50MB，armeabi-v7a\n· CapyPlayer TV版 1.1.6（com.feifeiduck.capyplayer.tv）：Emby / Plex / Jellyfin / 飞牛影视播放器，4K HDR、多音轨、外挂字幕；45MB，arm64-v8a\n· SenPlayer TV版 1.0.0-b9（com.wuziqi.SenPlayer）：网盘/NAS 海报墙播放器，原生杜比视界与 HDR；67MB，armeabi-v7a（官方仅发布 v7a 测试版，需 Android 9+）\n· 三个应用均内置图标，商店 18 条；catalog 升到 v8\n· 仍然零内置安装包（0.71MB），lint 0 error"
 }
