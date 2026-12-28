@@ -1,6 +1,6 @@
 {
-  "versionCode": 222,
-  "versionName": "2.30.0",
+  "versionCode": 223,
+  "versionName": "2.31.0",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.30.0 应用商店新增三款 TV 播放器（已在云端清单生效，此版本同步内置清单与图标）：\n· Entryway TV版 1.0.24（com.entryway.tv）：Emby / Jellyfin / Plex / 飞牛 / 极空间、IPTV、网盘、NAS、本地文件；50MB，armeabi-v7a\n· CapyPlayer TV版 1.1.6（com.feifeiduck.capyplayer.tv）：Emby / Plex / Jellyfin / 飞牛影视播放器，4K HDR、多音轨、外挂字幕；45MB，arm64-v8a\n· SenPlayer TV版 1.0.0-b9（com.wuziqi.SenPlayer）：网盘/NAS 海报墙播放器，原生杜比视界与 HDR；67MB，armeabi-v7a（官方仅发布 v7a 测试版，需 Android 9+）\n· 三个应用均内置图标，商店 18 条；catalog 升到 v8\n· 仍然零内置安装包（0.71MB），lint 0 error"
+  "notes": "2.31.0 修复小米电视65寸全面屏PRO等老电视部署桌面失败（命令执行失败：空错误）：\n· 根因：电视 ADB 横幅里声明单包上限只有 4KB，旧代码一律按 256KB 发包/发长命令，电视收到超限数据包直接把连接断掉 → 日志里反复「连接被电视中断」，exec/base64/八进制通道全挂，只有短命令的「电视自取」能用\n· 现在握手时读取电视声明的单包上限并按它分片：流式推送按 4KB 分片；base64 分块和八进制兜底按上限自动缩小每块命令长度\n· 安装时不再只赌一条通道：按 已体检选出的通道 → exec 裸管道 → 电视自取 → base64 分块 → 八进制兜底 逐条重试，哪条通用哪条，并记住结果\n· 修好空错误提示：电视断开连接时显示「电视中断了连接（没有返回内容）」并自动重连重试\n· 验证：本地 mock ADB 服务端模拟 4KB 单包上限（超限即断），通道体检 exec/base64/八进制 3 条全部可用，大小校验逐块通过\n· lint 0 error，安装包 0.71MB"
 }
