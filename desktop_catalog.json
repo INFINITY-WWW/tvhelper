@@ -1,0 +1,61 @@
+{
+  "updated": "2026-12-29",
+  "note": "公开镜像目录，仅作第三方桌面安装入口；版权归各原作者。可在云端更新本文件扩充条目，无需发新版。",
+  "launchers": [
+    {
+      "id": "acplus-standard",
+      "name": "AC+ TV Launcher",
+      "ver": "26.12290851",
+      "pkg": "com.acplus.tv",
+      "minSdk": "21",
+      "tag": "Apple TV 风格",
+      "desc": "影视轮播 / 系统瘦身 / 天气，内置守护；Android 5.0+，32+64 位",
+      "url": "https://tvdesktop-tools.app.workbuddy.host/desktop/ACPlus-TV-Launcher.apk?sharecode=AYDOJGBW5N",
+      "source": "公开分享目录：tvdesktop-tools.app.workbuddy.host"
+    },
+    {
+      "id": "quiettv-standard",
+      "name": "Quiet TV 桌面",
+      "ver": "2.4.1",
+      "pkg": "home.quiet.tv",
+      "minSdk": "21",
+      "tag": "极简无广告",
+      "desc": "极简无推荐流，内置桌面守护；Android 5.0+ 正式版",
+      "url": "https://tvdesktop-tools.app.workbuddy.host/desktop/QuietTV_2.4.1-10853_Android5.0AndAbove_Release.apk?sharecode=AYDOJGBW5N",
+      "source": "公开分享目录：tvdesktop-tools.app.workbuddy.host"
+    },
+    {
+      "id": "quiettv-old",
+      "name": "Quiet TV · 老系统版",
+      "ver": "2.4.1",
+      "pkg": "home.quiet.tv",
+      "minSdk": "19",
+      "tag": "老电视 Android 4.0–4.4",
+      "desc": "同上，Android 4.0–4.4 兼容版，内置守护（与标准版同包名二选一）",
+      "url": "https://tvdesktop-tools.app.workbuddy.host/desktop/QuietTV_2.4.1-10854_Android4.0-4.4_Release.apk?sharecode=AYDOJGBW5N",
+      "source": "公开分享目录：tvdesktop-tools.app.workbuddy.host"
+    },
+    {
+      "id": "gentv-standard",
+      "name": "GenTV 桌面",
+      "ver": "3.7.37",
+      "pkg": "com.gentv.tv",
+      "minSdk": "18",
+      "tag": "无广告 · 双主题",
+      "desc": "两种主题 / 防沉迷 / 内置守护；单包 Android 4.3+，32+64 位",
+      "url": "https://tvdesktop-tools.app.workbuddy.host/desktop/gentv-tv-v3.7.37-code59.apk?sharecode=AYDOJGBW5N",
+      "source": "公开分享目录：tvdesktop-tools.app.workbuddy.host"
+    },
+    {
+      "id": "com-huanxi-tvhome",
+      "name": "欢喜桌面",
+      "ver": "1.2.7",
+      "pkg": "com.huanxi.tvhome",
+      "minSdk": "21",
+      "tag": "桌面",
+      "desc": "第三方桌面，分类加入目录；接管前会先读出它声明的 HOME Activity",
+      "url": "https://tvdesktop-tools.app.workbuddy.host/desktop/____-v1.2.7_4bd8a47.apk?sharecode=AYDOJGBW5N",
+      "source": "公开分享目录：tvdesktop-tools.app.workbuddy.host"
+    }
+  ]
+}
