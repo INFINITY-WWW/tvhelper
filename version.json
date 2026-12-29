@@ -1,6 +1,6 @@
 {
-  "versionCode": 224,
-  "versionName": "2.32.0",
+  "versionCode": 225,
+  "versionName": "2.32.1",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "notes": "2.32.0 应用商店更新与全面核对：\n· 下架 AfuseKt TV版、Cat TV（从云端目录和内置默认目录移除，商店不再显示）；PikPak 保持下架\n· 新增搜剧AI、看剧AI 两家的 TV 版与手机版（手机版点「装到手机」），应用管家补齐包名/版本/直链\n· 核对并更新可升级应用：搜剧AI/看剧AI 0.2.14、超级直播 3.6.8、阿里TV 1.5.5、应用管家 1.9.1、红果TV 0.16.37、柴柴Emby 0.3.2-alpha8、HGTV 1.4.3、童年游戏厅 2.3.0、PhoneKB 3.0.0、MyDouyin 0.4.21（TV arm64 + 通用版）、SenPlayer TV b11\n· Railux 保留已验证的 1.3.1 本地同步解锁版；Entryway TV 1.0.24、CapyPlayer TV 1.1.6 核对后维持原版\n· 修复商店升级判断：同号 alpha/beta/build 测试版按后缀与序号正确比较（如 alpha5→alpha8），同版本名时用 versionCode 兜底（如 SenPlayer b9→b11）\n· 验证：模拟器（Android 12 x86_64）显示全部 18 个条目、已下架应用不出现；旧版 MyDouyin 0.3.8 显示「升级」，点击下载安装后变为 0.4.21 并显示「已安装」；lint 0 error\n· 回滚：用备份 app-2.31.0.apk 重传为 app-latest.apk，再恢复上一提交的 version.json（2.31.0/code223）、catalog.json（v8）、versions.json；真机未参与本次验证\n"
+  "notes": "2.32.1 二级界面状态栏修复：\n· 修复所有二级页面顶部通知栏区域黑底、状态栏图标看不清的问题：浅色渐变延伸到状态栏下，状态栏改用深色图标，页面内容自动避开状态栏\n· 覆盖应用商店、部署桌面、应用管理、自启治理、通道体检、桌面救援等全部二级页，以及全屏遥控器\n· 修复 Android 6.0+ 主题配置覆盖导致状态栏、导航栏和启动背景回退为默认黑色的问题\n· 验证：Android 12 模拟器（x86_64）逐页打开 14 个二级页面路由，顶部均显示浅色渐变背景、图标清晰；首页显示正常；lint 0 error\n· 回滚：用上一版 app-2.32.0.apk 重传为 app-latest.apk，再恢复上一提交的 version.json（2.32.0/code224）；应用商店数据 catalog.json / versions.json 本次不变；真机未参与本次验证\n"
 }
