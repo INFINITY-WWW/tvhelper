@@ -1,9 +1,9 @@
 {
-  "versionCode": 228,
-  "versionName": "2.34.0",
-  "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "sha256": "3538b0cad63a1099a0ff6dcf39c8ebb17a78a972926f6c1591f96c7491663ae0",
-  "signerSha256": "8ba326ff96bdedd11d69cc18c07f294e031f3474bc4b7284822a857098a9b4b1",
-  "rolloutPercent": 100,
-  "notes": "2.34.0 精简升级与真机实测定稿：\n· 桌面安装页只负责下载、安装、更新，不再接管桌面、修改默认 HOME 或提供轻量守护；请按桌面自己的引导手动设置\n· 移除未采用的手机自取文件实验链路与无用权限、组件，更新包继续校验 SHA-256 与签名指纹\n· 新增设备档案离线回退与未知机型保守保护，补充首次启动说明、正式版/测试通道与问题日志打包入口\n· 修复真机验收问题：桌面体检只统计第三方桌面；同一包名应用显示当前安装版本名称；Halo 不再被误认成 Aerial；前台检测兼容 Android 12/14；机型档案候选原厂桌面未安装时安全跳过\n· 商店与安装链路回归：内置 Halo、云端 Quiet TV 均已验证能正常安装；模拟器上桌面停用与恢复回滚链路通过"
+    "versionCode":  229,
+    "versionName":  "2.35.0",
+    "apkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
+    "sha256":  "f6693f0eff39d4c9e14dee5a45b62f6f4178aa78c7735e4e7b4213abaeafa4cc",
+    "signerSha256":  "8ba326ff96bdedd11d69cc18c07f294e031f3474bc4b7284822a857098a9b4b1",
+    "rolloutPercent":  100,
+    "notes":  "2.35.0 桌面安装自动配置：\n· 桌面安装页、云端桌面与本地 APK 推送/替换统一接入自动配置：装好后自动设为默认桌面、补齐所需权限、启用桌面自带守护，并切到新桌面\n· 切换前停用旧第三方桌面的无障碍/通知守护，保留系统组件和其他应用；切换失败会还原原桌面守护、不启用新桌面守护\n· 不改原厂桌面、不卸载旧桌面、不安装额外守护 APK；仍可用「桌面救援」切回原桌面或恢复原厂桌面\n· 模拟器已验证：内置 Aerial 2.39 与 Halo 5.4、云端 Quiet TV 2.4.1、本地 APK 推送均完成自动配置；未对真实电视做写入测试\n· 回滚：如新桌面异常，请在「桌面救援」切回并恢复原厂桌面；也可安装上一版 app-2.34.0.apk 退回手动设置模式"
 }
