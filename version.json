@@ -1,9 +1,9 @@
 {
-    "versionCode":  230,
-    "versionName":  "2.35.1",
+    "versionCode":  231,
+    "versionName":  "2.35.2",
     "apkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-    "sha256":  "e6fad51d500786957cea51cdc9da9d450893bbda68d72f7e9bc4a7391a05cee1",
+    "sha256":  "6cd996ed43ea5c02775d2c6d60972b5bbabee020c04ab63c00ef1e1d608516c9",
     "signerSha256":  "8ba326ff96bdedd11d69cc18c07f294e031f3474bc4b7284822a857098a9b4b1",
     "rolloutPercent":  100,
-    "notes":  "2.35.1 小米电视真机修复：\n· 修复小米电视 HOME 解析始终返回 FallbackHome 被误判：以角色持有者 + 实际前台为准，厂商兼容规则只在本机已实际处于目标桌面时成立\n· 切换桌面时先停旧守护通知监听并结束旧桌面包，再切换无障碍；授权按“角色托管”归类，等待并确认新桌面实际启动\n· 真机实测（MiTV-MFFU0 / Android 14）：内置遥控器成功唤醒电视；安装 Aerial 2.39 后自动设为默认、补齐权限、启用守护并确认前台，无告警；测试后已恢复原 Halo 桌面与守护状态\n· 保留 v2.35.0 全部能力：安装内置/云端/本地桌面统一自动配置，不改原厂桌面、不卸载旧桌面；回滚可装 app-2.35.0.apk 或使用「桌面救援」"
+    "notes":  "2.35.2 真机日志与默认桌面判断修复：\n· 修复小米电视桌面体检误报原厂桌面：改以 HOME 角色持有者和当前实际前台判断，真机正确显示「Quiet TV 桌面」\n· 桌面诊断分开显示 HOME 角色与实际解析结果，注明小米固件解析可能固定报原厂，仅作参考\n· 手动「设为默认桌面」改用 HOME 角色 + 实际前台确认，成功/失败提示更准确；老系统不支持角色命令时自动回退\n· 接入云端桌面名称库与风险提示：AC+、Quiet TV、GenTV、欢喜桌面\n· 清理重复日志点并收敛断线提示：连接中断只提示一次，重连成功后恢复\n· 真机验收（MiTV-MFFU0 / Android 14，助手运行在模拟器经 ADB 连接电视）：桌面体检、桌面诊断、设为默认 Quiet 均正确；测试前后电视仍为 Quiet 桌面与守护，未改动原厂桌面\n· 保留既有能力与回滚：app-2.35.1.apk 可回滚；不卸载旧桌面"
 }
