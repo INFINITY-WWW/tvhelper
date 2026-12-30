@@ -411,6 +411,12 @@ DESC_OVERRIDE = {
 PACKAGE_CHANGES = {
     "childhood-arcade": {"from": "org.childhood.arcade", "to": "org.childhood.hall"},
 }
+# 官方签名与目录里人工定制版不同：不自动替换、不把任务标成失败，保留旧版等人工决定。
+# railux 旧版是本地同步/会员定制版（自有签名）；官方 1.5.0 使用开发者另一把签名密钥，
+# 自动替换既不能覆盖安装，也会改变会员/同步行为，因此由维护者单独评估迁移。
+MANUAL_REVIEW = {
+    "railux": "official upstream uses a different signing key than the curated local-sync build; keep current until manual migration",
+}
 
 
 def asset_name(prefix: str, ver: str) -> str:
@@ -728,10 +734,18 @@ def main():
             # For a first migration, compare the signer with the old published APK.
             if old.get("signerSha256"):
                 if info["signerSha256"] != old["signerSha256"]:
+                    if i in MANUAL_REVIEW:
+                        log(f"  manual review: {MANUAL_REVIEW[i]}")
+                        status["items"].append({"type":"store","id":i,"from":old.get("version"),"latest":info["versionName"],"status":"manual","note":MANUAL_REVIEW[i]})
+                        continue
                     raise RuntimeError("signer changed from catalog signerSha256")
             else:
                 old_info = old_store_cert(old)
                 if info["signerSha256"] != old_info["signerSha256"]:
+                    if i in MANUAL_REVIEW:
+                        log(f"  manual review: {MANUAL_REVIEW[i]}")
+                        status["items"].append({"type":"store","id":i,"from":old.get("version"),"latest":info["versionName"],"status":"manual","note":MANUAL_REVIEW[i]})
+                        continue
                     raise RuntimeError(f"signer changed: old {old_info['signerSha256']} new {info['signerSha256']}")
             name = asset_name(i, info["versionName"])
             final_url = MIRROR_BASE + name
