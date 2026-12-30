@@ -11,6 +11,7 @@ apksigner); use --aapt2 / --apksigner or the corresponding environment vars.
 from __future__ import annotations
 
 import argparse
+import base64
 import concurrent.futures
 import datetime as dt
 import glob
@@ -54,6 +55,54 @@ def log(*a):
 
 def read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+CATALOG_FILES = ("catalog.json", "desktop_catalog.json", "versions.json")
+
+
+def _contents_api(path: str):
+    return f"https://api.github.com/repos/{REPO}/contents/{path}"
+
+
+def _contents_request(url: str, method: str = "GET", body=None):
+    headers = {"Authorization": f"Bearer {TOKEN}", "Accept": "application/vnd.github+json",
+               "User-Agent": "TVAssistant-CatalogSync/1.0"}
+    if body is not None:
+        headers["Content-Type"] = "application/json"
+        body = json.dumps(body, ensure_ascii=False).encode("utf-8")
+    req = urllib.request.Request(url, data=body, headers=headers, method=method)
+    with urllib.request.urlopen(req, timeout=90) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def pull_catalogs(repo: Path):
+    """Start each scheduled run from the cloud copy, never from a stale working tree."""
+    if not TOKEN:
+        raise RuntimeError("--publish/--pull needs GITHUB_TOKEN")
+    repo.mkdir(parents=True, exist_ok=True)
+    for fn in CATALOG_FILES:
+        obj = _contents_request(_contents_api(fn) + "?ref=" + BRANCH)
+        raw = base64.b64decode(obj["content"])
+        read_json_from_bytes = json.loads(raw.decode("utf-8"))
+        if not isinstance(read_json_from_bytes, dict):
+            raise RuntimeError("cloud catalog is not a JSON object: " + fn)
+        (repo / fn).write_bytes(raw)
+        log(f"pulled cloud {fn} sha {obj.get('sha','')[:12]} ({len(raw)} bytes)")
+
+
+def publish_catalogs(repo: Path):
+    """Push only changed catalogs through the Contents API (works without git)."""
+    for fn in CATALOG_FILES:
+        raw = (repo / fn).read_bytes()
+        cur = _contents_request(_contents_api(fn) + "?ref=" + BRANCH)
+        old = base64.b64decode(cur.get("content", ""))
+        if old == raw:
+            log(f"cloud {fn} already current")
+            continue
+        body = {"message": "chore(catalog): auto-sync official latest versions",
+                "content": base64.b64encode(raw).decode("ascii"), "sha": cur["sha"], "branch": BRANCH}
+        out = _contents_request(_contents_api(fn), "PUT", body)
+        log(f"published {fn}: commit {out.get('commit',{}).get('sha','')[:12]} ({len(raw)} bytes)")
 
 
 def write_json(path: Path, obj):
@@ -575,6 +624,8 @@ def main():
     ap.add_argument("--apksigner", default="")
     ap.add_argument("--only", default="", help="optional comma-separated item ids for debugging")
     ap.add_argument("--skip-launchers", action="store_true")
+    ap.add_argument("--pull", action="store_true", help="fetch the three cloud catalogs before checking")
+    ap.add_argument("--publish", action="store_true", help="push changed catalogs to GitHub main after a successful run")
     args = ap.parse_args()
     TOKEN = os.environ.get("GITHUB_TOKEN", "") or os.environ.get("GH_TOKEN", "")
     if args.apply and not TOKEN:
@@ -582,6 +633,8 @@ def main():
     repo = args.repo_dir
     cache = args.cache_dir
     cache.mkdir(parents=True, exist_ok=True)
+    if args.pull or args.publish:
+        pull_catalogs(repo)
     aapt2 = find_tool("aapt2", args.aapt2)
     apksigner = find_tool("apksigner", args.apksigner)
     log("tools:", aapt2, apksigner)
@@ -922,6 +975,8 @@ def main():
     if status["errors"]:
         log("PARTIAL/FAILED; see sync-status.json")
         return 2
+    if args.publish:
+        publish_catalogs(repo)
     return 0
 
 
