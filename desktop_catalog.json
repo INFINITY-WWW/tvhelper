@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "公开镜像目录，仅作第三方桌面安装入口；版权归各原作者。可在云端更新本文件扩充条目，无需发新版。",
   "launchers": [
     {
@@ -53,7 +53,7 @@
       "pkg": "com.huanxi.tvhome",
       "minSdk": "21",
       "tag": "桌面",
-      "desc": "第三方桌面，分类加入目录；接管前会先读出它声明的 HOME Activity",
+      "desc": "第三方桌面，分类加入目录；支持 Android 5.0+",
       "url": "https://tvdesktop-tools.app.workbuddy.host/desktop/____-v1.2.7_4bd8a47.apk?sharecode=AYDOJGBW5N",
       "source": "公开分享目录：tvdesktop-tools.app.workbuddy.host"
     }
