@@ -1,9 +1,9 @@
 {
-    "versionCode":  233,
-    "versionName":  "2.35.4",
-    "apkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-    "sha256":  "4d023ed65cee1afec4fdea99db51d55ba9c52f90912ae9091aef974b0a99edd7",
-    "signerSha256":  "8ba326ff96bdedd11d69cc18c07f294e031f3474bc4b7284822a857098a9b4b1",
-    "rolloutPercent":  100,
-    "notes":  "2.35.4 桌面守护实测修正版：\n· 自带守护的桌面（如 GenTV）在自动 HOME 验收前先启用它的无障碍/通知守护，再验证真实主页键；真机 GenTV 实测连续两次 HOME 都回到 GenTV\n· 无内置守护服务的桌面不再误启用安装器/儿童守护；以真实 HOME 行为验收，被小米原厂抢回时明确提示“已安装，但默认桌面未切换成功”，不再显示绿色成功\n· 失败回滚增强：同时还原原桌面守护和默认桌面登记；真机从 GenTV 安装欢喜桌面后 HOME 回原厂，程序自动回滚回 GenTV（HOME 角色、无障碍、通知监听均还原）\n· Quiet 官方守护广播继续保留；仅当旧 Quiet 桌面实际存在且不是切换目标时才暂停它，减少误报日志\n· 精简失败提示：不会重复同一警告，最终结果用警示状态而非成功色\n· 真机验收环境：小米电视 MiTV-MFFU0 / Android 14，助手运行在电脑模拟器经 ADB 连接电视；本版真机通过 GenTV 自动配置和欢喜桌面失败回滚，Quiet 的完整通过记录见 2.35.3；其他桌面未逐一真机实测"
+    "versionCode": 234,
+    "versionName": "2.35.5",
+    "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
+    "sha256": "576490c77d9fe215924a3e4fc86d8421dfc7ba9f555310c4cce7787e700e9b2b",
+    "signerSha256": "8ba326ff96bdedd11d69cc18c07f294e031f3474bc4b7284822a857098a9b4b1",
+    "rolloutPercent": 100,
+    "notes": "2.35.5 官方版本自动同步与缓存自愈版：\n· 内置最新目录：Aerial 2.39/2.39/1.58；云端新增 AC+ 26.12301839、GenTV 3.7.39、欢喜桌面 1.2.7 最新发布；商店同步搜剧AI/看剧AI 0.2.14、超级直播3.6.9、阿里TV1.5.6、应用管家1.9.3、红果0.16.40、HGTV1.4.3.1、童年游戏厅3.0.48、MyDouyin TV/手机版0.4.24、Entryway1.0.25、CapyPlayer1.2.0等官方已核对版本\n· 修复旧缓存压住新目录：升级后自动解除目录冷却并清理旧桌面缓存；内置知识库、桌面目录、版本清单均与缓存比较新旧，较新者生效\n· 每次回到助手自动按节流周期刷新知识库、桌面目录和版本清单，不用重装也能获得后续更新\n· 版本校验继续使用官方页/官方发布/安装包内版本；签名变化、版本回退、同版本换包会被拒绝，Railux/SenPlayer/欢喜等无自动接口的条目仍明确标为人工核对，不冒充自动最新\n· 已在模拟器验证旧缓存升级后首屏显示 Aerial 2.39 与 AC+ 26.12301839 等新版本；桌面守护与自动授权沿用 2.35.4"
 }
