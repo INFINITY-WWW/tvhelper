@@ -1,9 +1,9 @@
 {
-    "versionCode":  236,
-    "versionName":  "2.35.7",
-    "apkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-    "sha256":  "f0c3853a7626a9b82460e440e6c90399f11457c9cf9dd12dbeba324249b035b3",
-    "signerSha256":  "8ba326ff96bdedd11d69cc18c07f294e031f3474bc4b7284822a857098a9b4b1",
-    "rolloutPercent":  100,
-    "notes":  "2.35.7 老旧电视兼容修复：\n· 适配 Android 6 等没有 cmd/HOME 角色命令的旧系统：改用运行时授权，并由桌面自带守护接管主页键\n· 修复旧系统上找不到桌面 HOME Activity、旧 appops 语法不兼容、固件缺少的权限被误报为失败等问题\n· 旧系统自动跳过不支持的开关；守护启用或主页键复核失败时恢复原先的守护登记，不把已安装误报成已成功切换\n· 已在 Android 6.0 模拟器实测 Aerial 2.40：首次及再次按主页键均返回桌面，并加入电池优化白名单"
+  "versionCode": 237,
+  "versionName": "2.35.8",
+  "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
+  "sha256": "a97d5967aeabfef98d8cd4acb8c72b04af719e8b69aebd25436efe7b34bb510e",
+  "signerSha256": "8ba326ff96bdedd11d69cc18c07f294e031f3474bc4b7284822a857098a9b4b1",
+  "rolloutPercent": 100,
+  "notes": "2.35.8 大包分块推送修复：\n· 修复大于直传上限的应用分块推送时，每块重复推送4次后误报“第1块推送失败”的问题\n· 分块现在逐块只推送一次，校验通过即进入下一块；自动重试只针对真正的失败\n· 安装失败时显示系统返回的真实原因，不再误报成“超过直传上限”\n· 已在 Android 12 模拟器用 53MB 的 Entryway 回归：54块推送并完成合并；该模拟器不支持其ARM库，最终由系统安装器明确报 ABI 不匹配，传输链路正常"
 }
