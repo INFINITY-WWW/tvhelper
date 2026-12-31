@@ -1,9 +1,9 @@
 {
-    "versionCode": 235,
-    "versionName": "2.35.6",
-    "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-    "sha256": "c431f09a36f893e5d377a8cac662b5bc7e7e360aff251878103ff47c3dbe8627",
-    "signerSha256": "8ba326ff96bdedd11d69cc18c07f294e031f3474bc4b7284822a857098a9b4b1",
-    "rolloutPercent": 100,
-    "notes": "2.35.6 商店版号显示修复：\n· 修复点开应用详情时把 Android 内部构建号（versionCode，如 399、1938）错当版本号显示的问题\n· 详情现在显示目录里的标准版本名（如 3.6.9、1.9.3）；内部构建号单独一行注明，只用于安装/升级判断\n· 商店目录的 version 字段原本就是正确的，无需改动数据；本次仅修正客户端展示与携带字段\n· 已在模拟器验证：搜剧AI 显示 0.2.14 / 内部构建号25，红果TV 显示 0.16.40 / 61，应用管家 显示 1.9.3 / 1938"
+    "versionCode":  236,
+    "versionName":  "2.35.7",
+    "apkUrl":  "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
+    "sha256":  "f0c3853a7626a9b82460e440e6c90399f11457c9cf9dd12dbeba324249b035b3",
+    "signerSha256":  "8ba326ff96bdedd11d69cc18c07f294e031f3474bc4b7284822a857098a9b4b1",
+    "rolloutPercent":  100,
+    "notes":  "2.35.7 老旧电视兼容修复：\n· 适配 Android 5.1–7 等没有 cmd/HOME 角色命令的旧系统：改用运行时授权，并由桌面自带守护接管主页键\n· 修复旧系统上找不到桌面 HOME Activity、旧 appops 语法不兼容、固件缺少的权限被误报为失败等问题\n· 旧系统自动跳过不支持的开关；守护启用或主页键复核失败时恢复原先的守护登记，不把已安装误报成已成功切换\n· 已在 Android 6.0 模拟器实测 Aerial 2.40：首次及再次按主页键均返回桌面，并加入电池优化白名单"
 }
