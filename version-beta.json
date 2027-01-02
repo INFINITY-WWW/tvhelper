@@ -1,9 +1,9 @@
 {
-  "versionCode": 237,
-  "versionName": "2.35.8",
+  "versionCode": 238,
+  "versionName": "2.35.9",
   "apkUrl": "https://github.com/INFINITY-WWW/tvhelper/releases/download/store-mirror/app-latest.apk",
-  "sha256": "a97d5967aeabfef98d8cd4acb8c72b04af719e8b69aebd25436efe7b34bb510e",
+  "sha256": "15037e85c88be3e8c8071f84cd0800235e640b662d430a37bed0e7d203578067",
   "signerSha256": "8ba326ff96bdedd11d69cc18c07f294e031f3474bc4b7284822a857098a9b4b1",
   "rolloutPercent": 100,
-  "notes": "2.35.8 大包分块推送修复：\n· 修复大于直传上限的应用分块推送时，每块重复推送4次后误报“第1块推送失败”的问题\n· 分块现在逐块只推送一次，校验通过即进入下一块；自动重试只针对真正的失败\n· 安装失败时显示系统返回的真实原因，不再误报成“超过直传上限”\n· 已在 Android 12 模拟器用 53MB 的 Entryway 回归：54块推送并完成合并；该模拟器不支持其ARM库，最终由系统安装器明确报 ABI 不匹配，传输链路正常"
+  "notes": "2.35.9 Halo Guard 兼容修复：\n· 新版 Halo TV（含 6.0）Guard 版与完整版同包名、同内部构建号，但 Guard 版不声明系统 HOME，靠自带无障碍守护接管主页键\n· 助手现在自动识别这种 Guard 版：不再误报“找不到 HOME Activity”，正确保留原厂默认桌面，改为补齐权限并开启 Halo 自带桌面守护\n· 启用后连续两次真实按主页键验收，回不到 Halo 才回滚；普通 Aerial、Halo 完整版、Quiet、GenTV 的默认桌面流程保持不变\n· 本次修复通过编译与静态分析；电视当时 ADB 拒绝连接，未在真机完成该 Guard 版新流程实测"
 }
